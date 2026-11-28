@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28T08:28:51.879Z",
+ "aktualisiert": "2026-11-28T17:50:24.309Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -628,13 +628,13 @@
      "platz": 3,
      "verein": "Duisburger SV 1900",
      "teamId": "011MICSOOO000000VTVG0001VTR8C1K7",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 10,
-     "unentschieden": 0,
+     "unentschieden": 1,
      "niederlagen": 3,
-     "tore": "39:21",
+     "tore": "41:23",
      "differenz": 18,
-     "punkte": 30
+     "punkte": 31
     },
     {
      "platz": 4,
@@ -746,6 +746,18 @@
     },
     {
      "platz": 13,
+     "verein": "SF Hamborn 07",
+     "teamId": "011MIC2OFK000000VTVG0001VTR8C1K7",
+     "spiele": 14,
+     "siege": 4,
+     "unentschieden": 2,
+     "niederlagen": 8,
+     "tore": "38:51",
+     "differenz": -13,
+     "punkte": 14
+    },
+    {
+     "platz": 14,
      "verein": "Dostlukspor Bottrop",
      "teamId": "011MI9UE40000000VTVG0001VTR8C1K7",
      "spiele": 13,
@@ -757,7 +769,7 @@
      "punkte": 14
     },
     {
-     "platz": 14,
+     "platz": 15,
      "verein": "VFB Homberg II",
      "teamId": "011MI9I87C000000VTVG0001VTR8C1K7",
      "spiele": 13,
@@ -766,18 +778,6 @@
      "niederlagen": 8,
      "tore": "33:37",
      "differenz": -4,
-     "punkte": 13
-    },
-    {
-     "platz": 15,
-     "verein": "SF Hamborn 07",
-     "teamId": "011MIC2OFK000000VTVG0001VTR8C1K7",
-     "spiele": 13,
-     "siege": 4,
-     "unentschieden": 1,
-     "niederlagen": 8,
-     "tore": "36:49",
-     "differenz": -13,
      "punkte": 13
     },
     {
@@ -824,6 +824,18 @@
    "zeilen": [
     {
      "platz": 1,
+     "verein": "SpVgg. Rheurdt-Schaephuysen",
+     "teamId": "011MIEFG1O000000VTVG0001VTR8C1K7",
+     "spiele": 14,
+     "siege": 11,
+     "unentschieden": 2,
+     "niederlagen": 1,
+     "tore": "71:13",
+     "differenz": 58,
+     "punkte": 35
+    },
+    {
+     "platz": 2,
      "verein": "SSV Rheintreu Lüttingen",
      "teamId": "011MIAE4R0000000VTVG0001VTR8C1K7",
      "spiele": 13,
@@ -833,18 +845,6 @@
      "tore": "33:12",
      "differenz": 21,
      "punkte": 35
-    },
-    {
-     "platz": 2,
-     "verein": "SpVgg. Rheurdt-Schaephuysen",
-     "teamId": "011MIEFG1O000000VTVG0001VTR8C1K7",
-     "spiele": 13,
-     "siege": 10,
-     "unentschieden": 2,
-     "niederlagen": 1,
-     "tore": "60:13",
-     "differenz": 47,
-     "punkte": 32
     },
     {
      "platz": 3,
@@ -886,12 +886,12 @@
      "platz": 6,
      "verein": "Büdericher SV",
      "teamId": "011MIASFU0000000VTVG0001VTR8C1K7",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 7,
      "unentschieden": 2,
-     "niederlagen": 4,
-     "tore": "26:21",
-     "differenz": 5,
+     "niederlagen": 5,
+     "tore": "26:32",
+     "differenz": -6,
      "punkte": 23
     },
     {
@@ -2434,7 +2434,7 @@
      "gast": "1.FC Lintfort",
      "url": "https://www.fussball.de/spiel/psv-wesel-1fc-lintfort/-/spiel/031SUR0N4K000000VS5489BTVT7QHFUC",
      "ergebnisVerschleiert": false,
-     "hinweis": null
+     "hinweis": "Ausfall"
     },
     {
      "datum": "Dienstag, 01.12.2026 - 19:30 Uhr",
@@ -3318,11 +3318,29 @@
    "staffelId": "031HJBKB28000004VS5489BTVVG7L386-G",
    "naechste": [
     {
+     "datum": "Donnerstag, 03.12.2026 - 20:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SC Rheinkamp",
+     "gast": "MSV Moers II",
+     "url": "https://www.fussball.de/spiel/sc-rheinkamp-msv-moers-ii/-/spiel/031I6OUSRK000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 06.12.2026 - 16:00 Uhr",
      "wettbewerb": "Kreisliga C",
      "heim": "VfL Rheinhausen III",
      "gast": "SC Rheinkamp",
      "url": "https://www.fussball.de/spiel/vfl-rheinhausen-iii-sc-rheinkamp/-/spiel/031I6OUSNK000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Dienstag, 08.12.2026 - 19:30 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SuS Rayen",
+     "gast": "SC Rheinkamp",
+     "url": "https://www.fussball.de/spiel/sus-rayen-sc-rheinkamp/-/spiel/031I6OUT38000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     },
@@ -3343,36 +3361,9 @@
      "url": "https://www.fussball.de/spiel/vfb-homberg-iii-sc-rheinkamp/-/spiel/031I6OUS3S000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Donnerstag, 28.01.2027 - 19:30 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "TV Kapellen",
-     "gast": "SC Rheinkamp",
-     "url": "https://www.fussball.de/spiel/tv-kapellen-sc-rheinkamp/-/spiel/032JDKEQQS000000VS5489BTVU989P58",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SV Alemannia Kamp II",
-     "gast": "SC Rheinkamp",
-     "url": "https://www.fussball.de/spiel/sv-alemannia-kamp-ii-sc-rheinkamp/-/spiel/031I6OVDQC000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ],
    "letzte": [
-    {
-     "datum": "Freitag, 27.11.2026 - 20:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SC Rheinkamp",
-     "gast": "MSV Moers II",
-     "url": "https://www.fussball.de/spiel/sc-rheinkamp-msv-moers-ii/-/spiel/031I6OUSRK000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
-    },
     {
      "datum": "Samstag, 21.11.2026 - 16:00 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -3381,15 +3372,6 @@
      "url": "https://www.fussball.de/spiel/fc-rot-weiss-moers-ii-sc-rheinkamp/-/spiel/031I6OV23K000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 15.11.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SuS Rayen",
-     "gast": "SC Rheinkamp",
-     "url": "https://www.fussball.de/spiel/sus-rayen-sc-rheinkamp/-/spiel/031I6OUT38000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
     },
     {
      "datum": "Sonntag, 08.11.2026 - 13:00 Uhr",
@@ -3408,6 +3390,24 @@
      "url": "https://www.fussball.de/spiel/sc-rheinkamp-vfl-repelen-ii/-/spiel/031I6OUTR8000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 18.10.2026 - 13:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SV Schwafheim III",
+     "gast": "SC Rheinkamp",
+     "url": "https://www.fussball.de/spiel/sv-schwafheim-iii-sc-rheinkamp/-/spiel/031I6OUUBS000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 11.10.2026 - 13:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SC Rheinkamp",
+     "gast": "OSC 04 Rheinhausen II",
+     "url": "https://www.fussball.de/spiel/sc-rheinkamp-osc-04-rheinhausen-ii/-/spiel/031I6OUUK0000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ]
   },
@@ -3421,20 +3421,11 @@
    "teamUrl": "https://www.fussball.de/mannschaft/spvgg-rheurdt-schaephuysen-spvgg-rheurdt-schaephuysen-niederrhein/-/saison/2627/team-id/011MIEFG1O000000VTVG0001VTR8C1K7",
    "liga": "Kreisliga A",
    "spielklasse": "Kreisliga A",
-   "platz": 2,
-   "punkte": 32,
-   "torverhaeltnis": "60:13",
+   "platz": 1,
+   "punkte": 35,
+   "torverhaeltnis": "71:13",
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
-    {
-     "datum": "Samstag, 28.11.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SpVgg. Rheurdt-Schaephuysen",
-     "gast": "Büdericher SV",
-     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-buedericher-sv/-/spiel/031H9RC9TC000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Sonntag, 06.12.2026 - 15:00 Uhr",
      "wettbewerb": "Kreisliga A",
@@ -3470,9 +3461,27 @@
      "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-sv-schwafheim/-/spiel/031H9RCOFK000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 07.03.2027 - 15:30 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SV Menzelen",
+     "gast": "SpVgg. Rheurdt-Schaephuysen",
+     "url": "https://www.fussball.de/spiel/sv-menzelen-spvgg-rheurdt-schaephuysen/-/spiel/031H9RCNQ0000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 28.11.2026 - 15:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SpVgg. Rheurdt-Schaephuysen",
+     "gast": "Büdericher SV",
+     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-buedericher-sv/-/spiel/031H9RC9TC000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Samstag, 21.11.2026 - 18:00 Uhr",
      "wettbewerb": "Kreisliga A",
@@ -3508,15 +3517,6 @@
      "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-fc-neukirchen-vluyn-ii/-/spiel/031H9RCAGK000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 25.10.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "FC Viktoria Alpen",
-     "gast": "SpVgg. Rheurdt-Schaephuysen",
-     "url": "https://www.fussball.de/spiel/fc-viktoria-alpen-spvgg-rheurdt-schaephuysen/-/spiel/031H9RCAOG000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ]
   },
@@ -3530,7 +3530,7 @@
    "teamUrl": "https://www.fussball.de/mannschaft/ssv-rheintreu-luettingen-ssv-rheintreu-luettingen-niederrhein/-/saison/2627/team-id/011MIAE4R0000000VTVG0001VTR8C1K7",
    "liga": "Kreisliga A",
    "spielklasse": "Kreisliga A",
-   "platz": 1,
+   "platz": 2,
    "punkte": 35,
    "torverhaeltnis": "33:12",
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
@@ -3645,11 +3645,29 @@
    "staffelId": "031HJBKB28000004VS5489BTVVG7L386-G",
    "naechste": [
     {
+     "datum": "Donnerstag, 03.12.2026 - 19:30 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SuS Rayen",
+     "gast": "FC Neukirchen-Vluyn IV",
+     "url": "https://www.fussball.de/spiel/sus-rayen-fc-neukirchen-vluyn-iv/-/spiel/031I6OV290000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 06.12.2026 - 15:00 Uhr",
      "wettbewerb": "Kreisliga C",
      "heim": "MSV Moers II",
      "gast": "SuS Rayen",
      "url": "https://www.fussball.de/spiel/msv-moers-ii-sus-rayen/-/spiel/031I6OUSFK000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Dienstag, 08.12.2026 - 19:30 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SuS Rayen",
+     "gast": "SC Rheinkamp",
+     "url": "https://www.fussball.de/spiel/sus-rayen-sc-rheinkamp/-/spiel/031I6OUT38000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     },
@@ -3670,24 +3688,6 @@
      "url": "https://www.fussball.de/spiel/vfl-rheinhausen-iii-sus-rayen/-/spiel/031I6OUS5K000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SpVgg. Rheurdt-Schaephuysen IV, 9er",
-     "gast": "SuS Rayen",
-     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-iv-9er-sus-rayen/-/spiel/031I6OVDKK000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 21.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "FC Neukirchen-Vluyn IV",
-     "gast": "SuS Rayen",
-     "url": "https://www.fussball.de/spiel/fc-neukirchen-vluyn-iv-sus-rayen/-/spiel/031I6OVDF0000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ],
    "letzte": [
@@ -3699,24 +3699,6 @@
      "url": "https://www.fussball.de/spiel/tv-kapellen-ii-sus-rayen/-/spiel/031I6OUSQG000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Samstag, 21.11.2026 - 16:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SuS Rayen",
-     "gast": "FC Neukirchen-Vluyn IV",
-     "url": "https://www.fussball.de/spiel/sus-rayen-fc-neukirchen-vluyn-iv/-/spiel/031I6OV290000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
-    },
-    {
-     "datum": "Sonntag, 15.11.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SuS Rayen",
-     "gast": "SC Rheinkamp",
-     "url": "https://www.fussball.de/spiel/sus-rayen-sc-rheinkamp/-/spiel/031I6OUT38000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
     },
     {
      "datum": "Freitag, 06.11.2026 - 19:30 Uhr",
@@ -3733,6 +3715,24 @@
      "heim": "SuS Rayen",
      "gast": "FC Rumeln-Kaldenhausen II",
      "url": "https://www.fussball.de/spiel/sus-rayen-fc-rumeln-kaldenhausen-ii/-/spiel/031I6OUTOO000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 18.10.2026 - 12:45 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "FC Moers-Meerfeld II",
+     "gast": "SuS Rayen",
+     "url": "https://www.fussball.de/spiel/fc-moers-meerfeld-ii-sus-rayen/-/spiel/031I6OUU94000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 11.10.2026 - 15:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SuS Rayen",
+     "gast": "VfL Repelen II",
+     "url": "https://www.fussball.de/spiel/sus-rayen-vfl-repelen-ii/-/spiel/031I6OUUHC000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4117,11 +4117,11 @@
      "hinweis": null
     },
     {
-     "datum": "Mittwoch, 10.02.2027 - 19:30 Uhr",
+     "datum": "Sonntag, 31.01.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "SV Issum",
-     "gast": "SV Walbeck",
-     "url": "https://www.fussball.de/spiel/sv-issum-sv-walbeck/-/spiel/032EAHQ7RK000000VS5489BTVU989P58",
+     "heim": "SGE Bedburg-Hau",
+     "gast": "SV Issum",
+     "url": "https://www.fussball.de/spiel/sge-bedburg-hau-sv-issum/-/spiel/032RGFHUCK000000VS5489BUVT9QCK2K",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
