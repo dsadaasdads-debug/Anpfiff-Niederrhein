@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28T17:50:24.309Z",
+ "aktualisiert": "2026-11-29T00:03:26.820Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -2098,16 +2098,28 @@
      "platz": 2,
      "verein": "TuS Borth II",
      "teamId": "011MIB16NS000000VTVG0001VTR8C1K7",
-     "spiele": 11,
+     "spiele": 12,
      "siege": 10,
      "unentschieden": 0,
-     "niederlagen": 1,
-     "tore": "71:7",
-     "differenz": 64,
+     "niederlagen": 2,
+     "tore": "72:10",
+     "differenz": 62,
      "punkte": 30
     },
     {
      "platz": 3,
+     "verein": "SV Budberg IV",
+     "teamId": "01OTG3R40K000000VV0AG811VSQ2DN07",
+     "spiele": 14,
+     "siege": 8,
+     "unentschieden": 4,
+     "niederlagen": 2,
+     "tore": "47:28",
+     "differenz": 19,
+     "punkte": 28
+    },
+    {
+     "platz": 4,
      "verein": "SV Borussia Veen 1920 II",
      "teamId": "011MIA3L2K000000VTVG0001VTR8C1K7",
      "spiele": 12,
@@ -2117,18 +2129,6 @@
      "tore": "49:19",
      "differenz": 30,
      "punkte": 26
-    },
-    {
-     "platz": 4,
-     "verein": "SV Budberg IV",
-     "teamId": "01OTG3R40K000000VV0AG811VSQ2DN07",
-     "spiele": 13,
-     "siege": 7,
-     "unentschieden": 4,
-     "niederlagen": 2,
-     "tore": "44:27",
-     "differenz": 17,
-     "punkte": 25
     },
     {
      "platz": 5,
@@ -4850,7 +4850,7 @@
      "gast": "SV Millingen II",
      "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-millingen-ii/-/spiel/031I6NEE30000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
-     "hinweis": null
+     "hinweis": "Absetzung"
     },
     {
      "datum": "Sonntag, 06.12.2026 - 13:00 Uhr",
