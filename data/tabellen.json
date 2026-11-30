@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30T00:49:24.484Z",
+ "aktualisiert": "2026-11-30T14:30:26.355Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -824,6 +824,18 @@
    "zeilen": [
     {
      "platz": 1,
+     "verein": "SSV Rheintreu Lüttingen",
+     "teamId": "011MIAE4R0000000VTVG0001VTR8C1K7",
+     "spiele": 14,
+     "siege": 12,
+     "unentschieden": 2,
+     "niederlagen": 0,
+     "tore": "35:12",
+     "differenz": 23,
+     "punkte": 38
+    },
+    {
+     "platz": 2,
      "verein": "SpVgg. Rheurdt-Schaephuysen",
      "teamId": "011MIEFG1O000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -832,18 +844,6 @@
      "niederlagen": 1,
      "tore": "71:13",
      "differenz": 58,
-     "punkte": 35
-    },
-    {
-     "platz": 2,
-     "verein": "SSV Rheintreu Lüttingen",
-     "teamId": "011MIAE4R0000000VTVG0001VTR8C1K7",
-     "spiele": 13,
-     "siege": 11,
-     "unentschieden": 2,
-     "niederlagen": 0,
-     "tore": "33:12",
-     "differenz": 21,
      "punkte": 35
     },
     {
@@ -1006,12 +1006,12 @@
      "platz": 16,
      "verein": "GSV Moers II",
      "teamId": "011MIE7Q0C000000VTVG0001VTR8C1K7",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 1,
      "unentschieden": 1,
-     "niederlagen": 11,
-     "tore": "25:61",
-     "differenz": -36,
+     "niederlagen": 12,
+     "tore": "25:63",
+     "differenz": -38,
      "punkte": 4
     }
    ]
@@ -2555,7 +2555,7 @@
    "staffelId": null,
    "naechste": [
     {
-     "datum": "Samstag, 05.12.2026 - ** Uhr",
+     "datum": "Samstag, 05.12.2026 - 13:00 Uhr",
      "wettbewerb": "Futsal-Niederrheinliga",
      "heim": "FC Mattheck Moers",
      "gast": "DJK SG Altenessen",
@@ -3421,7 +3421,7 @@
    "teamUrl": "https://www.fussball.de/mannschaft/spvgg-rheurdt-schaephuysen-spvgg-rheurdt-schaephuysen-niederrhein/-/saison/2627/team-id/011MIEFG1O000000VTVG0001VTR8C1K7",
    "liga": "Kreisliga A",
    "spielklasse": "Kreisliga A",
-   "platz": 1,
+   "platz": 2,
    "punkte": 35,
    "torverhaeltnis": "71:13",
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
@@ -3530,9 +3530,9 @@
    "teamUrl": "https://www.fussball.de/mannschaft/ssv-rheintreu-luettingen-ssv-rheintreu-luettingen-niederrhein/-/saison/2627/team-id/011MIAE4R0000000VTVG0001VTR8C1K7",
    "liga": "Kreisliga A",
    "spielklasse": "Kreisliga A",
-   "platz": 2,
-   "punkte": 35,
-   "torverhaeltnis": "33:12",
+   "platz": 1,
+   "punkte": 38,
+   "torverhaeltnis": "35:12",
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
     {
@@ -3589,7 +3589,7 @@
      "gast": "GSV Moers II",
      "url": "https://www.fussball.de/spiel/ssv-rheintreu-luettingen-gsv-moers-ii/-/spiel/031H9RC9SC000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
+     "hinweis": null
     },
     {
      "datum": "Freitag, 20.11.2026 - 20:00 Uhr",
