@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30T14:30:26.355Z",
+ "aktualisiert": "2026-12-01T06:09:02.243Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -1024,16 +1024,28 @@
      "platz": 1,
      "verein": "MSV Moers IV",
      "teamId": "02PPT3VAVK000000VS5489B2VUGLP840",
-     "spiele": 13,
-     "siege": 10,
+     "spiele": 14,
+     "siege": 11,
      "unentschieden": 3,
      "niederlagen": 0,
-     "tore": "71:16",
-     "differenz": 55,
-     "punkte": 33
+     "tore": "73:16",
+     "differenz": 57,
+     "punkte": 36
     },
     {
      "platz": 2,
+     "verein": "VFB Homberg III",
+     "teamId": "01HDETCRBK000000VV0AG811VUIMUTIM",
+     "spiele": 14,
+     "siege": 11,
+     "unentschieden": 1,
+     "niederlagen": 2,
+     "tore": "84:16",
+     "differenz": 68,
+     "punkte": 34
+    },
+    {
+     "platz": 3,
      "verein": "SV Alemannia Kamp II",
      "teamId": "0317IHGS0C000000VS5489BSVSCPI5U4",
      "spiele": 14,
@@ -1043,18 +1055,6 @@
      "tore": "56:34",
      "differenz": 22,
      "punkte": 32
-    },
-    {
-     "platz": 3,
-     "verein": "VFB Homberg III",
-     "teamId": "01HDETCRBK000000VV0AG811VUIMUTIM",
-     "spiele": 13,
-     "siege": 10,
-     "unentschieden": 1,
-     "niederlagen": 2,
-     "tore": "82:16",
-     "differenz": 66,
-     "punkte": 31
     },
     {
      "platz": 4,
@@ -1096,12 +1096,12 @@
      "platz": 7,
      "verein": "SpVgg. Rheurdt-Schaephuysen III",
      "teamId": "02TF6K4F0O000000VS5489BRVU522QNF",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 7,
      "unentschieden": 2,
-     "niederlagen": 4,
-     "tore": "72:26",
-     "differenz": 46,
+     "niederlagen": 5,
+     "tore": "72:28",
+     "differenz": 44,
      "punkte": 23
     },
     {
@@ -1144,12 +1144,12 @@
      "platz": 11,
      "verein": "SV Schwafheim III",
      "teamId": "02T8NOOT10000000VS5489BSVV9JRPRB",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 6,
      "unentschieden": 1,
-     "niederlagen": 6,
-     "tore": "53:32",
-     "differenz": 21,
+     "niederlagen": 7,
+     "tore": "53:34",
+     "differenz": 19,
      "punkte": 19
     },
     {
@@ -1169,12 +1169,12 @@
      "verein": "FC Moers-Meerfeld II",
      "teamId": "02PPPC0NSO000000VS5489B2VUGLP840",
      "spiele": 13,
-     "siege": 5,
+     "siege": 4,
      "unentschieden": 1,
-     "niederlagen": 7,
+     "niederlagen": 8,
      "tore": "22:37",
      "differenz": -15,
-     "punkte": 16
+     "punkte": 13
     },
     {
      "platz": 14,
@@ -2527,15 +2527,6 @@
      "url": "https://www.fussball.de/spiel/concordia-rheinberg-tv-asberg/-/spiel/02TSPTNTQS000000VS5489BUVVJ8R9DS",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 31.05.2026 - 15:30 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Schwafheim",
-     "gast": "Concordia Rheinberg",
-     "url": "https://www.fussball.de/spiel/sv-schwafheim-concordia-rheinberg/-/spiel/02TSPTNUTG000000VS5489BUVVJ8R9DS",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ]
   },
@@ -2564,7 +2555,7 @@
      "hinweis": null
     },
     {
-     "datum": "Samstag, 12.12.2026 - ** Uhr",
+     "datum": "Samstag, 12.12.2026 - 19:00 Uhr",
      "wettbewerb": "Futsal-Niederrheinliga",
      "heim": "FC Mattheck Moers",
      "gast": "FF M'gladbach 07",
