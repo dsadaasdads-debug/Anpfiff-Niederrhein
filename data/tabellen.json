@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01T06:09:02.243Z",
+ "aktualisiert": "2026-12-02T03:37:39.929Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -116,6 +116,18 @@
     },
     {
      "platz": 10,
+     "verein": "SC Victoria Mennrath",
+     "teamId": "011MIAE48S000000VTVG0001VTR8C1K7",
+     "spiele": 14,
+     "siege": 5,
+     "unentschieden": 3,
+     "niederlagen": 6,
+     "tore": "22:28",
+     "differenz": -6,
+     "punkte": 18
+    },
+    {
+     "platz": 11,
      "verein": "Sportfreunde 06 Neuwerk",
      "teamId": "011MIF5M24000000VTVG0001VTR8C1K7",
      "spiele": 13,
@@ -127,7 +139,7 @@
      "punkte": 16
     },
     {
-     "platz": 11,
+     "platz": 12,
      "verein": "SC Union Nettetal",
      "teamId": "011MIA96QC000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -136,18 +148,6 @@
      "niederlagen": 5,
      "tore": "19:23",
      "differenz": -4,
-     "punkte": 15
-    },
-    {
-     "platz": 12,
-     "verein": "SC Victoria Mennrath",
-     "teamId": "011MIAE48S000000VTVG0001VTR8C1K7",
-     "spiele": 13,
-     "siege": 4,
-     "unentschieden": 3,
-     "niederlagen": 6,
-     "tore": "21:28",
-     "differenz": -7,
      "punkte": 15
     },
     {
@@ -178,12 +178,12 @@
      "platz": 15,
      "verein": "Mülheimer FC 97",
      "teamId": "011MIE8CPG000000VTVG0001VTR8C1K7",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 3,
      "unentschieden": 2,
-     "niederlagen": 8,
-     "tore": "17:34",
-     "differenz": -17,
+     "niederlagen": 9,
+     "tore": "17:35",
+     "differenz": -18,
      "punkte": 11
     },
     {
@@ -2428,15 +2428,6 @@
    "staffelId": "031PMKJ4BK000004VS5489BTVT8K11BC-G",
    "naechste": [
     {
-     "datum": "Dienstag, 01.12.2026 - 19:30 Uhr",
-     "wettbewerb": "Kreispokal",
-     "heim": "1.FC Lintfort",
-     "gast": "SV Sonsbeck",
-     "url": "https://www.fussball.de/spiel/1fc-lintfort-sv-sonsbeck/-/spiel/032LDISPHK000000VS5489BUVT7T9F23",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
      "datum": "Sonntag, 06.12.2026 - 11:00 Uhr",
      "wettbewerb": "Landesliga",
      "heim": "1.FC Lintfort",
@@ -2469,6 +2460,15 @@
      "heim": "1.FC Lintfort",
      "gast": "FSV Duisburg",
      "url": "https://www.fussball.de/spiel/1fc-lintfort-fsv-duisburg/-/spiel/031SUR0RV8000000VS5489BTVT7QHFUC",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 14.03.2027 - 11:00 Uhr",
+     "wettbewerb": "Landesliga",
+     "heim": "SuS 09 Dinslaken",
+     "gast": "1.FC Lintfort",
+     "url": "https://www.fussball.de/spiel/sus-09-dinslaken-1fc-lintfort/-/spiel/031SUR0RKK000000VS5489BTVT7QHFUC",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
