@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02T03:37:39.929Z",
+ "aktualisiert": "2026-12-03T03:10:34.908Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -8,6 +8,18 @@
    "zeilen": [
     {
      "platz": 1,
+     "verein": "Rheinland Hamborn",
+     "teamId": "011MIC2N00000000VTVG0001VTR8C1K7",
+     "spiele": 14,
+     "siege": 10,
+     "unentschieden": 3,
+     "niederlagen": 1,
+     "tore": "41:17",
+     "differenz": 24,
+     "punkte": 33
+    },
+    {
+     "platz": 2,
      "verein": "VfB Speldorf",
      "teamId": "011MICNMMK000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -19,7 +31,7 @@
      "punkte": 33
     },
     {
-     "platz": 2,
+     "platz": 3,
      "verein": "1. FC Lintfort",
      "teamId": "011MI9O6GK000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -29,18 +41,6 @@
      "tore": "36:19",
      "differenz": 17,
      "punkte": 32
-    },
-    {
-     "platz": 3,
-     "verein": "Rheinland Hamborn",
-     "teamId": "011MIC2N00000000VTVG0001VTR8C1K7",
-     "spiele": 13,
-     "siege": 9,
-     "unentschieden": 3,
-     "niederlagen": 1,
-     "tore": "39:16",
-     "differenz": 23,
-     "punkte": 30
     },
     {
      "platz": 4,
@@ -130,12 +130,12 @@
      "platz": 11,
      "verein": "Sportfreunde 06 Neuwerk",
      "teamId": "011MIF5M24000000VTVG0001VTR8C1K7",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 5,
      "unentschieden": 1,
-     "niederlagen": 7,
-     "tore": "16:22",
-     "differenz": -6,
+     "niederlagen": 8,
+     "tore": "17:24",
+     "differenz": -7,
      "punkte": 16
     },
     {
@@ -406,13 +406,13 @@
      "platz": 3,
      "verein": "VfL Rheinhausen II",
      "teamId": "02Q1FNPOVS000000VS5489B2VT450JFN",
-     "spiele": 13,
-     "siege": 9,
+     "spiele": 14,
+     "siege": 10,
      "unentschieden": 3,
      "niederlagen": 1,
-     "tore": "62:22",
-     "differenz": 40,
-     "punkte": 30
+     "tore": "69:22",
+     "differenz": 47,
+     "punkte": 33
     },
     {
      "platz": 4,
@@ -512,6 +512,18 @@
     },
     {
      "platz": 12,
+     "verein": "1.FC Lintfort II",
+     "teamId": "011MI9UEU4000000VTVG0001VTR8C1K7",
+     "spiele": 14,
+     "siege": 5,
+     "unentschieden": 2,
+     "niederlagen": 7,
+     "tore": "29:34",
+     "differenz": -5,
+     "punkte": 17
+    },
+    {
+     "platz": 13,
      "verein": "SV Viktoria Birten",
      "teamId": "011MIE0POK000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -523,7 +535,7 @@
      "punkte": 17
     },
     {
-     "platz": 13,
+     "platz": 14,
      "verein": "TuS Baerl",
      "teamId": "011IT0R0UG000000VTVG0001VV3RV7FT",
      "spiele": 14,
@@ -533,18 +545,6 @@
      "tore": "32:41",
      "differenz": -9,
      "punkte": 16
-    },
-    {
-     "platz": 14,
-     "verein": "1.FC Lintfort II",
-     "teamId": "011MI9UEU4000000VTVG0001VTR8C1K7",
-     "spiele": 14,
-     "siege": 4,
-     "unentschieden": 2,
-     "niederlagen": 8,
-     "tore": "30:41",
-     "differenz": -11,
-     "punkte": 14
     },
     {
      "platz": 15,
@@ -560,18 +560,6 @@
     },
     {
      "platz": 16,
-     "verein": "TuS Asterlagen II",
-     "teamId": "011MI973MK000000VTVG0001VTR8C1K7",
-     "spiele": 13,
-     "siege": 2,
-     "unentschieden": 0,
-     "niederlagen": 11,
-     "tore": "17:108",
-     "differenz": -91,
-     "punkte": 6
-    },
-    {
-     "platz": 17,
      "verein": "TV Asberg II",
      "teamId": "011MI9IAK8000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -581,6 +569,18 @@
      "tore": "23:119",
      "differenz": -96,
      "punkte": 6
+    },
+    {
+     "platz": 17,
+     "verein": "TuS Asterlagen II",
+     "teamId": "011MI973MK000000VTVG0001VTR8C1K7",
+     "spiele": 14,
+     "siege": 1,
+     "unentschieden": 0,
+     "niederlagen": 13,
+     "tore": "10:114",
+     "differenz": -104,
+     "punkte": 3
     },
     {
      "platz": 18,
@@ -2216,6 +2216,18 @@
     },
     {
      "platz": 12,
+     "verein": "SC Rheinkamp II",
+     "teamId": "01SIQFBN18000000VS548984VVMI9KVG",
+     "spiele": 13,
+     "siege": 5,
+     "unentschieden": 1,
+     "niederlagen": 7,
+     "tore": "41:30",
+     "differenz": 11,
+     "punkte": 16
+    },
+    {
+     "platz": 13,
      "verein": "SV Orsoy",
      "teamId": "011MIA98AC000000VTVG0001VTR8C1K7",
      "spiele": 12,
@@ -2227,7 +2239,7 @@
      "punkte": 15
     },
     {
-     "platz": 13,
+     "platz": 14,
      "verein": "MSV Moers III",
      "teamId": "02MB52NDG8000000VS5489B1VV4JLPLE",
      "spiele": 13,
@@ -2239,28 +2251,16 @@
      "punkte": 13
     },
     {
-     "platz": 14,
+     "platz": 15,
      "verein": "SV Millingen II",
      "teamId": "011MICLI60000000VTVG0001VTR8C1K7",
-     "spiele": 12,
+     "spiele": 13,
      "siege": 4,
      "unentschieden": 0,
-     "niederlagen": 8,
-     "tore": "16:34",
-     "differenz": -18,
+     "niederlagen": 9,
+     "tore": "17:38",
+     "differenz": -21,
      "punkte": 12
-    },
-    {
-     "platz": 15,
-     "verein": "SC Rheinkamp II",
-     "teamId": "01SIQFBN18000000VS548984VVMI9KVG",
-     "spiele": 11,
-     "siege": 3,
-     "unentschieden": 1,
-     "niederlagen": 7,
-     "tore": "35:29",
-     "differenz": 6,
-     "punkte": 10
     },
     {
      "platz": 16,
@@ -2278,12 +2278,12 @@
      "platz": 17,
      "verein": "FC Viktoria Alpen II",
      "teamId": "011MIE8974000000VTVG0001VTR8C1K7",
-     "spiele": 12,
+     "spiele": 13,
      "siege": 0,
      "unentschieden": 1,
-     "niederlagen": 11,
-     "tore": "8:54",
-     "differenz": -46,
+     "niederlagen": 12,
+     "tore": "8:56",
+     "differenz": -48,
      "punkte": 1
     },
     {
@@ -2312,7 +2312,7 @@
    "teamUrl": "https://www.fussball.de/mannschaft/1-fc-lintfort-1-fc-lintfort-niederrhein/-/saison/2627/team-id/011MI9O6GK000000VTVG0001VTR8C1K7",
    "liga": "Landesliga Gruppe 1",
    "spielklasse": "Landesliga",
-   "platz": 2,
+   "platz": 3,
    "punkte": 32,
    "torverhaeltnis": "36:19",
    "staffelId": "0311F9JM0S00000CVS5489BUVVARDA0V-G",
@@ -2573,7 +2573,7 @@
      "hinweis": null
     },
     {
-     "datum": "Samstag, 19.12.2026 - 15:30 Uhr",
+     "datum": "Samstag, 19.12.2026 - 17:30 Uhr",
      "wettbewerb": "Futsal-Niederrheinliga",
      "heim": "GSV Duisburg",
      "gast": "FC Mattheck Moers",
@@ -2664,7 +2664,7 @@
      "hinweis": null
     },
     {
-     "datum": "Sonntag, 13.12.2026 - 15:00 Uhr",
+     "datum": "Sonntag, 13.12.2026 - 15:30 Uhr",
      "wettbewerb": "Kreisliga B",
      "heim": "OSC 04 Rheinhausen",
      "gast": "FC Moers-Meerfeld",
@@ -3636,11 +3636,11 @@
    "staffelId": "031HJBKB28000004VS5489BTVVG7L386-G",
    "naechste": [
     {
-     "datum": "Donnerstag, 03.12.2026 - 19:30 Uhr",
+     "datum": "Donnerstag, 03.12.2026 - 20:00 Uhr",
      "wettbewerb": "Kreisliga C",
-     "heim": "SuS Rayen",
-     "gast": "FC Neukirchen-Vluyn IV",
-     "url": "https://www.fussball.de/spiel/sus-rayen-fc-neukirchen-vluyn-iv/-/spiel/031I6OV290000000VS5489BTVSRD0UH9",
+     "heim": "FC Neukirchen-Vluyn IV",
+     "gast": "SuS Rayen",
+     "url": "https://www.fussball.de/spiel/fc-neukirchen-vluyn-iv-sus-rayen/-/spiel/031I6OV290000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     },
@@ -4393,7 +4393,7 @@
    "teamUrl": "https://www.fussball.de/mannschaft/sv-orsoy-sv-orsoy-1919-niederrhein/-/saison/2627/team-id/011MIA98AC000000VTVG0001VTR8C1K7",
    "liga": "KL C Gruppe 1",
    "spielklasse": "Kreisliga C",
-   "platz": 12,
+   "platz": 13,
    "punkte": 15,
    "torverhaeltnis": "36:55",
    "staffelId": "031HJBFEMO000004VS5489BTVVG7L386-G",
@@ -4844,6 +4844,15 @@
      "hinweis": "Nichtantritt HEIM"
     },
     {
+     "datum": "Donnerstag, 10.12.2026 - 20:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SV Vynen-Marienbaum",
+     "gast": "SV Millingen II",
+     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-millingen-ii/-/spiel/031I6NEE30000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Samstag, 12.12.2026 - 14:00 Uhr",
      "wettbewerb": "Kreisliga C",
      "heim": "SV Vynen-Marienbaum",
@@ -4869,27 +4878,9 @@
      "url": "https://www.fussball.de/spiel/sv-bislich-ii-sv-vynen-marienbaum/-/spiel/032HRMTKDS000000VS5489BUVSGKI48U",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "1.FC Lintfort III",
-     "gast": "SV Vynen-Marienbaum",
-     "url": "https://www.fussball.de/spiel/1fc-lintfort-iii-sv-vynen-marienbaum/-/spiel/031I6NF0H4000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ],
    "letzte": [
-    {
-     "datum": "Sonntag, 29.11.2026 - 13:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SV Vynen-Marienbaum",
-     "gast": "SV Millingen II",
-     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-millingen-ii/-/spiel/031I6NEE30000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
-    },
     {
      "datum": "Samstag, 21.11.2026 - 16:00 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -4923,6 +4914,15 @@
      "heim": "SV Borussia Veen 1920 II",
      "gast": "SV Vynen-Marienbaum",
      "url": "https://www.fussball.de/spiel/sv-borussia-veen-1920-ii-sv-vynen-marienbaum/-/spiel/031I6NEF5G000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Mittwoch, 21.10.2026 - 19:30 Uhr",
+     "wettbewerb": "Kreispokal",
+     "heim": "SV Vynen-Marienbaum",
+     "gast": "TUS Xanten",
+     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-tus-xanten/-/spiel/032A3QRT58000000VS5489BTVU989P58",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
