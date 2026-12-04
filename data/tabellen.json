@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04T04:50:45.929Z",
+ "aktualisiert": "2026-12-04T15:24:14.069Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -3118,22 +3118,22 @@
      "hinweis": null
     },
     {
-     "datum": "Sonntag, 31.01.2027 - 15:30 Uhr",
+     "datum": "Samstag, 23.01.2027 - 15:30 Uhr",
      "wettbewerb": "Bezirksfreundschaftsspiele",
-     "heim": "SF 97/30 Lowick",
-     "gast": "GSV Moers",
-     "url": "https://www.fussball.de/spiel/sf-97-30-lowick-gsv-moers/-/spiel/032K4SGK2O000000VS5489BUVT7T9F23",
+     "heim": "GSV Moers",
+     "gast": "TSV Krefeld-Bockum",
+     "url": "https://www.fussball.de/spiel/gsv-moers-tsv-krefeld-bockum/-/spiel/032TA75CJS000000VS5489BUVSA3K24A",
      "ergebnisVerschleiert": false,
      "hinweis": null
     },
     {
-     "datum": "Sonntag, 07.02.2027 - 15:30 Uhr",
+     "datum": "Sonntag, 24.01.2027 - 15:30 Uhr",
      "wettbewerb": "Bezirksfreundschaftsspiele",
-     "heim": "CSV Marathon Krefeld",
-     "gast": "GSV Moers",
-     "url": "https://www.fussball.de/spiel/csv-marathon-krefeld-gsv-moers/-/spiel/032NUGUBD4000000VS5489BTVSIO88SN",
+     "heim": "GSV Moers",
+     "gast": "TuS Viktoria Buchholz",
+     "url": "https://www.fussball.de/spiel/gsv-moers-tus-viktoria-buchholz/-/spiel/032TA7FR68000000VS5489BUVSA3K24A",
      "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
+     "hinweis": null
     }
    ],
    "letzte": [
@@ -4644,20 +4644,20 @@
      "hinweis": null
     },
     {
-     "datum": "Sonntag, 24.01.2027 - 15:30 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "SF Königshardt",
-     "gast": "SV Schwafheim",
-     "url": "https://www.fussball.de/spiel/sf-koenigshardt-sv-schwafheim/-/spiel/0328MGD9JO000000VS5489BTVU989P58",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
      "datum": "Samstag, 06.02.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SC Schiefbahn",
      "gast": "SV Schwafheim",
      "url": "https://www.fussball.de/spiel/sc-schiefbahn-sv-schwafheim/-/spiel/032QP8TOFO000000VS5489BTVTGPOAEA",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 14.02.2027 - 15:30 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "SVG Neuss-Weissenberg II",
+     "gast": "SV Schwafheim",
+     "url": "https://www.fussball.de/spiel/svg-neuss-weissenberg-ii-sv-schwafheim/-/spiel/032HHV2B0S000000VS5489BUVSGKI48U",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
