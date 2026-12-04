@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T03:10:34.908Z",
+ "aktualisiert": "2026-12-04T04:50:45.929Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -848,27 +848,27 @@
     },
     {
      "platz": 3,
-     "verein": "MSV Moers",
-     "teamId": "011MIA3JMS000000VTVG0001VTR8C1K7",
-     "spiele": 14,
-     "siege": 8,
-     "unentschieden": 4,
-     "niederlagen": 2,
-     "tore": "57:28",
-     "differenz": 29,
-     "punkte": 28
+     "verein": "FC Neukirchen-Vluyn II",
+     "teamId": "023U3COCV4000000VS548984VSVTAEJ3",
+     "spiele": 15,
+     "siege": 9,
+     "unentschieden": 2,
+     "niederlagen": 4,
+     "tore": "43:20",
+     "differenz": 23,
+     "punkte": 29
     },
     {
      "platz": 4,
-     "verein": "FC Neukirchen-Vluyn II",
-     "teamId": "023U3COCV4000000VS548984VSVTAEJ3",
-     "spiele": 14,
+     "verein": "MSV Moers",
+     "teamId": "011MIA3JMS000000VTVG0001VTR8C1K7",
+     "spiele": 15,
      "siege": 8,
-     "unentschieden": 2,
-     "niederlagen": 4,
-     "tore": "40:18",
-     "differenz": 22,
-     "punkte": 26
+     "unentschieden": 4,
+     "niederlagen": 3,
+     "tore": "59:31",
+     "differenz": 28,
+     "punkte": 28
     },
     {
      "platz": 5,
@@ -1060,13 +1060,13 @@
      "platz": 4,
      "verein": "MSV Moers II",
      "teamId": "02MB2T3TL8000000VS5489B1VV4JLPLE",
-     "spiele": 13,
-     "siege": 9,
+     "spiele": 14,
+     "siege": 10,
      "unentschieden": 0,
      "niederlagen": 4,
-     "tore": "66:20",
-     "differenz": 46,
-     "punkte": 27
+     "tore": "68:21",
+     "differenz": 47,
+     "punkte": 30
     },
     {
      "platz": 5,
@@ -1082,6 +1082,18 @@
     },
     {
      "platz": 6,
+     "verein": "FC Neukirchen-Vluyn IV",
+     "teamId": "02EODI3BJS000000VS5489B1VU24SJ9U",
+     "spiele": 14,
+     "siege": 7,
+     "unentschieden": 5,
+     "niederlagen": 2,
+     "tore": "54:19",
+     "differenz": 35,
+     "punkte": 26
+    },
+    {
+     "platz": 7,
      "verein": "FC Rumeln-Kaldenhausen II",
      "teamId": "011MIDCRUK000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -1093,7 +1105,7 @@
      "punkte": 24
     },
     {
-     "platz": 7,
+     "platz": 8,
      "verein": "SpVgg. Rheurdt-Schaephuysen III",
      "teamId": "02TF6K4F0O000000VS5489BRVU522QNF",
      "spiele": 14,
@@ -1102,18 +1114,6 @@
      "niederlagen": 5,
      "tore": "72:28",
      "differenz": 44,
-     "punkte": 23
-    },
-    {
-     "platz": 8,
-     "verein": "FC Neukirchen-Vluyn IV",
-     "teamId": "02EODI3BJS000000VS5489B1VU24SJ9U",
-     "spiele": 13,
-     "siege": 6,
-     "unentschieden": 5,
-     "niederlagen": 2,
-     "tore": "53:19",
-     "differenz": 34,
      "punkte": 23
     },
     {
@@ -1156,12 +1156,12 @@
      "platz": 12,
      "verein": "SC Rheinkamp",
      "teamId": "011MIDP8N4000000VTVG0001VTR8C1K7",
-     "spiele": 12,
+     "spiele": 13,
      "siege": 4,
      "unentschieden": 4,
-     "niederlagen": 4,
-     "tore": "30:29",
-     "differenz": 1,
+     "niederlagen": 5,
+     "tore": "31:31",
+     "differenz": 0,
      "punkte": 16
     },
     {
@@ -1192,12 +1192,12 @@
      "platz": 15,
      "verein": "SuS Rayen",
      "teamId": "011MIA98AS000000VTVG0001VTR8C1K7",
-     "spiele": 12,
+     "spiele": 13,
      "siege": 1,
      "unentschieden": 4,
-     "niederlagen": 7,
-     "tore": "37:43",
-     "differenz": -6,
+     "niederlagen": 8,
+     "tore": "37:44",
+     "differenz": -7,
      "punkte": 7
     },
     {
@@ -1726,12 +1726,12 @@
      "platz": 4,
      "verein": "SC Blau-Weiß Auwel-Holt",
      "teamId": "011MIBSV1S000000VTVG0001VTR8C1K7",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 8,
      "unentschieden": 3,
-     "niederlagen": 2,
-     "tore": "39:23",
-     "differenz": 16,
+     "niederlagen": 3,
+     "tore": "42:29",
+     "differenz": 13,
      "punkte": 27
     },
     {
@@ -1772,6 +1772,18 @@
     },
     {
      "platz": 8,
+     "verein": "SV Germania Wemb",
+     "teamId": "011MIAIU80000000VTVG0001VTR8C1K7",
+     "spiele": 14,
+     "siege": 6,
+     "unentschieden": 6,
+     "niederlagen": 2,
+     "tore": "43:23",
+     "differenz": 20,
+     "punkte": 24
+    },
+    {
+     "platz": 9,
      "verein": "SV Union Wetten",
      "teamId": "011MIE0RGG000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -1781,18 +1793,6 @@
      "tore": "34:28",
      "differenz": 6,
      "punkte": 22
-    },
-    {
-     "platz": 9,
-     "verein": "SV Germania Wemb",
-     "teamId": "011MIAIU80000000VTVG0001VTR8C1K7",
-     "spiele": 13,
-     "siege": 5,
-     "unentschieden": 6,
-     "niederlagen": 2,
-     "tore": "37:20",
-     "differenz": 17,
-     "punkte": 21
     },
     {
      "platz": 10,
@@ -1958,6 +1958,18 @@
     },
     {
      "platz": 7,
+     "verein": "SG Kessel/Ho-Ha",
+     "teamId": "011MIEMFV0000000VTVG0001VTR8C1K7",
+     "spiele": 15,
+     "siege": 6,
+     "unentschieden": 5,
+     "niederlagen": 4,
+     "tore": "24:23",
+     "differenz": 1,
+     "punkte": 23
+    },
+    {
+     "platz": 8,
      "verein": "1. FC Kleve 63/03 II",
      "teamId": "01E04D3UQO000000VV0AG80NVSNQSIQV",
      "spiele": 14,
@@ -1966,18 +1978,6 @@
      "niederlagen": 6,
      "tore": "29:24",
      "differenz": 5,
-     "punkte": 20
-    },
-    {
-     "platz": 8,
-     "verein": "SG Kessel/Ho-Ha",
-     "teamId": "011MIEMFV0000000VTVG0001VTR8C1K7",
-     "spiele": 14,
-     "siege": 5,
-     "unentschieden": 5,
-     "niederlagen": 4,
-     "tore": "22:23",
-     "differenz": -1,
      "punkte": 20
     },
     {
@@ -2008,12 +2008,12 @@
      "platz": 11,
      "verein": "TSV Wachtendonk-Wankum",
      "teamId": "011MICDPGK000000VTVG0001VTR8C1K7",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 6,
      "unentschieden": 0,
-     "niederlagen": 7,
-     "tore": "23:35",
-     "differenz": -12,
+     "niederlagen": 8,
+     "tore": "23:37",
+     "differenz": -14,
      "punkte": 18
     },
     {
@@ -3194,20 +3194,11 @@
    "teamUrl": "https://www.fussball.de/mannschaft/msv-moers-meerbecker-sv-moers-13-20-niederrhein/-/saison/2627/team-id/011MIA3JMS000000VTVG0001VTR8C1K7",
    "liga": "Kreisliga A",
    "spielklasse": "Kreisliga A",
-   "platz": 3,
+   "platz": 4,
    "punkte": 28,
-   "torverhaeltnis": "57:28",
+   "torverhaeltnis": "59:31",
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
-    {
-     "datum": "Donnerstag, 03.12.2026 - 20:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "FC Neukirchen-Vluyn II",
-     "gast": "MSV Moers",
-     "url": "https://www.fussball.de/spiel/fc-neukirchen-vluyn-ii-msv-moers/-/spiel/031H9RC9OK000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Sonntag, 13.12.2026 - 15:30 Uhr",
      "wettbewerb": "Kreisliga A",
@@ -3243,9 +3234,27 @@
      "url": "https://www.fussball.de/spiel/msv-moers-gsv-moers-ii/-/spiel/031H9RCOUS000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 07.03.2027 - 15:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SV Sonsbeck II",
+     "gast": "MSV Moers",
+     "url": "https://www.fussball.de/spiel/sv-sonsbeck-ii-msv-moers/-/spiel/031H9RCNGG000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Donnerstag, 03.12.2026 - 20:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "FC Neukirchen-Vluyn II",
+     "gast": "MSV Moers",
+     "url": "https://www.fussball.de/spiel/fc-neukirchen-vluyn-ii-msv-moers/-/spiel/031H9RC9OK000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Sonntag, 29.11.2026 - 15:00 Uhr",
      "wettbewerb": "Kreisliga A",
@@ -3281,15 +3290,6 @@
      "url": "https://www.fussball.de/spiel/msv-moers-1-fc-lintfort/-/spiel/032I3DL54O000000VS5489BUVSGKI48U",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Freitag, 06.11.2026 - 20:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Menzelen",
-     "gast": "MSV Moers",
-     "url": "https://www.fussball.de/spiel/sv-menzelen-msv-moers/-/spiel/031H9RCAE4000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ]
   },
@@ -3305,18 +3305,9 @@
    "spielklasse": "Kreisliga C",
    "platz": 12,
    "punkte": 16,
-   "torverhaeltnis": "30:29",
+   "torverhaeltnis": "31:31",
    "staffelId": "031HJBKB28000004VS5489BTVVG7L386-G",
    "naechste": [
-    {
-     "datum": "Donnerstag, 03.12.2026 - 20:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SC Rheinkamp",
-     "gast": "MSV Moers II",
-     "url": "https://www.fussball.de/spiel/sc-rheinkamp-msv-moers-ii/-/spiel/031I6OUSRK000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Sonntag, 06.12.2026 - 16:00 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -3352,9 +3343,27 @@
      "url": "https://www.fussball.de/spiel/vfb-homberg-iii-sc-rheinkamp/-/spiel/031I6OUS3S000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Donnerstag, 28.01.2027 - 19:30 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "TV Kapellen",
+     "gast": "SC Rheinkamp",
+     "url": "https://www.fussball.de/spiel/tv-kapellen-sc-rheinkamp/-/spiel/032JDKEQQS000000VS5489BTVU989P58",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Donnerstag, 03.12.2026 - 20:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SC Rheinkamp",
+     "gast": "MSV Moers II",
+     "url": "https://www.fussball.de/spiel/sc-rheinkamp-msv-moers-ii/-/spiel/031I6OUSRK000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Samstag, 21.11.2026 - 16:00 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -3388,15 +3397,6 @@
      "heim": "SV Schwafheim III",
      "gast": "SC Rheinkamp",
      "url": "https://www.fussball.de/spiel/sv-schwafheim-iii-sc-rheinkamp/-/spiel/031I6OUUBS000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 11.10.2026 - 13:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SC Rheinkamp",
-     "gast": "OSC 04 Rheinhausen II",
-     "url": "https://www.fussball.de/spiel/sc-rheinkamp-osc-04-rheinhausen-ii/-/spiel/031I6OUUK0000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -3632,18 +3632,9 @@
    "spielklasse": "Kreisliga C",
    "platz": 15,
    "punkte": 7,
-   "torverhaeltnis": "37:43",
+   "torverhaeltnis": "37:44",
    "staffelId": "031HJBKB28000004VS5489BTVVG7L386-G",
    "naechste": [
-    {
-     "datum": "Donnerstag, 03.12.2026 - 20:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "FC Neukirchen-Vluyn IV",
-     "gast": "SuS Rayen",
-     "url": "https://www.fussball.de/spiel/fc-neukirchen-vluyn-iv-sus-rayen/-/spiel/031I6OV290000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Sonntag, 06.12.2026 - 15:00 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -3679,9 +3670,27 @@
      "url": "https://www.fussball.de/spiel/vfl-rheinhausen-iii-sus-rayen/-/spiel/031I6OUS5K000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SpVgg. Rheurdt-Schaephuysen IV, 9er",
+     "gast": "SuS Rayen",
+     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-iv-9er-sus-rayen/-/spiel/031I6OVDKK000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Donnerstag, 03.12.2026 - 20:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "FC Neukirchen-Vluyn IV",
+     "gast": "SuS Rayen",
+     "url": "https://www.fussball.de/spiel/fc-neukirchen-vluyn-iv-sus-rayen/-/spiel/031I6OV290000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Freitag, 27.11.2026 - 19:30 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -3715,15 +3724,6 @@
      "heim": "FC Moers-Meerfeld II",
      "gast": "SuS Rayen",
      "url": "https://www.fussball.de/spiel/fc-moers-meerfeld-ii-sus-rayen/-/spiel/031I6OUU94000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 11.10.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SuS Rayen",
-     "gast": "VfL Repelen II",
-     "url": "https://www.fussball.de/spiel/sus-rayen-vfl-repelen-ii/-/spiel/031I6OUUHC000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
