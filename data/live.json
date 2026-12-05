@@ -1,7 +1,7 @@
 {
- "aktualisiert": "2026-12-04T23:40:21.483Z",
- "tag": "04.12.",
- "datum": "2026-12-04",
+ "aktualisiert": "2026-12-05T19:40:41.454Z",
+ "tag": "05.12.",
+ "datum": "2026-12-05",
  "hinweisVerzoegerung": "Der Stand wird während der Spiele alle paar Minuten geholt. Für die Minute bitte dem Link zur Quelle folgen.",
  "hinweisNamen": "Spielernamen stammen von FuPa, wo die Vereine selbst tickern – dort sind sie offen veröffentlicht. Partien ohne FuPa-Ticker kommen von fussball.de: dort gibt es Minute und Ereignisart, aber keine Namen.",
  "partien": [
@@ -19,16 +19,19 @@
    "zeit": "10:00",
    "heim": "JSG Kempen/Tönisberg",
    "gast": "SV Budberg",
-   "tore": null,
+   "tore": {
+    "heim": 6,
+    "gast": 2
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -620,
+   "seitAnpfiffMin": 581,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -44,16 +47,19 @@
    "zeit": "10:00",
    "heim": "JSG Budberg/Orsoy III",
    "gast": "TV Kapellen",
-   "tore": null,
+   "tore": {
+    "heim": 10,
+    "gast": 2
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -620,
+   "seitAnpfiffMin": 581,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -69,16 +75,19 @@
    "zeit": "11:00",
    "heim": "FC Neukirchen-Vluyn 09/21 IV",
    "gast": "1. FC Lintfort III",
-   "tore": null,
+   "tore": {
+    "heim": 3,
+    "gast": 6
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -680,
+   "seitAnpfiffMin": 521,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -94,16 +103,19 @@
    "zeit": "13:00",
    "heim": "TV Asberg III",
    "gast": "OSC Rheinhausen III",
-   "tore": null,
+   "tore": {
+    "heim": 8,
+    "gast": 0
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -800,
+   "seitAnpfiffMin": 401,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -119,16 +131,19 @@
    "zeit": "13:30",
    "heim": "TV Asberg",
    "gast": "OSC Rheinhausen",
-   "tore": null,
+   "tore": {
+    "heim": 1,
+    "gast": 9
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -830,
+   "seitAnpfiffMin": 371,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -144,16 +159,19 @@
    "zeit": "14:00",
    "heim": "1. FC Lintfort II",
    "gast": "GSV Moers II",
-   "tore": null,
+   "tore": {
+    "heim": 2,
+    "gast": 8
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -860,
+   "seitAnpfiffMin": 341,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -169,16 +187,19 @@
    "zeit": "14:00",
    "heim": "1. FC Lintfort",
    "gast": "FC Neukirchen-Vluyn 09/21",
-   "tore": null,
+   "tore": {
+    "heim": 0,
+    "gast": 2
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -860,
+   "seitAnpfiffMin": 341,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -194,66 +215,19 @@
    "zeit": "14:00",
    "heim": "SV Straelen",
    "gast": "GSV Moers",
-   "tore": null,
+   "tore": {
+    "heim": 1,
+    "gast": 0
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -860,
+   "seitAnpfiffMin": 341,
    "laeuft": false,
-   "abgeschlossen": false
-  },
-  {
-   "quelle": "FuPa",
-   "sportart": "Fußball",
-   "url": "https://www.fupa.net/match/sv-alemannia-kamp-u15-1-tus-baerl-u15-1-261205",
-   "verein": "SV Alemannia Kamp",
-   "heimatverein": null,
-   "ort": "Kamp-Lintfort",
-   "zone": "kern",
-   "liga": "Kreisliga B",
-   "wettbewerb": "C-Junioren-Kreisliga A Moers",
-   "anpfiff": "2026-12-05T15:00:00+01:00",
-   "zeit": "14:00",
-   "heim": "SV Alemannia Kamp",
-   "gast": "TuS Baerl",
-   "tore": null,
-   "ereignisse": [],
-   "zuschauer": null,
-   "schiedsrichter": null,
-   "hatTicker": false,
-   "abschnitt": "PRE",
-   "hinweis": null,
-   "seitAnpfiffMin": -860,
-   "laeuft": false,
-   "abgeschlossen": false
-  },
-  {
-   "quelle": "FuPa",
-   "sportart": "Fußball",
-   "url": "https://www.fupa.net/match/vfl-repelen-u15-1-rumelner-tv-u15-1-261205",
-   "verein": "VFL Repelen 08",
-   "heimatverein": null,
-   "ort": "Moers",
-   "zone": "kern",
-   "liga": "Bezirksliga Gruppe 5",
-   "wettbewerb": "C-Junioren-Kreisliga A Moers",
-   "anpfiff": "2026-12-05T15:00:00+01:00",
-   "zeit": "14:00",
-   "heim": "VfL Repelen",
-   "gast": "Rumelner TV",
-   "tore": null,
-   "ereignisse": [],
-   "zuschauer": null,
-   "schiedsrichter": null,
-   "hatTicker": false,
-   "abschnitt": "PRE",
-   "hinweis": null,
-   "seitAnpfiffMin": -860,
-   "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -269,16 +243,75 @@
    "zeit": "14:00",
    "heim": "FC Neukirchen-Vluyn 09/21 II",
    "gast": "1. FC Lintfort II",
-   "tore": null,
+   "tore": {
+    "heim": 8,
+    "gast": 2
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -860,
+   "seitAnpfiffMin": 341,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
+  },
+  {
+   "quelle": "FuPa",
+   "sportart": "Fußball",
+   "url": "https://www.fupa.net/match/vfl-repelen-u15-1-rumelner-tv-u15-1-261205",
+   "verein": "VFL Repelen 08",
+   "heimatverein": null,
+   "ort": "Moers",
+   "zone": "kern",
+   "liga": "Bezirksliga Gruppe 5",
+   "wettbewerb": "C-Junioren-Kreisliga A Moers",
+   "anpfiff": "2026-12-05T15:00:00+01:00",
+   "zeit": "14:00",
+   "heim": "VfL Repelen",
+   "gast": "Rumelner TV",
+   "tore": {
+    "heim": 0,
+    "gast": 8
+   },
+   "ereignisse": [],
+   "zuschauer": null,
+   "schiedsrichter": null,
+   "hatTicker": false,
+   "abschnitt": "POST",
+   "hinweis": null,
+   "seitAnpfiffMin": 341,
+   "laeuft": false,
+   "abgeschlossen": true
+  },
+  {
+   "quelle": "FuPa",
+   "sportart": "Fußball",
+   "url": "https://www.fupa.net/match/sv-alemannia-kamp-u15-1-tus-baerl-u15-1-261205",
+   "verein": "SV Alemannia Kamp",
+   "heimatverein": null,
+   "ort": "Kamp-Lintfort",
+   "zone": "kern",
+   "liga": "Kreisliga B",
+   "wettbewerb": "C-Junioren-Kreisliga A Moers",
+   "anpfiff": "2026-12-05T15:00:00+01:00",
+   "zeit": "14:00",
+   "heim": "SV Alemannia Kamp",
+   "gast": "TuS Baerl",
+   "tore": {
+    "heim": 6,
+    "gast": 0
+   },
+   "ereignisse": [],
+   "zuschauer": null,
+   "schiedsrichter": null,
+   "hatTicker": false,
+   "abschnitt": "POST",
+   "hinweis": null,
+   "seitAnpfiffMin": 341,
+   "laeuft": false,
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -294,16 +327,19 @@
    "zeit": "14:00",
    "heim": "OSC Rheinhausen II",
    "gast": "TV Asberg II",
-   "tore": null,
+   "tore": {
+    "heim": 0,
+    "gast": 4
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -860,
+   "seitAnpfiffMin": 341,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -319,16 +355,19 @@
    "zeit": "14:00",
    "heim": "FC Moers-Meerfeld",
    "gast": "Rumelner TV III",
-   "tore": null,
+   "tore": {
+    "heim": 5,
+    "gast": 1
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -860,
+   "seitAnpfiffMin": 341,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -344,16 +383,19 @@
    "zeit": "14:00",
    "heim": "JSG Borth / Büderich II",
    "gast": "MSV Moers II",
-   "tore": null,
+   "tore": {
+    "heim": 0,
+    "gast": 17
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -860,
+   "seitAnpfiffMin": 341,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -369,16 +411,19 @@
    "zeit": "14:30",
    "heim": "MSV Moers",
    "gast": "JSG Borth / Büderich",
-   "tore": null,
+   "tore": {
+    "heim": 2,
+    "gast": 1
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -890,
+   "seitAnpfiffMin": 311,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -394,16 +439,19 @@
    "zeit": "16:00",
    "heim": "SpVgg Rheurdt-Schaephuysen",
    "gast": "SV Schwafheim",
-   "tore": null,
+   "tore": {
+    "heim": 5,
+    "gast": 10
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -980,
+   "seitAnpfiffMin": 221,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -419,16 +467,19 @@
    "zeit": "16:00",
    "heim": "TV Asberg II",
    "gast": "VfL Rheinhausen",
-   "tore": null,
+   "tore": {
+    "heim": 1,
+    "gast": 3
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -980,
+   "seitAnpfiffMin": 221,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   }
  ]
 }
