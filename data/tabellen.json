@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04T22:46:18.421Z",
+ "aktualisiert": "2026-12-05T08:29:22.821Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -74,8 +74,8 @@
      "siege": 8,
      "unentschieden": 3,
      "niederlagen": 4,
-     "tore": "38:27",
-     "differenz": 11,
+     "tore": "39:27",
+     "differenz": 12,
      "punkte": 27
     },
     {
@@ -218,8 +218,8 @@
      "siege": 1,
      "unentschieden": 3,
      "niederlagen": 11,
-     "tore": "20:41",
-     "differenz": -21,
+     "tore": "20:42",
+     "differenz": -22,
      "punkte": 6
     }
    ]
