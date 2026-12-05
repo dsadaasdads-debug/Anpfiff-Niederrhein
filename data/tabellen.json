@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05T08:29:22.821Z",
+ "aktualisiert": "2026-12-05T18:26:50.113Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -232,13 +232,13 @@
      "platz": 1,
      "verein": "DJK Arminia Klosterhardt",
      "teamId": "011MI97620000000VTVG0001VTR8C1K7",
-     "spiele": 9,
-     "siege": 8,
+     "spiele": 10,
+     "siege": 9,
      "unentschieden": 1,
      "niederlagen": 0,
-     "tore": "46:9",
-     "differenz": 37,
-     "punkte": 25
+     "tore": "55:11",
+     "differenz": 44,
+     "punkte": 28
     },
     {
      "platz": 2,
@@ -364,12 +364,12 @@
      "platz": 12,
      "verein": "JSG SV Straelen / SV Veert",
      "teamId": "011MIF5LV8000000VTVG0001VTR8C1K7",
-     "spiele": 10,
+     "spiele": 11,
      "siege": 1,
      "unentschieden": 1,
-     "niederlagen": 8,
-     "tore": "17:46",
-     "differenz": -29,
+     "niederlagen": 9,
+     "tore": "19:55",
+     "differenz": -36,
      "punkte": 4
     }
    ]
@@ -1400,6 +1400,18 @@
     },
     {
      "platz": 14,
+     "verein": "ETB SW Essen",
+     "teamId": "011MIBKRU0000000VTVG0001VTR8C1K7",
+     "spiele": 15,
+     "siege": 4,
+     "unentschieden": 3,
+     "niederlagen": 8,
+     "tore": "22:28",
+     "differenz": -6,
+     "punkte": 15
+    },
+    {
+     "platz": 15,
      "verein": "SV Scherpenberg",
      "teamId": "011MIB5RU0000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -1409,18 +1421,6 @@
      "tore": "19:28",
      "differenz": -9,
      "punkte": 15
-    },
-    {
-     "platz": 15,
-     "verein": "ETB SW Essen",
-     "teamId": "011MIBKRU0000000VTVG0001VTR8C1K7",
-     "spiele": 14,
-     "siege": 3,
-     "unentschieden": 3,
-     "niederlagen": 8,
-     "tore": "18:28",
-     "differenz": -10,
-     "punkte": 12
     },
     {
      "platz": 16,
@@ -1438,12 +1438,12 @@
      "platz": 17,
      "verein": "Holzheimer SG",
      "teamId": "011MIDAP84000000VTVG0001VTR8C1K7",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 2,
      "unentschieden": 1,
-     "niederlagen": 10,
-     "tore": "15:41",
-     "differenz": -26,
+     "niederlagen": 11,
+     "tore": "15:45",
+     "differenz": -30,
      "punkte": 7
     },
     {
@@ -1466,27 +1466,27 @@
    "zeilen": [
     {
      "platz": 1,
-     "verein": "SV 08/29 Friedrichsfeld",
-     "teamId": "011MICLEFK000000VTVG0001VTR8C1K7",
-     "spiele": 14,
+     "verein": "BW Dingden II",
+     "teamId": "011MIC7T8S000000VTVG0001VTR8C1K7",
+     "spiele": 15,
      "siege": 9,
-     "unentschieden": 4,
+     "unentschieden": 5,
      "niederlagen": 1,
-     "tore": "38:14",
-     "differenz": 24,
-     "punkte": 31
+     "tore": "37:15",
+     "differenz": 22,
+     "punkte": 32
     },
     {
      "platz": 2,
-     "verein": "BW Dingden II",
-     "teamId": "011MIC7T8S000000VTVG0001VTR8C1K7",
-     "spiele": 14,
-     "siege": 8,
-     "unentschieden": 5,
-     "niederlagen": 1,
-     "tore": "35:14",
-     "differenz": 21,
-     "punkte": 29
+     "verein": "SV 08/29 Friedrichsfeld",
+     "teamId": "011MICLEFK000000VTVG0001VTR8C1K7",
+     "spiele": 15,
+     "siege": 9,
+     "unentschieden": 4,
+     "niederlagen": 2,
+     "tore": "39:16",
+     "differenz": 23,
+     "punkte": 31
     },
     {
      "platz": 3,
@@ -2546,15 +2546,6 @@
    "staffelId": null,
    "naechste": [
     {
-     "datum": "Samstag, 05.12.2026 - 13:00 Uhr",
-     "wettbewerb": "Futsal-Niederrheinliga",
-     "heim": "FC Mattheck Moers",
-     "gast": "DJK SG Altenessen",
-     "url": "https://www.fussball.de/spiel/fc-mattheck-moers-djk-sg-altenessen/-/spiel/031OPNR3LO000000VS5489BTVV1LNS7C",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
      "datum": "Samstag, 12.12.2026 - 19:00 Uhr",
      "wettbewerb": "Futsal-Niederrheinliga",
      "heim": "FC Mattheck Moers",
@@ -2589,9 +2580,27 @@
      "url": "https://www.fussball.de/spiel/fc-mattheck-moers-ff-m%27gladbach-07-ii/-/spiel/031OPNR3MK000000VS5489BTVV1LNS7C",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Samstag, 06.02.2027 - ** Uhr",
+     "wettbewerb": "Futsal-Niederrheinliga",
+     "heim": "GTSV Essen",
+     "gast": "FC Mattheck Moers",
+     "url": "https://www.fussball.de/spiel/gtsv-essen-fc-mattheck-moers/-/spiel/031OPNR3Q0000000VS5489BTVV1LNS7C",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 05.12.2026 - 13:00 Uhr",
+     "wettbewerb": "Futsal-Niederrheinliga",
+     "heim": "FC Mattheck Moers",
+     "gast": "DJK SG Altenessen",
+     "url": "https://www.fussball.de/spiel/fc-mattheck-moers-djk-sg-altenessen/-/spiel/031OPNR3LO000000VS5489BTVV1LNS7C",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Samstag, 21.11.2026 - 12:15 Uhr",
      "wettbewerb": "Futsal-Niederrheinliga",
@@ -2625,15 +2634,6 @@
      "heim": "VfL Benrath",
      "gast": "FC Mattheck Moers",
      "url": "https://www.fussball.de/spiel/vfl-benrath-fc-mattheck-moers/-/spiel/031OPNR37C000000VS5489BTVV1LNS7C",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Samstag, 03.10.2026 - 18:00 Uhr",
-     "wettbewerb": "Futsal-Niederrheinliga",
-     "heim": "FF M'gladbach 07 II",
-     "gast": "FC Mattheck Moers",
-     "url": "https://www.fussball.de/spiel/ff-m%27gladbach-07-ii-fc-mattheck-moers/-/spiel/031OPNR318000000VS5489BTVV1LNS7C",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4502,7 +4502,7 @@
    "teamUrl": "https://www.fussball.de/mannschaft/sv-scherpenberg-sv-scherpenberg-1921-niederrhein/-/saison/2627/team-id/011MIB5RU0000000VTVG0001VTR8C1K7",
    "liga": "Oberliga Niederrhein",
    "spielklasse": "Oberliga Niederrhein",
-   "platz": 14,
+   "platz": 15,
    "punkte": 15,
    "torverhaeltnis": "19:28",
    "staffelId": "0311F9LVPS00000FVS5489BUVVARDA0V-G",
@@ -5089,11 +5089,11 @@
      "hinweis": null
     },
     {
-     "datum": "Donnerstag, 21.01.2027 - 20:00 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "FC Neukirchen-Vluyn II",
+     "datum": "Sonntag, 17.01.2027 - 15:00 Uhr",
+     "wettbewerb": "Landesfreundschaftsspiele",
+     "heim": "DJK Arminia Klosterhardt",
      "gast": "TUS Xanten",
-     "url": "https://www.fussball.de/spiel/fc-neukirchen-vluyn-ii-tus-xanten/-/spiel/032EJ7GG6S000000VS5489BUVSGKI48U",
+     "url": "https://www.fussball.de/spiel/djk-arminia-klosterhardt-tus-xanten/-/spiel/032TLT00Q4000000VS5489BTVV1E3JJR",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
