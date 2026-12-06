@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05T18:26:50.113Z",
+ "aktualisiert": "2026-12-06T00:35:55.260Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -602,6 +602,30 @@
    "zeilen": [
     {
      "platz": 1,
+     "verein": "FSV Duisburg",
+     "teamId": "011MIFCRO8000000VTVG0001VTR8C1K7",
+     "spiele": 15,
+     "siege": 12,
+     "unentschieden": 2,
+     "niederlagen": 1,
+     "tore": "65:18",
+     "differenz": 47,
+     "punkte": 38
+    },
+    {
+     "platz": 2,
+     "verein": "SV Fortuna Bottrop",
+     "teamId": "011MI96Q1S000000VTVG0001VTR8C1K7",
+     "spiele": 15,
+     "siege": 11,
+     "unentschieden": 2,
+     "niederlagen": 2,
+     "tore": "77:29",
+     "differenz": 48,
+     "punkte": 35
+    },
+    {
+     "platz": 3,
      "verein": "Spvgg. Sterkrade-Nord",
      "teamId": "011MIEFJGO000000VTVG0001VTR8C1K7",
      "spiele": 15,
@@ -611,30 +635,6 @@
      "tore": "62:16",
      "differenz": 46,
      "punkte": 35
-    },
-    {
-     "platz": 2,
-     "verein": "FSV Duisburg",
-     "teamId": "011MIFCRO8000000VTVG0001VTR8C1K7",
-     "spiele": 14,
-     "siege": 11,
-     "unentschieden": 2,
-     "niederlagen": 1,
-     "tore": "61:18",
-     "differenz": 43,
-     "punkte": 35
-    },
-    {
-     "platz": 3,
-     "verein": "SV Fortuna Bottrop",
-     "teamId": "011MI96Q1S000000VTVG0001VTR8C1K7",
-     "spiele": 14,
-     "siege": 10,
-     "unentschieden": 2,
-     "niederlagen": 2,
-     "tore": "72:27",
-     "differenz": 45,
-     "punkte": 32
     },
     {
      "platz": 4,
@@ -748,28 +748,16 @@
      "platz": 13,
      "verein": "VFB Homberg II",
      "teamId": "011MI9I87C000000VTVG0001VTR8C1K7",
-     "spiele": 14,
+     "spiele": 15,
      "siege": 5,
      "unentschieden": 1,
-     "niederlagen": 8,
-     "tore": "36:39",
-     "differenz": -3,
+     "niederlagen": 9,
+     "tore": "38:44",
+     "differenz": -6,
      "punkte": 16
     },
     {
      "platz": 14,
-     "verein": "SF Hamborn 07",
-     "teamId": "011MIC2OFK000000VTVG0001VTR8C1K7",
-     "spiele": 14,
-     "siege": 4,
-     "unentschieden": 2,
-     "niederlagen": 8,
-     "tore": "38:51",
-     "differenz": -13,
-     "punkte": 14
-    },
-    {
-     "platz": 15,
      "verein": "Dostlukspor Bottrop",
      "teamId": "011MI9UE40000000VTVG0001VTR8C1K7",
      "spiele": 15,
@@ -778,6 +766,18 @@
      "niederlagen": 9,
      "tore": "29:45",
      "differenz": -16,
+     "punkte": 14
+    },
+    {
+     "platz": 15,
+     "verein": "SF Hamborn 07",
+     "teamId": "011MIC2OFK000000VTVG0001VTR8C1K7",
+     "spiele": 15,
+     "siege": 4,
+     "unentschieden": 2,
+     "niederlagen": 9,
+     "tore": "38:55",
+     "differenz": -17,
      "punkte": 14
     },
     {
@@ -1340,6 +1340,18 @@
     },
     {
      "platz": 9,
+     "verein": "Krefelder FC Uerdingen",
+     "teamId": "011MIA4KF4000000VTVG0001VTR8C1K7",
+     "spiele": 14,
+     "siege": 6,
+     "unentschieden": 2,
+     "niederlagen": 6,
+     "tore": "28:18",
+     "differenz": 10,
+     "punkte": 20
+    },
+    {
+     "platz": 10,
      "verein": "Sportfreunde Baumberg",
      "teamId": "011MIF5I1C000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -1351,7 +1363,7 @@
      "punkte": 20
     },
     {
-     "platz": 10,
+     "platz": 11,
      "verein": "Wuppertaler SV",
      "teamId": "011MIB4F8S000000VTVG0001VTR8C1K7",
      "spiele": 13,
@@ -1363,7 +1375,7 @@
      "punkte": 19
     },
     {
-     "platz": 11,
+     "platz": 12,
      "verein": "VfL Viktoria Jüchen-Garzweiler",
      "teamId": "011MICDOHK000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -1373,18 +1385,6 @@
      "tore": "26:29",
      "differenz": -3,
      "punkte": 19
-    },
-    {
-     "platz": 12,
-     "verein": "Krefelder FC Uerdingen",
-     "teamId": "011MIA4KF4000000VTVG0001VTR8C1K7",
-     "spiele": 13,
-     "siege": 5,
-     "unentschieden": 2,
-     "niederlagen": 6,
-     "tore": "24:17",
-     "differenz": 7,
-     "punkte": 17
     },
     {
      "platz": 13,
@@ -1426,12 +1426,12 @@
      "platz": 16,
      "verein": "FC Büderich",
      "teamId": "011MID3PO0000000VTVG0001VTR8C1K7",
-     "spiele": 14,
+     "spiele": 15,
      "siege": 2,
      "unentschieden": 4,
-     "niederlagen": 8,
-     "tore": "15:39",
-     "differenz": -24,
+     "niederlagen": 9,
+     "tore": "16:43",
+     "differenz": -27,
      "punkte": 10
     },
     {
@@ -2327,7 +2327,7 @@
      "hinweis": null
     },
     {
-     "datum": "Samstag, 12.12.2026 - 16:30 Uhr",
+     "datum": "Samstag, 12.12.2026 - 15:30 Uhr",
      "wettbewerb": "Landesliga",
      "heim": "1. FC Lintfort",
      "gast": "Duisburger FV 08",
