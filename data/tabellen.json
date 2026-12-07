@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T09:00:07.326Z",
+ "aktualisiert": "2026-12-07T23:19:37.540Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -2428,6 +2428,15 @@
    "staffelId": "031PMKJ4BK000004VS5489BTVT8K11BC-G",
    "naechste": [
     {
+     "datum": "Sonntag, 13.12.2026 - 11:00 Uhr",
+     "wettbewerb": "Landesliga",
+     "heim": "PSV Wesel",
+     "gast": "1.FC Lintfort",
+     "url": "https://www.fussball.de/spiel/psv-wesel-1fc-lintfort/-/spiel/031SUR0N4K000000VS5489BTVT7QHFUC",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 21.02.2027 - 11:00 Uhr",
      "wettbewerb": "Landesliga",
      "heim": "1.FC Lintfort",
@@ -2460,15 +2469,6 @@
      "heim": "SuS 09 Dinslaken",
      "gast": "1.FC Lintfort",
      "url": "https://www.fussball.de/spiel/sus-09-dinslaken-1fc-lintfort/-/spiel/031SUR0RKK000000VS5489BTVT7QHFUC",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 11.04.2027 - 11:00 Uhr",
-     "wettbewerb": "Landesliga",
-     "heim": "1.FC Lintfort",
-     "gast": "SV Budberg",
-     "url": "https://www.fussball.de/spiel/1fc-lintfort-sv-budberg-i/-/spiel/031SUR0RF8000000VS5489BTVT7QHFUC",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -3047,15 +3047,6 @@
      "hinweis": null
     },
     {
-     "datum": "Mittwoch, 25.11.2026 - 19:30 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "FC Viktoria Alpen",
-     "url": "https://www.fussball.de/spiel/sv-millingen-fc-viktoria-alpen/-/spiel/031H9RCESO000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
-    },
-    {
      "datum": "Sonntag, 15.11.2026 - 15:30 Uhr",
      "wettbewerb": "Kreisliga A",
      "heim": "MSV Moers",
@@ -3070,6 +3061,15 @@
      "heim": "SSV Rheintreu Lüttingen",
      "gast": "FC Viktoria Alpen",
      "url": "https://www.fussball.de/spiel/ssv-rheintreu-luettingen-fc-viktoria-alpen/-/spiel/031H9RCAFC000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Donnerstag, 05.11.2026 - 20:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "VfL Rheinhausen",
+     "gast": "FC Viktoria Alpen",
+     "url": "https://www.fussball.de/spiel/vfl-rheinhausen-fc-viktoria-alpen/-/spiel/031H9RCB7S000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -3200,7 +3200,7 @@
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
     {
-     "datum": "Sonntag, 13.12.2026 - 15:30 Uhr",
+     "datum": "Sonntag, 13.12.2026 - 16:00 Uhr",
      "wettbewerb": "Kreisliga A",
      "heim": "TV Asberg I",
      "gast": "MSV Moers",
@@ -3418,6 +3418,15 @@
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
     {
+     "datum": "Donnerstag, 10.12.2026 - 19:30 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SV Millingen",
+     "gast": "SpVgg. Rheurdt-Schaephuysen",
+     "url": "https://www.fussball.de/spiel/sv-millingen-spvgg-rheurdt-schaephuysen/-/spiel/031H9RC9LK000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 13.12.2026 - 13:00 Uhr",
      "wettbewerb": "Kreisliga A",
      "heim": "ESV Hohenbudberg",
@@ -3450,15 +3459,6 @@
      "heim": "SV Menzelen",
      "gast": "SpVgg. Rheurdt-Schaephuysen",
      "url": "https://www.fussball.de/spiel/sv-menzelen-spvgg-rheurdt-schaephuysen/-/spiel/031H9RCNQ0000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.03.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SpVgg. Rheurdt-Schaephuysen",
-     "gast": "Rumelner TV",
-     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-rumelner-tv/-/spiel/031H9RCMLK000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4081,6 +4081,15 @@
      "hinweis": null
     },
     {
+     "datum": "Sonntag, 24.01.2027 - 15:00 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "SV Nütterden",
+     "gast": "SV Issum",
+     "url": "https://www.fussball.de/spiel/sv-nuetterden-sv-issum/-/spiel/032U9VCM2O000000VS5489BTVV1E3JJR",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Samstag, 30.01.2027 - 13:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SV Issum",
@@ -4104,15 +4113,6 @@
      "heim": "SV Issum",
      "gast": "SV Walbeck",
      "url": "https://www.fussball.de/spiel/sv-issum-sv-walbeck/-/spiel/032EAHQ7RK000000VS5489BTVU989P58",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.02.2027 - 15:30 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "SV Issum",
-     "gast": "Uedemer SV",
-     "url": "https://www.fussball.de/spiel/sv-issum-uedemer-sv/-/spiel/032EAIGC48000000VS5489BTVU989P58",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4290,11 +4290,29 @@
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
     {
+     "datum": "Donnerstag, 10.12.2026 - 19:30 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SV Millingen",
+     "gast": "SpVgg. Rheurdt-Schaephuysen",
+     "url": "https://www.fussball.de/spiel/sv-millingen-spvgg-rheurdt-schaephuysen/-/spiel/031H9RC9LK000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Samstag, 12.12.2026 - 15:00 Uhr",
      "wettbewerb": "Kreisliga A",
      "heim": "SV Millingen",
      "gast": "SSV Rheintreu Lüttingen",
      "url": "https://www.fussball.de/spiel/sv-millingen-ssv-rheintreu-luettingen/-/spiel/031H9RCPBO000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Dienstag, 15.12.2026 - 19:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "FC Viktoria Alpen",
+     "gast": "SV Millingen",
+     "url": "https://www.fussball.de/spiel/fc-viktoria-alpen-sv-millingen/-/spiel/031H9RCESO000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
     },
@@ -4315,36 +4333,9 @@
      "url": "https://www.fussball.de/spiel/sv-budberg-iii-sv-millingen/-/spiel/032DR6GC0G000000VS5489BUVSGKI48U",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 28.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "FC Viktoria Alpen",
-     "gast": "SV Millingen",
-     "url": "https://www.fussball.de/spiel/fc-viktoria-alpen-sv-millingen/-/spiel/031H9RCONG000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 07.03.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "FC Neukirchen-Vluyn II",
-     "url": "https://www.fussball.de/spiel/sv-millingen-fc-neukirchen-vluyn-ii/-/spiel/031H9RCO60000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ],
    "letzte": [
-    {
-     "datum": "Sonntag, 06.12.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "SpVgg. Rheurdt-Schaephuysen",
-     "url": "https://www.fussball.de/spiel/sv-millingen-spvgg-rheurdt-schaephuysen/-/spiel/031H9RC9LK000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
-    },
     {
      "datum": "Sonntag, 29.11.2026 - 14:30 Uhr",
      "wettbewerb": "Kreisliga A",
@@ -4353,15 +4344,6 @@
      "url": "https://www.fussball.de/spiel/vfl-rheinhausen-sv-millingen/-/spiel/031H9RC9UG000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Mittwoch, 25.11.2026 - 19:30 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "FC Viktoria Alpen",
-     "url": "https://www.fussball.de/spiel/sv-millingen-fc-viktoria-alpen/-/spiel/031H9RCESO000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
     },
     {
      "datum": "Sonntag, 15.11.2026 - 15:00 Uhr",
@@ -4378,6 +4360,24 @@
      "heim": "SV Sonsbeck II",
      "gast": "SV Millingen",
      "url": "https://www.fussball.de/spiel/sv-sonsbeck-ii-sv-millingen/-/spiel/031H9RCAKK000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 25.10.2026 - 15:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SV Millingen",
+     "gast": "TV Asberg I",
+     "url": "https://www.fussball.de/spiel/sv-millingen-tv-asberg-i/-/spiel/031H9RCASC000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 18.10.2026 - 15:30 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "Rumelner TV",
+     "gast": "SV Millingen",
+     "url": "https://www.fussball.de/spiel/rumelner-tv-sv-millingen/-/spiel/031H9RCB28000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -5162,7 +5162,7 @@
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
     {
-     "datum": "Sonntag, 13.12.2026 - 15:30 Uhr",
+     "datum": "Sonntag, 13.12.2026 - 16:00 Uhr",
      "wettbewerb": "Kreisliga A",
      "heim": "TV Asberg I",
      "gast": "MSV Moers",
