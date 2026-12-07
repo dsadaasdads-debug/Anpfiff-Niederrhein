@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06T18:17:42.316Z",
+ "aktualisiert": "2026-12-07T00:41:13.612Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -266,6 +266,18 @@
     },
     {
      "platz": 4,
+     "verein": "FSV Duisburg",
+     "teamId": "011MIEMHS8000000VTVG0001VTR8C1K7",
+     "spiele": 11,
+     "siege": 6,
+     "unentschieden": 2,
+     "niederlagen": 3,
+     "tore": "30:19",
+     "differenz": 11,
+     "punkte": 20
+    },
+    {
+     "platz": 5,
      "verein": "FC Neukirchen-Vluyn",
      "teamId": "023UVPVJ9C000000VS548984VSVTAEJ3",
      "spiele": 11,
@@ -277,28 +289,16 @@
      "punkte": 20
     },
     {
-     "platz": 5,
+     "platz": 6,
      "verein": "SV Budberg",
      "teamId": "011MIF5K20000000VTVG0001VTR8C1K7",
-     "spiele": 8,
+     "spiele": 9,
      "siege": 6,
      "unentschieden": 1,
-     "niederlagen": 1,
-     "tore": "38:20",
-     "differenz": 18,
+     "niederlagen": 2,
+     "tore": "41:24",
+     "differenz": 17,
      "punkte": 19
-    },
-    {
-     "platz": 6,
-     "verein": "FSV Duisburg",
-     "teamId": "011MIEMHS8000000VTVG0001VTR8C1K7",
-     "spiele": 10,
-     "siege": 5,
-     "unentschieden": 2,
-     "niederlagen": 3,
-     "tore": "26:16",
-     "differenz": 10,
-     "punkte": 17
     },
     {
      "platz": 7,
@@ -1156,13 +1156,13 @@
      "platz": 12,
      "verein": "SC Rheinkamp",
      "teamId": "011MIDP8N4000000VTVG0001VTR8C1K7",
-     "spiele": 13,
-     "siege": 4,
+     "spiele": 14,
+     "siege": 5,
      "unentschieden": 4,
      "niederlagen": 5,
-     "tore": "31:31",
-     "differenz": 0,
-     "punkte": 16
+     "tore": "37:31",
+     "differenz": 6,
+     "punkte": 19
     },
     {
      "platz": 13,
@@ -1216,12 +1216,12 @@
      "platz": 17,
      "verein": "VfL Rheinhausen III",
      "teamId": "031BQIOKV4000000VS5489BSVU7CJV8J",
-     "spiele": 14,
+     "spiele": 15,
      "siege": 1,
      "unentschieden": 0,
-     "niederlagen": 13,
-     "tore": "18:124",
-     "differenz": -106,
+     "niederlagen": 14,
+     "tore": "18:130",
+     "differenz": -112,
      "punkte": 3
     },
     {
@@ -1948,13 +1948,13 @@
      "platz": 6,
      "verein": "SV Walbeck",
      "teamId": "011MIE876K000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 7,
+     "spiele": 16,
+     "siege": 8,
      "unentschieden": 2,
      "niederlagen": 6,
-     "tore": "39:38",
-     "differenz": 1,
-     "punkte": 23
+     "tore": "44:39",
+     "differenz": 5,
+     "punkte": 26
     },
     {
      "platz": 7,
@@ -2056,12 +2056,12 @@
      "platz": 15,
      "verein": "TSV Nieukerk",
      "teamId": "011MIE0NA8000000VTVG0001VTR8C1K7",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 2,
      "unentschieden": 1,
-     "niederlagen": 10,
-     "tore": "26:48",
-     "differenz": -22,
+     "niederlagen": 11,
+     "tore": "27:53",
+     "differenz": -26,
      "punkte": 7
     },
     {
@@ -3304,8 +3304,8 @@
    "liga": "KL C Gruppe 2",
    "spielklasse": "Kreisliga C",
    "platz": 12,
-   "punkte": 16,
-   "torverhaeltnis": "31:31",
+   "punkte": 19,
+   "torverhaeltnis": "37:31",
    "staffelId": "031HJBKB28000004VS5489BTVVG7L386-G",
    "naechste": [
     {
