@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T23:19:37.540Z",
+ "aktualisiert": "2026-12-08T11:18:50.109Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -2168,6 +2168,18 @@
     },
     {
      "platz": 8,
+     "verein": "SV Menzelen II",
+     "teamId": "01DN339CDC000000VV0AG80NVSQ3PCMQ",
+     "spiele": 13,
+     "siege": 5,
+     "unentschieden": 3,
+     "niederlagen": 5,
+     "tore": "24:27",
+     "differenz": -3,
+     "punkte": 18
+    },
+    {
+     "platz": 9,
      "verein": "Büdericher SV II",
      "teamId": "01SIFVG3E8000000VS548984VVMI9KVG",
      "spiele": 13,
@@ -2179,7 +2191,7 @@
      "punkte": 18
     },
     {
-     "platz": 9,
+     "platz": 10,
      "verein": "SV Rheinkraft Ginderich",
      "teamId": "011MIB5TAO000000VTVG0001VTR8C1K7",
      "spiele": 13,
@@ -2191,7 +2203,7 @@
      "punkte": 17
     },
     {
-     "platz": 10,
+     "platz": 11,
      "verein": "SC Rheinkamp II",
      "teamId": "01SIQFBN18000000VS548984VVMI9KVG",
      "spiele": 13,
@@ -2201,18 +2213,6 @@
      "tore": "43:32",
      "differenz": 11,
      "punkte": 16
-    },
-    {
-     "platz": 11,
-     "verein": "SV Menzelen II",
-     "teamId": "01DN339CDC000000VV0AG80NVSQ3PCMQ",
-     "spiele": 12,
-     "siege": 4,
-     "unentschieden": 3,
-     "niederlagen": 5,
-     "tore": "22:27",
-     "differenz": -5,
-     "punkte": 15
     },
     {
      "platz": 12,
@@ -2266,12 +2266,12 @@
      "platz": 16,
      "verein": "1.FC Lintfort III",
      "teamId": "02M95SI48G000000VS5489B2VURM3E5J",
-     "spiele": 12,
+     "spiele": 13,
      "siege": 0,
      "unentschieden": 0,
-     "niederlagen": 12,
-     "tore": "12:92",
-     "differenz": -80,
+     "niederlagen": 13,
+     "tore": "12:94",
+     "differenz": -82,
      "punkte": 0
     },
     {
@@ -2518,15 +2518,6 @@
      "url": "https://www.fussball.de/spiel/sv-orsoy-concordia-rheinberg/-/spiel/031F91HMG0000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": "Absetzung"
-    },
-    {
-     "datum": "Sonntag, 07.06.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "Concordia Rheinberg",
-     "gast": "TV Asberg",
-     "url": "https://www.fussball.de/spiel/concordia-rheinberg-tv-asberg/-/spiel/02TSPTNTQS000000VS5489BUVVJ8R9DS",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ]
   },
@@ -2991,6 +2982,15 @@
      "hinweis": null
     },
     {
+     "datum": "Dienstag, 15.12.2026 - 19:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "FC Viktoria Alpen",
+     "gast": "SV Millingen",
+     "url": "https://www.fussball.de/spiel/fc-viktoria-alpen-sv-millingen/-/spiel/031H9RCESO000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 24.01.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "TV Kapellen",
@@ -3014,15 +3014,6 @@
      "heim": "TV Jahn Hiesfeld",
      "gast": "FC Viktoria Alpen",
      "url": "https://www.fussball.de/spiel/tv-jahn-hiesfeld-fc-viktoria-alpen/-/spiel/032BA9OITK000000VS5489BUVV5V31CI",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 21.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "FC Viktoria Alpen",
-     "gast": "SV Issum",
-     "url": "https://www.fussball.de/spiel/fc-viktoria-alpen-sv-issum/-/spiel/0324SU5C4S000000VS5489BUVV5UN1SE",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -3465,15 +3456,6 @@
    ],
    "letzte": [
     {
-     "datum": "Sonntag, 06.12.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "SpVgg. Rheurdt-Schaephuysen",
-     "url": "https://www.fussball.de/spiel/sv-millingen-spvgg-rheurdt-schaephuysen/-/spiel/031H9RC9LK000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
-    },
-    {
      "datum": "Samstag, 28.11.2026 - 15:00 Uhr",
      "wettbewerb": "Kreisliga A",
      "heim": "SpVgg. Rheurdt-Schaephuysen",
@@ -3506,6 +3488,15 @@
      "heim": "SpVgg. Rheurdt-Schaephuysen",
      "gast": "TUS Xanten",
      "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-tus-xanten/-/spiel/032I3DL55G000000VS5489BUVSGKI48U",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 08.11.2026 - 15:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SpVgg. Rheurdt-Schaephuysen",
+     "gast": "FC Neukirchen-Vluyn II",
+     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-fc-neukirchen-vluyn-ii/-/spiel/031H9RCAGK000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4635,6 +4626,15 @@
      "hinweis": null
     },
     {
+     "datum": "Sonntag, 31.01.2027 - 15:00 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "Hülser SV",
+     "gast": "SV Schwafheim",
+     "url": "https://www.fussball.de/spiel/huelser-sv-sv-schwafheim/-/spiel/032UK0TN88000000VS5489BTVVR6862L",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Samstag, 06.02.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SC Schiefbahn",
@@ -4650,16 +4650,7 @@
      "gast": "SV Schwafheim",
      "url": "https://www.fussball.de/spiel/svg-neuss-weissenberg-ii-sv-schwafheim/-/spiel/032HHV2B0S000000VS5489BUVSGKI48U",
      "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 28.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SpVgg. Rheurdt-Schaephuysen",
-     "gast": "SV Schwafheim",
-     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-sv-schwafheim/-/spiel/031H9RCOFK000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
+     "hinweis": "Absetzung"
     }
    ],
    "letzte": [
