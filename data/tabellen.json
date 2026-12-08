@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-08T11:18:50.109Z",
+ "aktualisiert": "2026-12-08T23:48:52.594Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -380,6 +380,18 @@
    "zeilen": [
     {
      "platz": 1,
+     "verein": "Rumelner TV II",
+     "teamId": "011MIF5OBC000000VTVG0001VTR8C1K7",
+     "spiele": 15,
+     "siege": 12,
+     "unentschieden": 1,
+     "niederlagen": 2,
+     "tore": "71:23",
+     "differenz": 48,
+     "punkte": 37
+    },
+    {
+     "platz": 2,
      "verein": "TuS Borth",
      "teamId": "011MIAIST4000000VTVG0001VTR8C1K7",
      "spiele": 15,
@@ -391,7 +403,7 @@
      "punkte": 36
     },
     {
-     "platz": 2,
+     "platz": 3,
      "verein": "VfL Rheinhausen II",
      "teamId": "02Q1FNPOVS000000VS5489B2VT450JFN",
      "spiele": 15,
@@ -401,18 +413,6 @@
      "tore": "71:22",
      "differenz": 49,
      "punkte": 36
-    },
-    {
-     "platz": 3,
-     "verein": "Rumelner TV II",
-     "teamId": "011MIF5OBC000000VTVG0001VTR8C1K7",
-     "spiele": 14,
-     "siege": 11,
-     "unentschieden": 1,
-     "niederlagen": 2,
-     "tore": "65:21",
-     "differenz": 44,
-     "punkte": 34
     },
     {
      "platz": 4,
@@ -454,12 +454,12 @@
      "platz": 7,
      "verein": "TV Kapellen",
      "teamId": "01HIS24VFS000000VV0AG80NVT6JKAPB",
-     "spiele": 14,
+     "spiele": 15,
      "siege": 9,
      "unentschieden": 2,
-     "niederlagen": 3,
-     "tore": "47:21",
-     "differenz": 26,
+     "niederlagen": 4,
+     "tore": "49:27",
+     "differenz": 22,
      "punkte": 29
     },
     {
@@ -1156,12 +1156,12 @@
      "platz": 12,
      "verein": "SC Rheinkamp",
      "teamId": "011MIDP8N4000000VTVG0001VTR8C1K7",
-     "spiele": 14,
+     "spiele": 15,
      "siege": 5,
      "unentschieden": 4,
-     "niederlagen": 5,
-     "tore": "37:31",
-     "differenz": 6,
+     "niederlagen": 6,
+     "tore": "40:35",
+     "differenz": 5,
      "punkte": 19
     },
     {
@@ -1178,6 +1178,18 @@
     },
     {
      "platz": 14,
+     "verein": "SuS Rayen",
+     "teamId": "011MIA98AS000000VTVG0001VTR8C1K7",
+     "spiele": 15,
+     "siege": 2,
+     "unentschieden": 4,
+     "niederlagen": 9,
+     "tore": "42:58",
+     "differenz": -16,
+     "punkte": 10
+    },
+    {
+     "platz": 15,
      "verein": "FC Rot-Weiß Moers II",
      "teamId": "011MI9IARO000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -1187,18 +1199,6 @@
      "tore": "12:68",
      "differenz": -56,
      "punkte": 10
-    },
-    {
-     "platz": 15,
-     "verein": "SuS Rayen",
-     "teamId": "011MIA98AS000000VTVG0001VTR8C1K7",
-     "spiele": 14,
-     "siege": 1,
-     "unentschieden": 4,
-     "niederlagen": 9,
-     "tore": "38:55",
-     "differenz": -17,
-     "punkte": 7
     },
     {
      "platz": 16,
@@ -2084,6 +2084,18 @@
    "zeilen": [
     {
      "platz": 1,
+     "verein": "TuS Borth II",
+     "teamId": "011MIB16NS000000VTVG0001VTR8C1K7",
+     "spiele": 13,
+     "siege": 11,
+     "unentschieden": 0,
+     "niederlagen": 2,
+     "tore": "72:9",
+     "differenz": 63,
+     "punkte": 33
+    },
+    {
+     "platz": 2,
      "verein": "SpVgg. Rheurdt-Schaephuysen II",
      "teamId": "02Q88TMF08000000VS5489B1VURITBKO",
      "spiele": 12,
@@ -2093,18 +2105,6 @@
      "tore": "75:10",
      "differenz": 65,
      "punkte": 32
-    },
-    {
-     "platz": 2,
-     "verein": "TuS Borth II",
-     "teamId": "011MIB16NS000000VTVG0001VTR8C1K7",
-     "spiele": 12,
-     "siege": 10,
-     "unentschieden": 0,
-     "niederlagen": 2,
-     "tore": "67:9",
-     "differenz": 58,
-     "punkte": 30
     },
     {
      "platz": 3,
@@ -2146,12 +2146,12 @@
      "platz": 6,
      "verein": "SV Viktoria Birten II",
      "teamId": "01A2HO9954000000VV0AG80NVSEJ47CH",
-     "spiele": 12,
+     "spiele": 13,
      "siege": 6,
      "unentschieden": 1,
-     "niederlagen": 5,
-     "tore": "29:27",
-     "differenz": 2,
+     "niederlagen": 6,
+     "tore": "29:32",
+     "differenz": -3,
      "punkte": 19
     },
     {
@@ -2327,7 +2327,7 @@
      "hinweis": null
     },
     {
-     "datum": "Samstag, 19.12.2026 - 15:00 Uhr",
+     "datum": "Samstag, 19.12.2026 - 14:30 Uhr",
      "wettbewerb": "Landesliga",
      "heim": "VfB Bottrop",
      "gast": "1. FC Lintfort",
@@ -3215,7 +3215,7 @@
      "gast": "MSV Moers",
      "url": "https://www.fussball.de/spiel/tsv-bruckhausen-msv-moers/-/spiel/032I23UP94000000VS5489BTVU989P58",
      "ergebnisVerschleiert": false,
-     "hinweis": null
+     "hinweis": "Absetzung"
     },
     {
      "datum": "Sonntag, 28.02.2027 - 15:00 Uhr",
@@ -3296,18 +3296,9 @@
    "spielklasse": "Kreisliga C",
    "platz": 12,
    "punkte": 19,
-   "torverhaeltnis": "37:31",
+   "torverhaeltnis": "40:35",
    "staffelId": "031HJBKB28000004VS5489BTVVG7L386-G",
    "naechste": [
-    {
-     "datum": "Dienstag, 08.12.2026 - 19:30 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SuS Rayen",
-     "gast": "SC Rheinkamp",
-     "url": "https://www.fussball.de/spiel/sus-rayen-sc-rheinkamp/-/spiel/031I6OUT38000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Sonntag, 13.12.2026 - 13:00 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -3343,9 +3334,27 @@
      "url": "https://www.fussball.de/spiel/sv-alemannia-kamp-ii-sc-rheinkamp/-/spiel/031I6OVDQC000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 21.02.2027 - 13:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SC Rheinkamp",
+     "gast": "FC Rot-Weiß Moers II",
+     "url": "https://www.fussball.de/spiel/sc-rheinkamp-fc-rot-weiss-moers-ii/-/spiel/031I6OVD6S000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Dienstag, 08.12.2026 - 20:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SC Rheinkamp",
+     "gast": "SuS Rayen",
+     "url": "https://www.fussball.de/spiel/sc-rheinkamp-sus-rayen/-/spiel/031I6OUT38000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Sonntag, 06.12.2026 - 16:00 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -3379,15 +3388,6 @@
      "heim": "FC Rumeln-Kaldenhausen II",
      "gast": "SC Rheinkamp",
      "url": "https://www.fussball.de/spiel/fc-rumeln-kaldenhausen-ii-sc-rheinkamp/-/spiel/031I6OUTHG000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 25.10.2026 - 13:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SC Rheinkamp",
-     "gast": "VfL Repelen II",
-     "url": "https://www.fussball.de/spiel/sc-rheinkamp-vfl-repelen-ii/-/spiel/031I6OUTR8000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -3621,20 +3621,11 @@
    "teamUrl": "https://www.fussball.de/mannschaft/sus-rayen-sus-rayen-1945-niederrhein/-/saison/2627/team-id/011MIA98AS000000VTVG0001VTR8C1K7",
    "liga": "KL C Gruppe 2",
    "spielklasse": "Kreisliga C",
-   "platz": 15,
-   "punkte": 7,
-   "torverhaeltnis": "38:55",
+   "platz": 14,
+   "punkte": 10,
+   "torverhaeltnis": "42:58",
    "staffelId": "031HJBKB28000004VS5489BTVVG7L386-G",
    "naechste": [
-    {
-     "datum": "Dienstag, 08.12.2026 - 19:30 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SuS Rayen",
-     "gast": "SC Rheinkamp",
-     "url": "https://www.fussball.de/spiel/sus-rayen-sc-rheinkamp/-/spiel/031I6OUT38000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Sonntag, 13.12.2026 - 17:00 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -3670,9 +3661,27 @@
      "url": "https://www.fussball.de/spiel/sus-rayen-fc-neukirchen-vluyn-iv/-/spiel/031I6OVDF0000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Samstag, 27.02.2027 - 18:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "TuS Borth III",
+     "gast": "SuS Rayen",
+     "url": "https://www.fussball.de/spiel/tus-borth-iii-sus-rayen/-/spiel/031I6OVC0K000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Dienstag, 08.12.2026 - 20:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SC Rheinkamp",
+     "gast": "SuS Rayen",
+     "url": "https://www.fussball.de/spiel/sc-rheinkamp-sus-rayen/-/spiel/031I6OUT38000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Sonntag, 06.12.2026 - 15:00 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -3706,15 +3715,6 @@
      "heim": "SpVgg. Rheurdt-Schaephuysen III",
      "gast": "SuS Rayen",
      "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-iii-sus-rayen/-/spiel/031I6OUTGC000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Dienstag, 03.11.2026 - 19:30 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SuS Rayen",
-     "gast": "FC Rumeln-Kaldenhausen II",
-     "url": "https://www.fussball.de/spiel/sus-rayen-fc-rumeln-kaldenhausen-ii/-/spiel/031I6OUTOO000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4408,6 +4408,15 @@
      "hinweis": null
     },
     {
+     "datum": "Dienstag, 26.01.2027 - 19:30 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SV Orsoy",
+     "gast": "Concordia Rheinberg II",
+     "url": "https://www.fussball.de/spiel/sv-orsoy-concordia-rheinberg-ii/-/spiel/031I6NEJ3S000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Freitag, 12.02.2027 - 18:30 Uhr",
      "wettbewerb": "Kreisliga C",
      "heim": "SV Budberg IV",
@@ -4422,15 +4431,6 @@
      "heim": "Concordia Rheinberg II",
      "gast": "SV Orsoy",
      "url": "https://www.fussball.de/spiel/concordia-rheinberg-ii-sv-orsoy/-/spiel/031I6NEV58000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Freitag, 26.02.2027 - 19:30 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SV Orsoy",
-     "gast": "SpVgg. Rheurdt-Schaephuysen II",
-     "url": "https://www.fussball.de/spiel/sv-orsoy-spvgg-rheurdt-schaephuysen-ii/-/spiel/031I6NEUD8000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4455,15 +4455,6 @@
      "hinweis": null
     },
     {
-     "datum": "Mittwoch, 25.11.2026 - 19:30 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SV Orsoy",
-     "gast": "Concordia Rheinberg II",
-     "url": "https://www.fussball.de/spiel/sv-orsoy-concordia-rheinberg-ii/-/spiel/031I6NEJ3S000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
-    },
-    {
      "datum": "Sonntag, 15.11.2026 - 13:00 Uhr",
      "wettbewerb": "Kreisliga C",
      "heim": "SV Orsoy",
@@ -4480,6 +4471,15 @@
      "url": "https://www.fussball.de/spiel/sv-orsoy-msv-moers-iii/-/spiel/031I6NEEJ4000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 25.10.2026 - 13:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "VfL Repelen III zg.",
+     "gast": "SV Orsoy",
+     "url": "https://www.fussball.de/spiel/vfl-repelen-iii-sv-orsoy/-/spiel/031I6NEF04000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": "Nichtantritt HEIM"
     }
    ]
   },
@@ -4929,7 +4929,7 @@
    "teamUrl": "https://www.fussball.de/mannschaft/tus-borth-tus-borth-71-niederrhein/-/saison/2627/team-id/011MIAIST4000000VTVG0001VTR8C1K7",
    "liga": "Kreisliga B",
    "spielklasse": "Kreisliga B",
-   "platz": 1,
+   "platz": 2,
    "punkte": 36,
    "torverhaeltnis": "89:22",
    "staffelId": "031HBBJSK4000004VS5489BTVVG7L386-G",
@@ -5258,18 +5258,9 @@
    "spielklasse": "Kreisliga B",
    "platz": 7,
    "punkte": 29,
-   "torverhaeltnis": "47:21",
+   "torverhaeltnis": "49:27",
    "staffelId": "031HBBJSK4000004VS5489BTVVG7L386-G",
    "naechste": [
-    {
-     "datum": "Dienstag, 08.12.2026 - 19:30 Uhr",
-     "wettbewerb": "Kreisliga B",
-     "heim": "TV Kapellen",
-     "gast": "Rumelner TV II",
-     "url": "https://www.fussball.de/spiel/tv-kapellen-rumelner-tv-ii/-/spiel/031HBDT160000000VS5489BTVVG7L386",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Sonntag, 13.12.2026 - 13:00 Uhr",
      "wettbewerb": "Kreisliga B",
@@ -5305,9 +5296,27 @@
      "url": "https://www.fussball.de/spiel/tv-kapellen-fc-viktoria-alpen/-/spiel/032JDJIS34000000VS5489BTVU989P58",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Donnerstag, 28.01.2027 - 19:30 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "TV Kapellen",
+     "gast": "SC Rheinkamp",
+     "url": "https://www.fussball.de/spiel/tv-kapellen-sc-rheinkamp/-/spiel/032JDKEQQS000000VS5489BTVU989P58",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Dienstag, 08.12.2026 - 19:30 Uhr",
+     "wettbewerb": "Kreisliga B",
+     "heim": "TV Kapellen",
+     "gast": "Rumelner TV II",
+     "url": "https://www.fussball.de/spiel/tv-kapellen-rumelner-tv-ii/-/spiel/031HBDT160000000VS5489BTVVG7L386",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Sonntag, 29.11.2026 - 15:00 Uhr",
      "wettbewerb": "Kreisliga B",
@@ -5341,15 +5350,6 @@
      "heim": "TV Kapellen",
      "gast": "FC Moers-Meerfeld",
      "url": "https://www.fussball.de/spiel/tv-kapellen-fc-moers-meerfeld/-/spiel/031HBDT2BC000000VS5489BTVVG7L386",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Donnerstag, 29.10.2026 - 19:30 Uhr",
-     "wettbewerb": "Kreispokal",
-     "heim": "TV Kapellen",
-     "gast": "FC Neukirchen-Vluyn",
-     "url": "https://www.fussball.de/spiel/tv-kapellen-fc-neukirchen-vluyn/-/spiel/032A3QRT18000000VS5489BTVU989P58",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
