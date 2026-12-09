@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-08T23:48:52.594Z",
+ "aktualisiert": "2026-12-09T12:01:19.421Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -2327,7 +2327,7 @@
      "hinweis": null
     },
     {
-     "datum": "Samstag, 19.12.2026 - 14:30 Uhr",
+     "datum": "Samstag, 19.12.2026 - 15:30 Uhr",
      "wettbewerb": "Landesliga",
      "heim": "VfB Bottrop",
      "gast": "1. FC Lintfort",
@@ -3209,6 +3209,15 @@
      "hinweis": null
     },
     {
+     "datum": "Mittwoch, 17.02.2027 - 20:00 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "TSV Bruckhausen",
+     "gast": "MSV Moers",
+     "url": "https://www.fussball.de/spiel/tsv-bruckhausen-msv-moers/-/spiel/032UVO1EP8000000VS5489BUVSA3K24A",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 21.02.2027 - 15:30 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "TSV Bruckhausen",
@@ -3223,15 +3232,6 @@
      "heim": "MSV Moers",
      "gast": "GSV Moers II",
      "url": "https://www.fussball.de/spiel/msv-moers-gsv-moers-ii/-/spiel/031H9RCOUS000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 07.03.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Sonsbeck II",
-     "gast": "MSV Moers",
-     "url": "https://www.fussball.de/spiel/sv-sonsbeck-ii-msv-moers/-/spiel/031H9RCNGG000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -3763,20 +3763,20 @@
      "hinweis": null
     },
     {
-     "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga B",
+     "datum": "Sonntag, 24.01.2027 - 15:00 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SV Alemannia Kamp",
-     "gast": "SSV Rheintreu Lüttingen II",
-     "url": "https://www.fussball.de/spiel/sv-alemannia-kamp-ssv-rheintreu-luettingen-ii/-/spiel/031HBDTKRC000000VS5489BTVVG7L386",
+     "gast": "SV Budberg IV",
+     "url": "https://www.fussball.de/spiel/sv-alemannia-kamp-sv-budberg-iv/-/spiel/032UV5QSM8000000VS5489BTVVR6862L",
      "ergebnisVerschleiert": false,
      "hinweis": null
     },
     {
-     "datum": "Sonntag, 21.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga B",
-     "heim": "TV Kaldenhausen",
-     "gast": "SV Alemannia Kamp",
-     "url": "https://www.fussball.de/spiel/tv-kaldenhausen-sv-alemannia-kamp/-/spiel/031HBDTK94000000VS5489BTVVG7L386",
+     "datum": "Freitag, 29.01.2027 - 19:30 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "SV Alemannia Kamp",
+     "gast": "VfL Rheinhausen",
+     "url": "https://www.fussball.de/spiel/sv-alemannia-kamp-vfl-rheinhausen/-/spiel/032UV62LTG000000VS5489BTVVR6862L",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
