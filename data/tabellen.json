@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10T03:42:33.445Z",
+ "aktualisiert": "2026-12-10T18:58:59.430Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -1022,6 +1022,18 @@
    "zeilen": [
     {
      "platz": 1,
+     "verein": "MSV Moers IV",
+     "teamId": "02PPT3VAVK000000VS5489B2VUGLP840",
+     "spiele": 15,
+     "siege": 12,
+     "unentschieden": 3,
+     "niederlagen": 0,
+     "tore": "75:16",
+     "differenz": 59,
+     "punkte": 39
+    },
+    {
+     "platz": 2,
      "verein": "VFB Homberg III",
      "teamId": "01HDETCRBK000000VV0AG811VUIMUTIM",
      "spiele": 15,
@@ -1033,19 +1045,19 @@
      "punkte": 37
     },
     {
-     "platz": 2,
-     "verein": "MSV Moers IV",
-     "teamId": "02PPT3VAVK000000VS5489B2VUGLP840",
-     "spiele": 14,
+     "platz": 3,
+     "verein": "SV Alemannia Kamp II",
+     "teamId": "0317IHGS0C000000VS5489BSVSCPI5U4",
+     "spiele": 15,
      "siege": 11,
-     "unentschieden": 3,
-     "niederlagen": 0,
-     "tore": "73:16",
-     "differenz": 57,
-     "punkte": 36
+     "unentschieden": 2,
+     "niederlagen": 2,
+     "tore": "58:34",
+     "differenz": 24,
+     "punkte": 35
     },
     {
-     "platz": 3,
+     "platz": 4,
      "verein": "MSV Moers II",
      "teamId": "02MB2T3TL8000000VS5489B1VV4JLPLE",
      "spiele": 15,
@@ -1055,18 +1067,6 @@
      "tore": "79:22",
      "differenz": 57,
      "punkte": 33
-    },
-    {
-     "platz": 4,
-     "verein": "SV Alemannia Kamp II",
-     "teamId": "0317IHGS0C000000VS5489BSVSCPI5U4",
-     "spiele": 14,
-     "siege": 10,
-     "unentschieden": 2,
-     "niederlagen": 2,
-     "tore": "56:34",
-     "differenz": 22,
-     "punkte": 32
     },
     {
      "platz": 5,
@@ -1144,13 +1144,13 @@
      "platz": 11,
      "verein": "SV Schwafheim III",
      "teamId": "02T8NOOT10000000VS5489BSVV9JRPRB",
-     "spiele": 14,
-     "siege": 6,
+     "spiele": 15,
+     "siege": 7,
      "unentschieden": 1,
      "niederlagen": 7,
-     "tore": "53:34",
-     "differenz": 19,
-     "punkte": 19
+     "tore": "53:36",
+     "differenz": 17,
+     "punkte": 22
     },
     {
      "platz": 12,
@@ -1204,12 +1204,12 @@
      "platz": 16,
      "verein": "TV Kapellen II",
      "teamId": "031CD9A8T4000000VS5489BRVTPI24NQ",
-     "spiele": 14,
+     "spiele": 15,
      "siege": 2,
      "unentschieden": 1,
-     "niederlagen": 11,
-     "tore": "25:80",
-     "differenz": -55,
+     "niederlagen": 12,
+     "tore": "25:82",
+     "differenz": -57,
      "punkte": 7
     },
     {
@@ -4617,15 +4617,6 @@
      "hinweis": null
     },
     {
-     "datum": "Sonntag, 17.01.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "SV Gelb Weiß Hamborn 1930 e. V.",
-     "gast": "SV Schwafheim",
-     "url": "https://www.fussball.de/spiel/sv-gelb-weiss-hamborn-1930-e-v-sv-schwafheim/-/spiel/032NL7CE9G000000VS5489BTVSIO88SN",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
      "datum": "Sonntag, 31.01.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "Hülser SV",
@@ -4651,6 +4642,15 @@
      "url": "https://www.fussball.de/spiel/svg-neuss-weissenberg-ii-sv-schwafheim/-/spiel/032HHV2B0S000000VS5489BUVSGKI48U",
      "ergebnisVerschleiert": false,
      "hinweis": "Absetzung"
+    },
+    {
+     "datum": "Sonntag, 28.02.2027 - 15:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SpVgg. Rheurdt-Schaephuysen",
+     "gast": "SV Schwafheim",
+     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-sv-schwafheim/-/spiel/031H9RCOFK000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
@@ -4832,7 +4832,7 @@
      "gast": "SV Millingen II",
      "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-millingen-ii/-/spiel/031I6NEE30000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
-     "hinweis": null
+     "hinweis": "Absetzung"
     },
     {
      "datum": "Samstag, 12.12.2026 - 14:00 Uhr",
@@ -4853,20 +4853,20 @@
      "hinweis": null
     },
     {
+     "datum": "Sonntag, 17.01.2027 - 13:00 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "SV Rees II",
+     "gast": "SV Vynen-Marienbaum",
+     "url": "https://www.fussball.de/spiel/sv-rees-ii-sv-vynen-marienbaum/-/spiel/032VD3IUK8000000VS5489BUVVBS2TP8",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 24.01.2027 - 12:30 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SV Bislich II",
      "gast": "SV Vynen-Marienbaum",
      "url": "https://www.fussball.de/spiel/sv-bislich-ii-sv-vynen-marienbaum/-/spiel/032HRMTKDS000000VS5489BUVSGKI48U",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Donnerstag, 28.01.2027 - 20:00 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "SV Vynen-Marienbaum",
-     "gast": "Alemannia Pfalzdorf IV",
-     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-alemannia-pfalzdorf-iv/-/spiel/032SMPI62C000000VS5489BUVSA3K24A",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
