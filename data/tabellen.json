@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T06:11:17.401Z",
+ "aktualisiert": "2026-12-12T22:45:40.872Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -10,13 +10,13 @@
      "platz": 1,
      "verein": "1. FC Lintfort",
      "teamId": "011MI9O6GK000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 11,
+     "spiele": 16,
+     "siege": 12,
      "unentschieden": 2,
      "niederlagen": 2,
-     "tore": "39:20",
-     "differenz": 19,
-     "punkte": 35
+     "tore": "42:22",
+     "differenz": 20,
+     "punkte": 38
     },
     {
      "platz": 2,
@@ -118,12 +118,12 @@
      "platz": 10,
      "verein": "Duisburger FV 08",
      "teamId": "011MIDHOES000000VTVG0001VTR8C1K7",
-     "spiele": 15,
+     "spiele": 16,
      "siege": 6,
      "unentschieden": 1,
-     "niederlagen": 8,
-     "tore": "41:41",
-     "differenz": 0,
+     "niederlagen": 9,
+     "tore": "43:44",
+     "differenz": -1,
      "punkte": 19
     },
     {
@@ -748,12 +748,12 @@
      "platz": 13,
      "verein": "VFB Homberg II",
      "teamId": "011MI9I87C000000VTVG0001VTR8C1K7",
-     "spiele": 15,
+     "spiele": 16,
      "siege": 5,
      "unentschieden": 1,
-     "niederlagen": 9,
-     "tore": "38:44",
-     "differenz": -6,
+     "niederlagen": 10,
+     "tore": "39:47",
+     "differenz": -8,
      "punkte": 16
     },
     {
@@ -796,13 +796,13 @@
      "platz": 17,
      "verein": "SuS 21 Oberhausen",
      "teamId": "011MI9UHLK000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 2,
+     "spiele": 16,
+     "siege": 3,
      "unentschieden": 1,
      "niederlagen": 12,
-     "tore": "42:59",
-     "differenz": -17,
-     "punkte": 7
+     "tore": "45:60",
+     "differenz": -15,
+     "punkte": 10
     },
     {
      "platz": 18,
@@ -826,13 +826,13 @@
      "platz": 1,
      "verein": "SSV Rheintreu Lüttingen",
      "teamId": "011MIAE4R0000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 13,
+     "spiele": 16,
+     "siege": 14,
      "unentschieden": 2,
      "niederlagen": 0,
-     "tore": "40:12",
-     "differenz": 28,
-     "punkte": 41
+     "tore": "48:13",
+     "differenz": 35,
+     "punkte": 44
     },
     {
      "platz": 2,
@@ -848,6 +848,18 @@
     },
     {
      "platz": 3,
+     "verein": "Rumelner TV",
+     "teamId": "011MIBJ5B4000000VTVG0001VTR8C1K7",
+     "spiele": 16,
+     "siege": 9,
+     "unentschieden": 3,
+     "niederlagen": 4,
+     "tore": "44:22",
+     "differenz": 22,
+     "punkte": 30
+    },
+    {
+     "platz": 4,
      "verein": "FC Neukirchen-Vluyn II",
      "teamId": "023U3COCV4000000VS548984VSVTAEJ3",
      "spiele": 15,
@@ -859,7 +871,7 @@
      "punkte": 29
     },
     {
-     "platz": 4,
+     "platz": 5,
      "verein": "MSV Moers",
      "teamId": "011MIA3JMS000000VTVG0001VTR8C1K7",
      "spiele": 15,
@@ -869,18 +881,6 @@
      "tore": "59:31",
      "differenz": 28,
      "punkte": 28
-    },
-    {
-     "platz": 5,
-     "verein": "Rumelner TV",
-     "teamId": "011MIBJ5B4000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 8,
-     "unentschieden": 3,
-     "niederlagen": 4,
-     "tore": "41:21",
-     "differenz": 20,
-     "punkte": 27
     },
     {
      "platz": 6,
@@ -958,12 +958,12 @@
      "platz": 12,
      "verein": "SV Sonsbeck II",
      "teamId": "011MIBANR4000000VTVG0001VTR8C1K7",
-     "spiele": 15,
+     "spiele": 16,
      "siege": 4,
      "unentschieden": 2,
-     "niederlagen": 9,
-     "tore": "30:50",
-     "differenz": -20,
+     "niederlagen": 10,
+     "tore": "31:53",
+     "differenz": -22,
      "punkte": 14
     },
     {
@@ -994,12 +994,12 @@
      "platz": 15,
      "verein": "SV Millingen",
      "teamId": "011MIB2M18000000VTVG0001VTR8C1K7",
-     "spiele": 14,
+     "spiele": 15,
      "siege": 2,
      "unentschieden": 1,
-     "niederlagen": 11,
-     "tore": "27:58",
-     "differenz": -31,
+     "niederlagen": 12,
+     "tore": "28:66",
+     "differenz": -38,
      "punkte": 7
     },
     {
@@ -1070,18 +1070,30 @@
     },
     {
      "platz": 5,
-     "verein": "TuS Borth III",
-     "teamId": "02TNNUV658000000VS5489BSVTNMVP4D",
-     "spiele": 15,
+     "verein": "SpVgg. Rheurdt-Schaephuysen III",
+     "teamId": "02TF6K4F0O000000VS5489BRVU522QNF",
+     "spiele": 16,
      "siege": 9,
      "unentschieden": 2,
-     "niederlagen": 4,
-     "tore": "73:49",
-     "differenz": 24,
+     "niederlagen": 5,
+     "tore": "84:30",
+     "differenz": 54,
      "punkte": 29
     },
     {
      "platz": 6,
+     "verein": "TuS Borth III",
+     "teamId": "02TNNUV658000000VS5489BSVTNMVP4D",
+     "spiele": 16,
+     "siege": 9,
+     "unentschieden": 2,
+     "niederlagen": 5,
+     "tore": "75:53",
+     "differenz": 22,
+     "punkte": 29
+    },
+    {
+     "platz": 7,
      "verein": "FC Rumeln-Kaldenhausen II",
      "teamId": "011MIDCRUK000000VTVG0001VTR8C1K7",
      "spiele": 16,
@@ -1093,7 +1105,7 @@
      "punkte": 27
     },
     {
-     "platz": 7,
+     "platz": 8,
      "verein": "VfL Repelen II",
      "teamId": "011MIAP9SG000000VTVG0001VTR8C1K7",
      "spiele": 15,
@@ -1102,18 +1114,6 @@
      "niederlagen": 3,
      "tore": "92:31",
      "differenz": 61,
-     "punkte": 26
-    },
-    {
-     "platz": 8,
-     "verein": "SpVgg. Rheurdt-Schaephuysen III",
-     "teamId": "02TF6K4F0O000000VS5489BRVU522QNF",
-     "spiele": 15,
-     "siege": 8,
-     "unentschieden": 2,
-     "niederlagen": 5,
-     "tore": "80:28",
-     "differenz": 52,
      "punkte": 26
     },
     {
@@ -1246,13 +1246,13 @@
      "platz": 1,
      "verein": "SpVg Schonnebeck",
      "teamId": "011MID3NIC000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 11,
+     "spiele": 16,
+     "siege": 12,
      "unentschieden": 3,
      "niederlagen": 1,
-     "tore": "52:21",
-     "differenz": 31,
-     "punkte": 36
+     "tore": "55:21",
+     "differenz": 34,
+     "punkte": 39
     },
     {
      "platz": 2,
@@ -1280,6 +1280,18 @@
     },
     {
      "platz": 4,
+     "verein": "SC St. Tönis 11/20",
+     "teamId": "011MIC7T0S000000VTVG0001VTR8C1K7",
+     "spiele": 16,
+     "siege": 8,
+     "unentschieden": 4,
+     "niederlagen": 4,
+     "tore": "27:19",
+     "differenz": 8,
+     "punkte": 28
+    },
+    {
+     "platz": 5,
      "verein": "Ratingen 04/19",
      "teamId": "011MIERO8C000000VTVG0001VTR8C1K7",
      "spiele": 15,
@@ -1288,18 +1300,6 @@
      "niederlagen": 2,
      "tore": "31:22",
      "differenz": 9,
-     "punkte": 25
-    },
-    {
-     "platz": 5,
-     "verein": "SC St. Tönis 11/20",
-     "teamId": "011MIC7T0S000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 7,
-     "unentschieden": 4,
-     "niederlagen": 4,
-     "tore": "24:19",
-     "differenz": 5,
      "punkte": 25
     },
     {
@@ -1340,18 +1340,6 @@
     },
     {
      "platz": 9,
-     "verein": "VfL Viktoria Jüchen-Garzweiler",
-     "teamId": "011MICDOHK000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 6,
-     "unentschieden": 4,
-     "niederlagen": 5,
-     "tore": "28:30",
-     "differenz": -2,
-     "punkte": 22
-    },
-    {
-     "platz": 10,
      "verein": "BW Dingden",
      "teamId": "011MIDCROO000000VTVG0001VTR8C1K7",
      "spiele": 15,
@@ -1360,6 +1348,18 @@
      "niederlagen": 7,
      "tore": "20:22",
      "differenz": -2,
+     "punkte": 22
+    },
+    {
+     "platz": 10,
+     "verein": "VfL Viktoria Jüchen-Garzweiler",
+     "teamId": "011MICDOHK000000VTVG0001VTR8C1K7",
+     "spiele": 16,
+     "siege": 6,
+     "unentschieden": 4,
+     "niederlagen": 6,
+     "tore": "28:33",
+     "differenz": -5,
      "punkte": 22
     },
     {
@@ -1378,13 +1378,13 @@
      "platz": 12,
      "verein": "Sportfreunde Baumberg",
      "teamId": "011MIF5I1C000000VTVG0001VTR8C1K7",
-     "spiele": 14,
+     "spiele": 15,
      "siege": 5,
-     "unentschieden": 5,
+     "unentschieden": 6,
      "niederlagen": 4,
      "tore": "26:25",
      "differenz": 1,
-     "punkte": 20
+     "punkte": 21
     },
     {
      "platz": 13,
@@ -1400,6 +1400,18 @@
     },
     {
      "platz": 14,
+     "verein": "SV Scherpenberg",
+     "teamId": "011MIB5RU0000000VTVG0001VTR8C1K7",
+     "spiele": 16,
+     "siege": 4,
+     "unentschieden": 4,
+     "niederlagen": 8,
+     "tore": "19:31",
+     "differenz": -12,
+     "punkte": 16
+    },
+    {
+     "platz": 15,
      "verein": "ETB SW Essen",
      "teamId": "011MIBKRU0000000VTVG0001VTR8C1K7",
      "spiele": 16,
@@ -1408,18 +1420,6 @@
      "niederlagen": 9,
      "tore": "23:31",
      "differenz": -8,
-     "punkte": 15
-    },
-    {
-     "platz": 15,
-     "verein": "SV Scherpenberg",
-     "teamId": "011MIB5RU0000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 4,
-     "unentschieden": 3,
-     "niederlagen": 8,
-     "tore": "19:31",
-     "differenz": -12,
      "punkte": 15
     },
     {
@@ -1450,12 +1450,12 @@
      "platz": 18,
      "verein": "TSV Meerbusch",
      "teamId": "01OSKP4IVO000000VV0AG811VSQ2DN07",
-     "spiele": 15,
+     "spiele": 16,
      "siege": 1,
      "unentschieden": 3,
-     "niederlagen": 11,
-     "tore": "19:37",
-     "differenz": -18,
+     "niederlagen": 12,
+     "tore": "19:40",
+     "differenz": -21,
      "punkte": 6
     }
    ]
@@ -1688,26 +1688,26 @@
    "zeilen": [
     {
      "platz": 1,
-     "verein": "SV 19 Sevelen II",
-     "teamId": "011MICDOKO000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 11,
+     "verein": "SV Issum",
+     "teamId": "011MIB5RB8000000VTVG0001VTR8C1K7",
+     "spiele": 16,
+     "siege": 12,
      "unentschieden": 2,
      "niederlagen": 2,
-     "tore": "59:19",
-     "differenz": 40,
-     "punkte": 35
+     "tore": "60:24",
+     "differenz": 36,
+     "punkte": 38
     },
     {
      "platz": 2,
-     "verein": "SV Issum",
-     "teamId": "011MIB5RB8000000VTVG0001VTR8C1K7",
-     "spiele": 15,
+     "verein": "SV 19 Sevelen II",
+     "teamId": "011MICDOKO000000VTVG0001VTR8C1K7",
+     "spiele": 16,
      "siege": 11,
      "unentschieden": 2,
-     "niederlagen": 2,
-     "tore": "58:24",
-     "differenz": 34,
+     "niederlagen": 3,
+     "tore": "59:21",
+     "differenz": 38,
      "punkte": 35
     },
     {
@@ -1724,6 +1724,18 @@
     },
     {
      "platz": 4,
+     "verein": "SV BW Herongen II",
+     "teamId": "011MIBT35O000000VTVG0001VTR8C1K7",
+     "spiele": 16,
+     "siege": 9,
+     "unentschieden": 3,
+     "niederlagen": 4,
+     "tore": "53:35",
+     "differenz": 18,
+     "punkte": 30
+    },
+    {
+     "platz": 5,
      "verein": "SV BW Herongen",
      "teamId": "011MIAE71G000000VTVG0001VTR8C1K7",
      "spiele": 15,
@@ -1735,28 +1747,16 @@
      "punkte": 29
     },
     {
-     "platz": 5,
-     "verein": "SV BW Herongen II",
-     "teamId": "011MIBT35O000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 9,
-     "unentschieden": 2,
-     "niederlagen": 4,
-     "tore": "51:33",
-     "differenz": 18,
-     "punkte": 29
-    },
-    {
      "platz": 6,
      "verein": "SV Germania Wemb",
      "teamId": "011MIAIU80000000VTVG0001VTR8C1K7",
-     "spiele": 15,
+     "spiele": 16,
      "siege": 7,
-     "unentschieden": 6,
+     "unentschieden": 7,
      "niederlagen": 2,
-     "tore": "46:23",
+     "tore": "48:25",
      "differenz": 23,
-     "punkte": 27
+     "punkte": 28
     },
     {
      "platz": 7,
@@ -2122,13 +2122,13 @@
      "platz": 4,
      "verein": "SV Budberg IV",
      "teamId": "01OTG3R40K000000VV0AG811VSQ2DN07",
-     "spiele": 14,
-     "siege": 7,
+     "spiele": 15,
+     "siege": 8,
      "unentschieden": 5,
      "niederlagen": 2,
-     "tore": "48:31",
-     "differenz": 17,
-     "punkte": 26
+     "tore": "58:31",
+     "differenz": 27,
+     "punkte": 29
     },
     {
      "platz": 5,
@@ -2254,12 +2254,12 @@
      "platz": 15,
      "verein": "SV Millingen II",
      "teamId": "011MICLI60000000VTVG0001VTR8C1K7",
-     "spiele": 12,
+     "spiele": 13,
      "siege": 3,
      "unentschieden": 0,
-     "niederlagen": 9,
-     "tore": "14:38",
-     "differenz": -24,
+     "niederlagen": 10,
+     "tore": "14:48",
+     "differenz": -34,
      "punkte": 9
     },
     {
@@ -2313,19 +2313,10 @@
    "liga": "Landesliga Gruppe 1",
    "spielklasse": "Landesliga",
    "platz": 1,
-   "punkte": 35,
-   "torverhaeltnis": "39:20",
+   "punkte": 38,
+   "torverhaeltnis": "42:22",
    "staffelId": "0311F9JM0S00000CVS5489BUVVARDA0V-G",
    "naechste": [
-    {
-     "datum": "Samstag, 12.12.2026 - 15:30 Uhr",
-     "wettbewerb": "Landesliga",
-     "heim": "1. FC Lintfort",
-     "gast": "Duisburger FV 08",
-     "url": "https://www.fussball.de/spiel/1-fc-lintfort-duisburger-fv-08/-/spiel/031EKQ0RIS000000VS5489BTVUS470OH",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Samstag, 19.12.2026 - 15:30 Uhr",
      "wettbewerb": "Landesliga",
@@ -2361,9 +2352,27 @@
      "url": "https://www.fussball.de/spiel/1-fc-lintfort-sv-sonsbeck/-/spiel/032SHHO73C000000VS5489BTVV1E3JJR",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Samstag, 30.01.2027 - 15:00 Uhr",
+     "wettbewerb": "Landesfreundschaftsspiele",
+     "heim": "1. FC Lintfort",
+     "gast": "DJK Neuss-Gnadental",
+     "url": "https://www.fussball.de/spiel/1-fc-lintfort-djk-neuss-gnadental/-/spiel/032SHI1SS0000000VS5489BTVV1E3JJR",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 12.12.2026 - 15:30 Uhr",
+     "wettbewerb": "Landesliga",
+     "heim": "1. FC Lintfort",
+     "gast": "Duisburger FV 08",
+     "url": "https://www.fussball.de/spiel/1-fc-lintfort-duisburger-fv-08/-/spiel/031EKQ0RIS000000VS5489BTVUS470OH",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Sonntag, 06.12.2026 - 13:00 Uhr",
      "wettbewerb": "Landesliga",
@@ -2397,15 +2406,6 @@
      "heim": "MSV Moers",
      "gast": "1. FC Lintfort",
      "url": "https://www.fussball.de/spiel/msv-moers-1-fc-lintfort/-/spiel/032I3DL54O000000VS5489BUVSGKI48U",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 08.11.2026 - 15:30 Uhr",
-     "wettbewerb": "Landesliga",
-     "heim": "VfB Speldorf",
-     "gast": "1. FC Lintfort",
-     "url": "https://www.fussball.de/spiel/vfb-speldorf-1-fc-lintfort/-/spiel/031EKQ0ST8000000VS5489BTVUS470OH",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -2537,15 +2537,6 @@
    "staffelId": null,
    "naechste": [
     {
-     "datum": "Samstag, 12.12.2026 - 19:00 Uhr",
-     "wettbewerb": "Futsal-Niederrheinliga",
-     "heim": "FC Mattheck Moers",
-     "gast": "FF M'gladbach 07",
-     "url": "https://www.fussball.de/spiel/fc-mattheck-moers-ff-m%27gladbach-1/-/spiel/031OPNR3FC000000VS5489BTVV1LNS7C",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
-    },
-    {
      "datum": "Samstag, 19.12.2026 - 17:30 Uhr",
      "wettbewerb": "Futsal-Niederrheinliga",
      "heim": "GSV Duisburg",
@@ -2580,9 +2571,27 @@
      "url": "https://www.fussball.de/spiel/gtsv-essen-fc-mattheck-moers/-/spiel/031OPNR3Q0000000VS5489BTVV1LNS7C",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Samstag, 13.02.2027 - ** Uhr",
+     "wettbewerb": "Futsal-Niederrheinliga",
+     "heim": "FC Mattheck Moers",
+     "gast": "VfL Benrath",
+     "url": "https://www.fussball.de/spiel/fc-mattheck-moers-vfl-benrath/-/spiel/031OPNR3V4000000VS5489BTVV1LNS7C",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 12.12.2026 - 19:00 Uhr",
+     "wettbewerb": "Futsal-Niederrheinliga",
+     "heim": "FC Mattheck Moers",
+     "gast": "FF M'gladbach 07",
+     "url": "https://www.fussball.de/spiel/fc-mattheck-moers-ff-m%27gladbach-1/-/spiel/031OPNR3FC000000VS5489BTVV1LNS7C",
+     "ergebnisVerschleiert": false,
+     "hinweis": "Absetzung"
+    },
     {
      "datum": "Samstag, 05.12.2026 - 13:00 Uhr",
      "wettbewerb": "Futsal-Niederrheinliga",
@@ -2616,15 +2625,6 @@
      "heim": "Croatia Geistenbeck",
      "gast": "FC Mattheck Moers",
      "url": "https://www.fussball.de/spiel/croatia-geistenbeck-fc-mattheck-moers/-/spiel/031OPNR39G000000VS5489BTVV1LNS7C",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Mittwoch, 28.10.2026 - 20:30 Uhr",
-     "wettbewerb": "Futsal-Niederrheinliga",
-     "heim": "VfL Benrath",
-     "gast": "FC Mattheck Moers",
-     "url": "https://www.fussball.de/spiel/vfl-benrath-fc-mattheck-moers/-/spiel/031OPNR37C000000VS5489BTVV1LNS7C",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -3185,7 +3185,7 @@
    "teamUrl": "https://www.fussball.de/mannschaft/msv-moers-meerbecker-sv-moers-13-20-niederrhein/-/saison/2627/team-id/011MIA3JMS000000VTVG0001VTR8C1K7",
    "liga": "Kreisliga A",
    "spielklasse": "Kreisliga A",
-   "platz": 4,
+   "platz": 5,
    "punkte": 28,
    "torverhaeltnis": "59:31",
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
@@ -3513,19 +3513,10 @@
    "liga": "Kreisliga A",
    "spielklasse": "Kreisliga A",
    "platz": 1,
-   "punkte": 41,
-   "torverhaeltnis": "40:12",
+   "punkte": 44,
+   "torverhaeltnis": "48:13",
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
-    {
-     "datum": "Samstag, 12.12.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "SSV Rheintreu Lüttingen",
-     "url": "https://www.fussball.de/spiel/sv-millingen-ssv-rheintreu-luettingen/-/spiel/031H9RCPBO000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Samstag, 06.02.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
@@ -3561,9 +3552,27 @@
      "url": "https://www.fussball.de/spiel/ssv-rheintreu-luettingen-esv-hohenbudberg/-/spiel/031H9RCOJ8000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 07.03.2027 - 15:30 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SV Schwafheim",
+     "gast": "SSV Rheintreu Lüttingen",
+     "url": "https://www.fussball.de/spiel/sv-schwafheim-ssv-rheintreu-luettingen/-/spiel/031H9RCNN4000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 12.12.2026 - 15:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SV Millingen",
+     "gast": "SSV Rheintreu Lüttingen",
+     "url": "https://www.fussball.de/spiel/sv-millingen-ssv-rheintreu-luettingen/-/spiel/031H9RCPBO000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Freitag, 04.12.2026 - 19:30 Uhr",
      "wettbewerb": "Kreisliga A",
@@ -3597,15 +3606,6 @@
      "heim": "FC Neukirchen-Vluyn II",
      "gast": "SSV Rheintreu Lüttingen",
      "url": "https://www.fussball.de/spiel/fc-neukirchen-vluyn-ii-ssv-rheintreu-luettingen/-/spiel/031H9RCABK000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 08.11.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SSV Rheintreu Lüttingen",
-     "gast": "FC Viktoria Alpen",
-     "url": "https://www.fussball.de/spiel/ssv-rheintreu-luettingen-fc-viktoria-alpen/-/spiel/031H9RCAFC000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4057,20 +4057,11 @@
    "teamUrl": "https://www.fussball.de/mannschaft/sv-issum-sv-issum-1930-niederrhein/-/saison/2627/team-id/011MIB5RB8000000VTVG0001VTR8C1K7",
    "liga": "Kreisliga B Gruppe 2",
    "spielklasse": "Kreisliga B",
-   "platz": 2,
-   "punkte": 35,
-   "torverhaeltnis": "58:24",
+   "platz": 1,
+   "punkte": 38,
+   "torverhaeltnis": "60:24",
    "staffelId": "031JAMD8UG000009VS5489BUVVKNMR0J-G",
    "naechste": [
-    {
-     "datum": "Samstag, 12.12.2026 - 14:00 Uhr",
-     "wettbewerb": "Kreisliga B",
-     "heim": "SV 19 Sevelen II",
-     "gast": "SV Issum",
-     "url": "https://www.fussball.de/spiel/sv-19-sevelen-ii-sv-issum/-/spiel/031JH9AGLS000000VS5489BUVVKNMR0J",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Sonntag, 24.01.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
@@ -4106,9 +4097,27 @@
      "url": "https://www.fussball.de/spiel/sv-issum-sv-walbeck/-/spiel/032EAHQ7RK000000VS5489BTVU989P58",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 14.02.2027 - 15:30 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "SV Issum",
+     "gast": "Uedemer SV",
+     "url": "https://www.fussball.de/spiel/sv-issum-uedemer-sv/-/spiel/032EAIGC48000000VS5489BTVU989P58",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 12.12.2026 - 14:00 Uhr",
+     "wettbewerb": "Kreisliga B",
+     "heim": "SV 19 Sevelen II",
+     "gast": "SV Issum",
+     "url": "https://www.fussball.de/spiel/sv-19-sevelen-ii-sv-issum/-/spiel/031JH9AGLS000000VS5489BUVVKNMR0J",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Freitag, 04.12.2026 - 20:00 Uhr",
      "wettbewerb": "Kreisliga B",
@@ -4142,15 +4151,6 @@
      "heim": "Viktoria Winnekendonk II",
      "gast": "SV Issum",
      "url": "https://www.fussball.de/spiel/viktoria-winnekendonk-ii-sv-issum/-/spiel/031JH99UHS000000VS5489BUVVKNMR0J",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 25.10.2026 - 15:30 Uhr",
-     "wettbewerb": "Kreisliga B",
-     "heim": "SV Issum",
-     "gast": "SV Germania Wemb",
-     "url": "https://www.fussball.de/spiel/sv-issum-sv-germania-wemb/-/spiel/031JH99V80000000VS5489BUVVKNMR0J",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4277,18 +4277,9 @@
    "spielklasse": "Kreisliga A",
    "platz": 15,
    "punkte": 7,
-   "torverhaeltnis": "27:58",
+   "torverhaeltnis": "28:66",
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
-    {
-     "datum": "Samstag, 12.12.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "SSV Rheintreu Lüttingen",
-     "url": "https://www.fussball.de/spiel/sv-millingen-ssv-rheintreu-luettingen/-/spiel/031H9RCPBO000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Dienstag, 15.12.2026 - 19:00 Uhr",
      "wettbewerb": "Kreisliga A",
@@ -4324,9 +4315,27 @@
      "url": "https://www.fussball.de/spiel/sv-millingen-fc-viktoria-alpen/-/spiel/031H9RCONG000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 07.03.2027 - 15:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SV Millingen",
+     "gast": "FC Neukirchen-Vluyn II",
+     "url": "https://www.fussball.de/spiel/sv-millingen-fc-neukirchen-vluyn-ii/-/spiel/031H9RCO60000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 12.12.2026 - 15:00 Uhr",
+     "wettbewerb": "Kreisliga A",
+     "heim": "SV Millingen",
+     "gast": "SSV Rheintreu Lüttingen",
+     "url": "https://www.fussball.de/spiel/sv-millingen-ssv-rheintreu-luettingen/-/spiel/031H9RCPBO000000VS5489BUVSJ4CRAP",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Donnerstag, 10.12.2026 - 19:30 Uhr",
      "wettbewerb": "Kreisliga A",
@@ -4362,15 +4371,6 @@
      "url": "https://www.fussball.de/spiel/sv-sonsbeck-ii-sv-millingen/-/spiel/031H9RCAKK000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 25.10.2026 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "TV Asberg I",
-     "url": "https://www.fussball.de/spiel/sv-millingen-tv-asberg-i/-/spiel/031H9RCASC000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ]
   },
@@ -4389,15 +4389,6 @@
    "torverhaeltnis": "30:59",
    "staffelId": "031HJBFEMO000004VS5489BTVVG7L386-G",
    "naechste": [
-    {
-     "datum": "Samstag, 12.12.2026 - 14:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SV Vynen-Marienbaum",
-     "gast": "SV Orsoy",
-     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-orsoy/-/spiel/031I6NEDEG000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Freitag, 18.12.2026 - 19:30 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -4433,9 +4424,27 @@
      "url": "https://www.fussball.de/spiel/concordia-rheinberg-ii-sv-orsoy/-/spiel/031I6NEV58000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Freitag, 26.02.2027 - 19:30 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SV Orsoy",
+     "gast": "SpVgg. Rheurdt-Schaephuysen II",
+     "url": "https://www.fussball.de/spiel/sv-orsoy-spvgg-rheurdt-schaephuysen-ii/-/spiel/031I6NEUD8000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 12.12.2026 - 14:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SV Vynen-Marienbaum",
+     "gast": "SV Orsoy",
+     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-orsoy/-/spiel/031I6NEDEG000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": "Absetzung"
+    },
     {
      "datum": "Freitag, 04.12.2026 - 19:30 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -4471,15 +4480,6 @@
      "url": "https://www.fussball.de/spiel/sv-orsoy-msv-moers-iii/-/spiel/031I6NEEJ4000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 25.10.2026 - 13:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "VfL Repelen III zg.",
-     "gast": "SV Orsoy",
-     "url": "https://www.fussball.de/spiel/vfl-repelen-iii-sv-orsoy/-/spiel/031I6NEF04000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Nichtantritt HEIM"
     }
    ]
   },
@@ -4493,20 +4493,11 @@
    "teamUrl": "https://www.fussball.de/mannschaft/sv-scherpenberg-sv-scherpenberg-1921-niederrhein/-/saison/2627/team-id/011MIB5RU0000000VTVG0001VTR8C1K7",
    "liga": "Oberliga Niederrhein",
    "spielklasse": "Oberliga Niederrhein",
-   "platz": 15,
-   "punkte": 15,
+   "platz": 14,
+   "punkte": 16,
    "torverhaeltnis": "19:31",
    "staffelId": "0311F9LVPS00000FVS5489BUVVARDA0V-G",
    "naechste": [
-    {
-     "datum": "Samstag, 12.12.2026 - 16:00 Uhr",
-     "wettbewerb": "Oberliga Niederrhein",
-     "heim": "Sportfreunde Baumberg",
-     "gast": "SV Scherpenberg",
-     "url": "https://www.fussball.de/spiel/sportfreunde-baumberg-sv-scherpenberg/-/spiel/031EE4O7CS000000VS5489BTVUS470OH",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
     {
      "datum": "Freitag, 18.12.2026 - 20:00 Uhr",
      "wettbewerb": "Oberliga Niederrhein",
@@ -4542,9 +4533,27 @@
      "url": "https://www.fussball.de/spiel/sv-scherpenberg-sv-sonsbeck/-/spiel/031EE4OOU8000000VS5489BTVUS470OH",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 28.02.2027 - 15:00 Uhr",
+     "wettbewerb": "Oberliga Niederrhein",
+     "heim": "TSV Meerbusch",
+     "gast": "SV Scherpenberg",
+     "url": "https://www.fussball.de/spiel/tsv-meerbusch-sv-scherpenberg/-/spiel/031EE4OOAK000000VS5489BTVUS470OH",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 12.12.2026 - 16:00 Uhr",
+     "wettbewerb": "Oberliga Niederrhein",
+     "heim": "Sportfreunde Baumberg",
+     "gast": "SV Scherpenberg",
+     "url": "https://www.fussball.de/spiel/sportfreunde-baumberg-sv-scherpenberg/-/spiel/031EE4O7CS000000VS5489BTVUS470OH",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
     {
      "datum": "Mittwoch, 09.12.2026 - 20:00 Uhr",
      "wettbewerb": "Oberliga Niederrhein",
@@ -4578,15 +4587,6 @@
      "heim": "BW Dingden",
      "gast": "SV Scherpenberg",
      "url": "https://www.fussball.de/spiel/bw-dingden-sv-scherpenberg/-/spiel/031EE4O8OO000000VS5489BTVUS470OH",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 25.10.2026 - 15:00 Uhr",
-     "wettbewerb": "Oberliga Niederrhein",
-     "heim": "SV Scherpenberg",
-     "gast": "FC Büderich",
-     "url": "https://www.fussball.de/spiel/sv-scherpenberg-fc-buederich/-/spiel/031EE4O97O000000VS5489BTVUS470OH",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4826,15 +4826,6 @@
    "staffelId": "031HJBFEMO000004VS5489BTVVG7L386-G",
    "naechste": [
     {
-     "datum": "Samstag, 12.12.2026 - 14:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SV Vynen-Marienbaum",
-     "gast": "SV Orsoy",
-     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-orsoy/-/spiel/031I6NEDEG000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
      "datum": "Sonntag, 20.12.2026 - 13:00 Uhr",
      "wettbewerb": "Kreisliga C",
      "heim": "SV Menzelen II",
@@ -4869,9 +4860,27 @@
      "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-millingen-ii/-/spiel/031I6NEE30000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Donnerstag, 28.01.2027 - 20:00 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "SV Vynen-Marienbaum",
+     "gast": "Alemannia Pfalzdorf IV",
+     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-alemannia-pfalzdorf-iv/-/spiel/032SMPI62C000000VS5489BUVSA3K24A",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 12.12.2026 - 14:00 Uhr",
+     "wettbewerb": "Kreisliga C",
+     "heim": "SV Vynen-Marienbaum",
+     "gast": "SV Orsoy",
+     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-orsoy/-/spiel/031I6NEDEG000000VS5489BTVSRD0UH9",
+     "ergebnisVerschleiert": false,
+     "hinweis": "Absetzung"
+    },
     {
      "datum": "Sonntag, 06.12.2026 - 13:00 Uhr",
      "wettbewerb": "Kreisliga C",
@@ -4905,15 +4914,6 @@
      "heim": "SV Vynen-Marienbaum",
      "gast": "TuS Borth II",
      "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-tus-borth-ii/-/spiel/031I6NEEPO000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 25.10.2026 - 12:45 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SV Borussia Veen 1920 II",
-     "gast": "SV Vynen-Marienbaum",
-     "url": "https://www.fussball.de/spiel/sv-borussia-veen-1920-ii-sv-vynen-marienbaum/-/spiel/031I6NEF5G000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
