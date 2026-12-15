@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-14T05:55:47.600Z",
+ "aktualisiert": "2026-12-15T02:46:53.763Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -842,8 +842,8 @@
      "siege": 13,
      "unentschieden": 2,
      "niederlagen": 1,
-     "tore": "86:14",
-     "differenz": 72,
+     "tore": "87:14",
+     "differenz": 73,
      "punkte": 41
     },
     {
@@ -992,18 +992,6 @@
     },
     {
      "platz": 15,
-     "verein": "SV Millingen",
-     "teamId": "011MIB2M18000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 2,
-     "unentschieden": 1,
-     "niederlagen": 12,
-     "tore": "28:66",
-     "differenz": -38,
-     "punkte": 7
-    },
-    {
-     "platz": 16,
      "verein": "GSV Moers II",
      "teamId": "011MIE7Q0C000000VTVG0001VTR8C1K7",
      "spiele": 16,
@@ -1011,6 +999,18 @@
      "unentschieden": 1,
      "niederlagen": 13,
      "tore": "31:70",
+     "differenz": -39,
+     "punkte": 7
+    },
+    {
+     "platz": 16,
+     "verein": "SV Millingen",
+     "teamId": "011MIB2M18000000VTVG0001VTR8C1K7",
+     "spiele": 15,
+     "siege": 2,
+     "unentschieden": 1,
+     "niederlagen": 12,
+     "tore": "28:67",
      "differenz": -39,
      "punkte": 7
     }
@@ -1145,12 +1145,12 @@
      "verein": "SV Schwafheim III",
      "teamId": "02T8NOOT10000000VS5489BSVV9JRPRB",
      "spiele": 16,
-     "siege": 8,
+     "siege": 7,
      "unentschieden": 1,
-     "niederlagen": 7,
+     "niederlagen": 8,
      "tore": "56:36",
      "differenz": 20,
-     "punkte": 25
+     "punkte": 22
     },
     {
      "platz": 12,
@@ -2216,6 +2216,18 @@
     },
     {
      "platz": 12,
+     "verein": "SV Vynen-Marienbaum",
+     "teamId": "011MIANO4S000000VTVG0001VTR8C1K7",
+     "spiele": 13,
+     "siege": 5,
+     "unentschieden": 2,
+     "niederlagen": 6,
+     "tore": "27:33",
+     "differenz": -6,
+     "punkte": 17
+    },
+    {
+     "platz": 13,
      "verein": "MSV Moers III",
      "teamId": "02MB52NDG8000000VS5489B1VV4JLPLE",
      "spiele": 14,
@@ -2227,27 +2239,15 @@
      "punkte": 16
     },
     {
-     "platz": 13,
-     "verein": "SV Vynen-Marienbaum",
-     "teamId": "011MIANO4S000000VTVG0001VTR8C1K7",
-     "spiele": 12,
-     "siege": 4,
-     "unentschieden": 2,
-     "niederlagen": 6,
-     "tore": "25:33",
-     "differenz": -8,
-     "punkte": 14
-    },
-    {
      "platz": 14,
      "verein": "SV Orsoy",
      "teamId": "011MIA98AC000000VTVG0001VTR8C1K7",
-     "spiele": 12,
+     "spiele": 13,
      "siege": 4,
      "unentschieden": 0,
-     "niederlagen": 8,
-     "tore": "30:59",
-     "differenz": -29,
+     "niederlagen": 9,
+     "tore": "30:61",
+     "differenz": -31,
      "punkte": 12
     },
     {
@@ -2673,20 +2673,20 @@
      "hinweis": null
     },
     {
+     "datum": "Sonntag, 31.01.2027 - 11:00 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "SC Rheinkamp II",
+     "gast": "FC Moers-Meerfeld",
+     "url": "https://www.fussball.de/spiel/sc-rheinkamp-ii-fc-moers-meerfeld/-/spiel/0330IKJBF8000000VS5489BTVV2QLM6T",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 14.02.2027 - 15:15 Uhr",
      "wettbewerb": "Kreisliga B",
      "heim": "FC Moers-Meerfeld",
      "gast": "VfL Rheinhausen II",
      "url": "https://www.fussball.de/spiel/fc-moers-meerfeld-vfl-rheinhausen-ii/-/spiel/031HBDTL1K000000VS5489BTVVG7L386",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 21.02.2027 - 15:30 Uhr",
-     "wettbewerb": "Kreisliga B",
-     "heim": "FC Rumeln-Kaldenhausen",
-     "gast": "FC Moers-Meerfeld",
-     "url": "https://www.fussball.de/spiel/fc-rumeln-kaldenhausen-fc-moers-meerfeld/-/spiel/031HBDTK2K000000VS5489BTVVG7L386",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -3405,7 +3405,7 @@
    "spielklasse": "Kreisliga A",
    "platz": 2,
    "punkte": 41,
-   "torverhaeltnis": "86:14",
+   "torverhaeltnis": "87:14",
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
     {
@@ -4275,9 +4275,9 @@
    "teamUrl": "https://www.fussball.de/mannschaft/sv-millingen-sv-millingen-1928-niederrhein/-/saison/2627/team-id/011MIB2M18000000VTVG0001VTR8C1K7",
    "liga": "Kreisliga A",
    "spielklasse": "Kreisliga A",
-   "platz": 15,
+   "platz": 16,
    "punkte": 7,
-   "torverhaeltnis": "28:66",
+   "torverhaeltnis": "28:67",
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
     {
@@ -4386,7 +4386,7 @@
    "spielklasse": "Kreisliga C",
    "platz": 14,
    "punkte": 12,
-   "torverhaeltnis": "30:59",
+   "torverhaeltnis": "30:61",
    "staffelId": "031HJBFEMO000004VS5489BTVVG7L386-G",
    "naechste": [
     {
@@ -4443,7 +4443,7 @@
      "gast": "SV Orsoy",
      "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-orsoy/-/spiel/031I6NEDEG000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
+     "hinweis": null
     },
     {
      "datum": "Freitag, 04.12.2026 - 19:30 Uhr",
@@ -4820,9 +4820,9 @@
    "teamUrl": "https://www.fussball.de/mannschaft/sv-vynen-marienbaum-sv-vynen-marienbaum-1997-niederrhein/-/saison/2627/team-id/011MIANO4S000000VTVG0001VTR8C1K7",
    "liga": "KL C Gruppe 1",
    "spielklasse": "Kreisliga C",
-   "platz": 13,
-   "punkte": 14,
-   "torverhaeltnis": "25:33",
+   "platz": 12,
+   "punkte": 17,
+   "torverhaeltnis": "27:33",
    "staffelId": "031HJBFEMO000004VS5489BTVVG7L386-G",
    "naechste": [
     {
@@ -4879,7 +4879,7 @@
      "gast": "SV Orsoy",
      "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-orsoy/-/spiel/031I6NEDEG000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
-     "hinweis": "Absetzung"
+     "hinweis": null
     },
     {
      "datum": "Sonntag, 06.12.2026 - 13:00 Uhr",
