@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T11:57:37.909Z",
+ "aktualisiert": "2026-12-16T21:25:25.478Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -1070,6 +1070,18 @@
     },
     {
      "platz": 5,
+     "verein": "TuS Borth III",
+     "teamId": "02TNNUV658000000VS5489BSVTNMVP4D",
+     "spiele": 17,
+     "siege": 10,
+     "unentschieden": 2,
+     "niederlagen": 5,
+     "tore": "81:56",
+     "differenz": 25,
+     "punkte": 32
+    },
+    {
+     "platz": 6,
      "verein": "VfL Repelen II",
      "teamId": "011MIAP9SG000000VTVG0001VTR8C1K7",
      "spiele": 16,
@@ -1081,7 +1093,7 @@
      "punkte": 29
     },
     {
-     "platz": 6,
+     "platz": 7,
      "verein": "SpVgg. Rheurdt-Schaephuysen III",
      "teamId": "02TF6K4F0O000000VS5489BRVU522QNF",
      "spiele": 16,
@@ -1090,18 +1102,6 @@
      "niederlagen": 5,
      "tore": "84:30",
      "differenz": 54,
-     "punkte": 29
-    },
-    {
-     "platz": 7,
-     "verein": "TuS Borth III",
-     "teamId": "02TNNUV658000000VS5489BSVTNMVP4D",
-     "spiele": 16,
-     "siege": 9,
-     "unentschieden": 2,
-     "niederlagen": 5,
-     "tore": "75:53",
-     "differenz": 22,
      "punkte": 29
     },
     {
@@ -1192,12 +1192,12 @@
      "platz": 15,
      "verein": "TV Kapellen II",
      "teamId": "031CD9A8T4000000VS5489BRVTPI24NQ",
-     "spiele": 16,
+     "spiele": 17,
      "siege": 3,
      "unentschieden": 1,
-     "niederlagen": 12,
-     "tore": "31:82",
-     "differenz": -51,
+     "niederlagen": 13,
+     "tore": "34:88",
+     "differenz": -54,
      "punkte": 10
     },
     {
@@ -1258,13 +1258,13 @@
      "platz": 2,
      "verein": "Fortuna Düsseldorf U23",
      "teamId": "011MI96NBO000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 9,
+     "spiele": 16,
+     "siege": 10,
      "unentschieden": 4,
      "niederlagen": 2,
-     "tore": "33:15",
-     "differenz": 18,
-     "punkte": 31
+     "tore": "36:17",
+     "differenz": 19,
+     "punkte": 34
     },
     {
      "platz": 3,
@@ -1378,12 +1378,12 @@
      "platz": 12,
      "verein": "Sportfreunde Baumberg",
      "teamId": "011MIF5I1C000000VTVG0001VTR8C1K7",
-     "spiele": 15,
+     "spiele": 16,
      "siege": 5,
      "unentschieden": 6,
-     "niederlagen": 4,
-     "tore": "26:25",
-     "differenz": 1,
+     "niederlagen": 5,
+     "tore": "28:28",
+     "differenz": 0,
      "punkte": 21
     },
     {
@@ -1888,13 +1888,13 @@
      "platz": 1,
      "verein": "Uedemer SV",
      "teamId": "011MIA97LK000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 14,
+     "spiele": 16,
+     "siege": 15,
      "unentschieden": 1,
      "niederlagen": 0,
-     "tore": "59:13",
-     "differenz": 46,
-     "punkte": 43
+     "tore": "63:14",
+     "differenz": 49,
+     "punkte": 46
     },
     {
      "platz": 2,
@@ -2032,12 +2032,12 @@
      "platz": 13,
      "verein": "SV Viktoria Goch II",
      "teamId": "011MIC7VT0000000VTVG0001VTR8C1K7",
-     "spiele": 15,
+     "spiele": 16,
      "siege": 5,
      "unentschieden": 1,
-     "niederlagen": 9,
-     "tore": "20:32",
-     "differenz": -12,
+     "niederlagen": 10,
+     "tore": "21:36",
+     "differenz": -15,
      "punkte": 16
     },
     {
@@ -2132,6 +2132,18 @@
     },
     {
      "platz": 5,
+     "verein": "SV Sonsbeck III",
+     "teamId": "02PTDCPP68000000VS5489B2VSE05932",
+     "spiele": 14,
+     "siege": 6,
+     "unentschieden": 4,
+     "niederlagen": 4,
+     "tore": "43:33",
+     "differenz": 10,
+     "punkte": 22
+    },
+    {
+     "platz": 6,
      "verein": "Concordia Rheinberg II",
      "teamId": "02EK6VH7AO000000VS5489B1VV8GJNNG",
      "spiele": 14,
@@ -2143,7 +2155,7 @@
      "punkte": 22
     },
     {
-     "platz": 6,
+     "platz": 7,
      "verein": "SV Rheinkraft Ginderich",
      "teamId": "011MIB5TAO000000VTVG0001VTR8C1K7",
      "spiele": 14,
@@ -2155,7 +2167,7 @@
      "punkte": 20
     },
     {
-     "platz": 7,
+     "platz": 8,
      "verein": "SC Rheinkamp II",
      "teamId": "01SIQFBN18000000VS548984VVMI9KVG",
      "spiele": 14,
@@ -2164,18 +2176,6 @@
      "niederlagen": 7,
      "tore": "45:33",
      "differenz": 12,
-     "punkte": 19
-    },
-    {
-     "platz": 8,
-     "verein": "SV Sonsbeck III",
-     "teamId": "02PTDCPP68000000VS5489B2VSE05932",
-     "spiele": 13,
-     "siege": 5,
-     "unentschieden": 4,
-     "niederlagen": 4,
-     "tore": "36:33",
-     "differenz": 3,
      "punkte": 19
     },
     {
@@ -2254,12 +2254,12 @@
      "platz": 15,
      "verein": "SV Millingen II",
      "teamId": "011MICLI60000000VTVG0001VTR8C1K7",
-     "spiele": 13,
+     "spiele": 14,
      "siege": 3,
      "unentschieden": 0,
-     "niederlagen": 10,
-     "tore": "14:48",
-     "differenz": -34,
+     "niederlagen": 11,
+     "tore": "14:55",
+     "differenz": -41,
      "punkte": 9
     },
     {
@@ -2543,7 +2543,7 @@
      "gast": "FC Mattheck Moers",
      "url": "https://www.fussball.de/spiel/gsv-duisburg-fc-mattheck-moers/-/spiel/032BLCKJCS000000VS5489BUVV5V31CI",
      "ergebnisVerschleiert": false,
-     "hinweis": null
+     "hinweis": "Nichtantritt HEIM"
     },
     {
      "datum": "Samstag, 16.01.2027 - ** Uhr",
@@ -4635,6 +4635,15 @@
      "hinweis": null
     },
     {
+     "datum": "Sonntag, 14.02.2027 - 12:30 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "DJK Adler Union Frintrop 2",
+     "gast": "SV Schwafheim",
+     "url": "https://www.fussball.de/spiel/djk-adler-union-frintrop-2-sv-schwafheim/-/spiel/0331BC9U38000000VS5489BTVV2QLM6T",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 14.02.2027 - 15:30 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SVG Neuss-Weissenberg II",
@@ -4642,15 +4651,6 @@
      "url": "https://www.fussball.de/spiel/svg-neuss-weissenberg-ii-sv-schwafheim/-/spiel/032HHV2B0S000000VS5489BUVSGKI48U",
      "ergebnisVerschleiert": false,
      "hinweis": "Absetzung"
-    },
-    {
-     "datum": "Sonntag, 28.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SpVgg. Rheurdt-Schaephuysen",
-     "gast": "SV Schwafheim",
-     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-sv-schwafheim/-/spiel/031H9RCOFK000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ],
    "letzte": [
