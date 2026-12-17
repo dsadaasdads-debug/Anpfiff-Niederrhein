@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T01:57:13.314Z",
+ "aktualisiert": "2026-12-17T10:35:58.274Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -2991,6 +2991,15 @@
      "hinweis": null
     },
     {
+     "datum": "Dienstag, 09.02.2027 - 19:30 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "FC Viktoria Alpen",
+     "gast": "SV Budberg I",
+     "url": "https://www.fussball.de/spiel/fc-viktoria-alpen-sv-budberg-i/-/spiel/0331GLLN7G000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "TV Jahn Hiesfeld",
@@ -3005,15 +3014,6 @@
      "heim": "FC Viktoria Alpen",
      "gast": "SV Issum",
      "url": "https://www.fussball.de/spiel/fc-viktoria-alpen-sv-issum/-/spiel/0324SU5C4S000000VS5489BUVV5UN1SE",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 28.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "FC Viktoria Alpen",
-     "url": "https://www.fussball.de/spiel/sv-millingen-fc-viktoria-alpen/-/spiel/031H9RCONG000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
