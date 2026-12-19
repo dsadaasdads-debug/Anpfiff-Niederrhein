@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T00:15:24.223Z",
+ "aktualisiert": "2026-12-19T16:14:30.691Z",
  "tag": "19.12.",
  "datum": "2026-12-19",
  "hinweisVerzoegerung": "Der Stand wird während der Spiele alle paar Minuten geholt. Für die Minute bitte dem Link zur Quelle folgen.",
@@ -19,16 +19,19 @@
    "zeit": "12:30",
    "heim": "JSG Veen/Menzelen/Alpen",
    "gast": "SpVgg Rheurdt-Schaephuysen",
-   "tore": null,
+   "tore": {
+    "heim": 0,
+    "gast": 9
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -735,
+   "seitAnpfiffMin": 225,
    "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -49,10 +52,10 @@
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "LIVE",
    "hinweis": null,
-   "seitAnpfiffMin": -825,
-   "laeuft": false,
+   "seitAnpfiffMin": 135,
+   "laeuft": true,
    "abgeschlossen": false
   },
   {
@@ -69,41 +72,19 @@
    "zeit": "14:00",
    "heim": "SV Budberg II",
    "gast": "SV Schwafheim",
-   "tore": null,
+   "tore": {
+    "heim": 3,
+    "gast": 13
+   },
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": -825,
+   "seitAnpfiffMin": 135,
    "laeuft": false,
-   "abgeschlossen": false
-  },
-  {
-   "quelle": "FuPa",
-   "sportart": "Fußball",
-   "url": "https://www.fupa.net/match/sv-millingen-u15-1-rumelner-tv-u15-2-261219",
-   "verein": "SV Millingen 1928",
-   "heimatverein": null,
-   "ort": "Rheinberg",
-   "zone": "umland",
-   "liga": "Kreisliga A",
-   "wettbewerb": "C-Junioren-Kreisliga B Moers, Gruppe 1",
-   "anpfiff": "2026-12-19T15:00:00+01:00",
-   "zeit": "14:00",
-   "heim": "SV Millingen",
-   "gast": "Rumelner TV II",
-   "tore": null,
-   "ereignisse": [],
-   "zuschauer": null,
-   "schiedsrichter": null,
-   "hatTicker": false,
-   "abschnitt": "PRE",
-   "hinweis": null,
-   "seitAnpfiffMin": -825,
-   "laeuft": false,
-   "abgeschlossen": false
+   "abgeschlossen": true
   },
   {
    "quelle": "FuPa",
@@ -119,15 +100,109 @@
    "zeit": "14:30",
    "heim": "VfB Bottrop",
    "gast": "1. FC Lintfort",
-   "tore": null,
-   "ereignisse": [],
+   "tore": {
+    "heim": 0,
+    "gast": 5
+   },
+   "ereignisse": [
+    {
+     "minute": 10,
+     "nachspielzeit": 0,
+     "art": "penalty_foul",
+     "name": "Tor",
+     "zeichen": "⚽",
+     "spieler": "Alfred Appiah",
+     "fuer": null,
+     "stand": {
+      "heim": 0,
+      "gast": 1
+     },
+     "teamSlug": "1-fc-lintfort-m1-2026-27",
+     "clubSlug": "1-fc-lintfort"
+    },
+    {
+     "minute": 16,
+     "nachspielzeit": 0,
+     "art": "goal_shoot",
+     "name": "Tor",
+     "zeichen": "⚽",
+     "spieler": "Antony Brai",
+     "fuer": null,
+     "stand": {
+      "heim": 0,
+      "gast": 2
+     },
+     "teamSlug": "1-fc-lintfort-m1-2026-27",
+     "clubSlug": "1-fc-lintfort"
+    },
+    {
+     "minute": 28,
+     "nachspielzeit": 0,
+     "art": "goal_shoot",
+     "name": "Tor",
+     "zeichen": "⚽",
+     "spieler": "Alfred Appiah",
+     "fuer": null,
+     "stand": {
+      "heim": 0,
+      "gast": 3
+     },
+     "teamSlug": "1-fc-lintfort-m1-2026-27",
+     "clubSlug": "1-fc-lintfort"
+    },
+    {
+     "minute": 57,
+     "nachspielzeit": 0,
+     "art": "goal_shoot",
+     "name": "Tor",
+     "zeichen": "⚽",
+     "spieler": "Alfred Appiah",
+     "fuer": null,
+     "stand": {
+      "heim": 0,
+      "gast": 4
+     },
+     "teamSlug": "1-fc-lintfort-m1-2026-27",
+     "clubSlug": "1-fc-lintfort"
+    },
+    {
+     "minute": 80,
+     "nachspielzeit": 0,
+     "art": "goal_shoot",
+     "name": "Tor",
+     "zeichen": "⚽",
+     "spieler": "Alfred Appiah",
+     "fuer": null,
+     "stand": {
+      "heim": 0,
+      "gast": 5
+     },
+     "teamSlug": "1-fc-lintfort-m1-2026-27",
+     "clubSlug": "1-fc-lintfort"
+    },
+    {
+     "minute": 81,
+     "nachspielzeit": 0,
+     "art": "card_red",
+     "name": "Rote Karte",
+     "zeichen": "🟥",
+     "spieler": "Thomas Bubullima",
+     "fuer": null,
+     "stand": {
+      "heim": 0,
+      "gast": 5
+     },
+     "teamSlug": "vfb-bottrop-m1-2026-27",
+     "clubSlug": "vfb-bottrop"
+    }
+   ],
    "zuschauer": null,
-   "schiedsrichter": null,
-   "hatTicker": false,
-   "abschnitt": "PRE",
+   "schiedsrichter": "Constantin Kalter",
+   "hatTicker": true,
+   "abschnitt": "LIVE",
    "hinweis": null,
-   "seitAnpfiffMin": -855,
-   "laeuft": false,
+   "seitAnpfiffMin": 105,
+   "laeuft": true,
    "abgeschlossen": false
   },
   {
@@ -149,10 +224,10 @@
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "LIVE",
    "hinweis": null,
-   "seitAnpfiffMin": -855,
-   "laeuft": false,
+   "seitAnpfiffMin": 105,
+   "laeuft": true,
    "abgeschlossen": false
   },
   {
@@ -169,15 +244,18 @@
    "zeit": "15:00",
    "heim": "1. FC Kleve",
    "gast": "SV Budberg",
-   "tore": null,
+   "tore": {
+    "heim": 0,
+    "gast": 0
+   },
    "ereignisse": [],
    "zuschauer": null,
-   "schiedsrichter": null,
+   "schiedsrichter": "Jan-Hendrik Helten",
    "hatTicker": true,
-   "abschnitt": "PRE",
+   "abschnitt": "LIVE",
    "hinweis": null,
-   "seitAnpfiffMin": -885,
-   "laeuft": false,
+   "seitAnpfiffMin": 75,
+   "laeuft": true,
    "abgeschlossen": false
   },
   {
@@ -194,15 +272,79 @@
    "zeit": "15:00",
    "heim": "VfL Repelen",
    "gast": "Dostlukspor Bottrop",
-   "tore": null,
-   "ereignisse": [],
+   "tore": {
+    "heim": 1,
+    "gast": 3
+   },
+   "ereignisse": [
+    {
+     "minute": 14,
+     "nachspielzeit": 0,
+     "art": "goal_shoot",
+     "name": "Tor",
+     "zeichen": "⚽",
+     "spieler": null,
+     "fuer": null,
+     "stand": {
+      "heim": 1,
+      "gast": 0
+     },
+     "teamSlug": "vfl-repelen-m1-2026-27",
+     "clubSlug": "vfl-repelen"
+    },
+    {
+     "minute": 38,
+     "nachspielzeit": 0,
+     "art": "goal_shoot",
+     "name": "Tor",
+     "zeichen": "⚽",
+     "spieler": null,
+     "fuer": null,
+     "stand": {
+      "heim": 1,
+      "gast": 1
+     },
+     "teamSlug": "dostlukspor-bottrop-m1-2026-27",
+     "clubSlug": "dostlukspor-bottrop"
+    },
+    {
+     "minute": 45,
+     "nachspielzeit": 2,
+     "art": "goal_shoot",
+     "name": "Tor",
+     "zeichen": "⚽",
+     "spieler": null,
+     "fuer": null,
+     "stand": {
+      "heim": 1,
+      "gast": 2
+     },
+     "teamSlug": "dostlukspor-bottrop-m1-2026-27",
+     "clubSlug": "dostlukspor-bottrop"
+    },
+    {
+     "minute": 49,
+     "nachspielzeit": 0,
+     "art": "goal_shoot",
+     "name": "Tor",
+     "zeichen": "⚽",
+     "spieler": null,
+     "fuer": null,
+     "stand": {
+      "heim": 1,
+      "gast": 3
+     },
+     "teamSlug": "dostlukspor-bottrop-m1-2026-27",
+     "clubSlug": "dostlukspor-bottrop"
+    }
+   ],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": true,
-   "abschnitt": "PRE",
+   "abschnitt": "LIVE",
    "hinweis": null,
-   "seitAnpfiffMin": -885,
-   "laeuft": false,
+   "seitAnpfiffMin": 75,
+   "laeuft": true,
    "abgeschlossen": false
   },
   {
@@ -224,10 +366,10 @@
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
-   "abschnitt": "PRE",
+   "abschnitt": "LIVE",
    "hinweis": null,
-   "seitAnpfiffMin": -885,
-   "laeuft": false,
+   "seitAnpfiffMin": 75,
+   "laeuft": true,
    "abgeschlossen": false
   },
   {
@@ -245,15 +387,15 @@
    "heim": "VfB Bottrop",
    "gast": "1. FC Lintfort",
    "tore": null,
-   "ergebnisGemeldet": true,
+   "ergebnisGemeldet": false,
    "ereignisse": [],
    "zuschauer": null,
    "schiedsrichter": null,
    "hatTicker": false,
    "abschnitt": null,
    "hinweis": null,
-   "seitAnpfiffMin": -915,
-   "laeuft": false,
+   "seitAnpfiffMin": 45,
+   "laeuft": true,
    "abgeschlossen": false
   },
   {
@@ -278,8 +420,8 @@
    "hatTicker": false,
    "abschnitt": null,
    "hinweis": null,
-   "seitAnpfiffMin": -945,
-   "laeuft": false,
+   "seitAnpfiffMin": 15,
+   "laeuft": true,
    "abgeschlossen": false
   },
   {
@@ -304,8 +446,8 @@
    "hatTicker": false,
    "abschnitt": null,
    "hinweis": null,
-   "seitAnpfiffMin": -945,
-   "laeuft": false,
+   "seitAnpfiffMin": 15,
+   "laeuft": true,
    "abgeschlossen": false
   },
   {
@@ -330,7 +472,7 @@
    "hatTicker": false,
    "abschnitt": null,
    "hinweis": "Nichtantritt HEIM",
-   "seitAnpfiffMin": -1035,
+   "seitAnpfiffMin": -75,
    "laeuft": false,
    "abgeschlossen": false
   }
