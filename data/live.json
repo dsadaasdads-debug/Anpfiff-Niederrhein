@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T19:50:59.839Z",
+ "aktualisiert": "2026-12-19T22:39:25.483Z",
  "tag": "19.12.",
  "datum": "2026-12-19",
  "hinweisVerzoegerung": "Der Stand wird während der Spiele alle paar Minuten geholt. Für die Minute bitte dem Link zur Quelle folgen.",
@@ -29,7 +29,7 @@
    "hatTicker": false,
    "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": 351,
+   "seitAnpfiffMin": 519,
    "laeuft": false,
    "abgeschlossen": true
   },
@@ -57,7 +57,7 @@
    "hatTicker": false,
    "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": 351,
+   "seitAnpfiffMin": 519,
    "laeuft": false,
    "abgeschlossen": true
   },
@@ -176,7 +176,7 @@
    "hatTicker": true,
    "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": 321,
+   "seitAnpfiffMin": 489,
    "laeuft": false,
    "abgeschlossen": true
   },
@@ -204,7 +204,7 @@
    "hatTicker": false,
    "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": 321,
+   "seitAnpfiffMin": 489,
    "laeuft": false,
    "abgeschlossen": true
   },
@@ -273,12 +273,12 @@
      "clubSlug": "sv-budberg"
     }
    ],
-   "zuschauer": 101,
+   "zuschauer": 191,
    "schiedsrichter": "Jan-Hendrik Helten",
    "hatTicker": true,
    "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": 291,
+   "seitAnpfiffMin": 459,
    "laeuft": false,
    "abgeschlossen": true
   },
@@ -397,7 +397,7 @@
    "hatTicker": true,
    "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": 291,
+   "seitAnpfiffMin": 459,
    "laeuft": false,
    "abgeschlossen": true
   },
@@ -501,7 +501,7 @@
    "hatTicker": false,
    "abschnitt": "POST",
    "hinweis": null,
-   "seitAnpfiffMin": 291,
+   "seitAnpfiffMin": 459,
    "laeuft": false,
    "abgeschlossen": true
   },
@@ -527,7 +527,7 @@
    "hatTicker": false,
    "abschnitt": null,
    "hinweis": "Nichtantritt HEIM",
-   "seitAnpfiffMin": 141,
+   "seitAnpfiffMin": 309,
    "laeuft": false,
    "abgeschlossen": true
   }
