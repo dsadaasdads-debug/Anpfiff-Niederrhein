@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T09:40:33.437Z",
+ "aktualisiert": "2026-12-19T15:13:20.388Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -1258,13 +1258,13 @@
      "platz": 2,
      "verein": "Fortuna Düsseldorf U23",
      "teamId": "011MI96NBO000000VTVG0001VTR8C1K7",
-     "spiele": 16,
-     "siege": 10,
+     "spiele": 17,
+     "siege": 11,
      "unentschieden": 4,
      "niederlagen": 2,
-     "tore": "36:17",
-     "differenz": 19,
-     "punkte": 34
+     "tore": "38:17",
+     "differenz": 21,
+     "punkte": 37
     },
     {
      "platz": 3,
@@ -1342,12 +1342,12 @@
      "platz": 9,
      "verein": "SV Sonsbeck",
      "teamId": "011MIB5PAG000000VTVG0001VTR8C1K7",
-     "spiele": 16,
+     "spiele": 17,
      "siege": 6,
      "unentschieden": 5,
-     "niederlagen": 5,
-     "tore": "27:25",
-     "differenz": 2,
+     "niederlagen": 6,
+     "tore": "27:27",
+     "differenz": 0,
      "punkte": 23
     },
     {
