@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T05:41:28.947Z",
+ "aktualisiert": "2026-12-20T12:54:32.986Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -2907,7 +2907,7 @@
      "gast": "VfL Rheinhausen II",
      "url": "https://www.fussball.de/spiel/fc-rot-weiss-moers-vfl-rheinhausen-ii/-/spiel/031HBDT0IO000000VS5489BTVVG7L386",
      "ergebnisVerschleiert": false,
-     "hinweis": null
+     "hinweis": "Absetzung"
     },
     {
      "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
