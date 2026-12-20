@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T19:20:16.716Z",
+ "aktualisiert": "2026-12-20T00:03:22.584Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -2490,7 +2490,44 @@
    "punkte": null,
    "torverhaeltnis": null,
    "staffelId": null,
-   "naechste": [],
+   "naechste": [
+    {
+     "datum": "Sonntag, 10.01.2027 - 13:40 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Budberg",
+     "gast": "Concordia Rheinberg",
+     "url": "https://www.fussball.de/spiel/sv-budberg-concordia-rheinberg/-/spiel/0332AD7KQ8000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 14:20 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "Concordia Rheinberg",
+     "gast": "SV Millingen",
+     "url": "https://www.fussball.de/spiel/concordia-rheinberg-sv-millingen/-/spiel/0332AD7KOO000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 15:00 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Orsoy",
+     "gast": "Concordia Rheinberg",
+     "url": "https://www.fussball.de/spiel/sv-orsoy-concordia-rheinberg/-/spiel/0332AD7KPK000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 15:40 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "Concordia Rheinberg",
+     "gast": "TuS Borth",
+     "url": "https://www.fussball.de/spiel/concordia-rheinberg-tus-borth/-/spiel/0332AD7KRK000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    }
+   ],
    "letzte": [
     {
      "datum": "Sonntag, 16.08.2026 - 13:00 Uhr",
@@ -2537,15 +2574,6 @@
    "staffelId": null,
    "naechste": [
     {
-     "datum": "Samstag, 19.12.2026 - 17:30 Uhr",
-     "wettbewerb": "Futsal-Niederrheinliga",
-     "heim": "GSV Duisburg",
-     "gast": "FC Mattheck Moers",
-     "url": "https://www.fussball.de/spiel/gsv-duisburg-fc-mattheck-moers/-/spiel/032BLCKJCS000000VS5489BUVV5V31CI",
-     "ergebnisVerschleiert": false,
-     "hinweis": "Nichtantritt HEIM"
-    },
-    {
      "datum": "Samstag, 16.01.2027 - ** Uhr",
      "wettbewerb": "Futsal-Niederrheinliga",
      "heim": "FC Mattheck Moers",
@@ -2580,9 +2608,27 @@
      "url": "https://www.fussball.de/spiel/fc-mattheck-moers-vfl-benrath/-/spiel/031OPNR3V4000000VS5489BTVV1LNS7C",
      "ergebnisVerschleiert": false,
      "hinweis": null
+    },
+    {
+     "datum": "Samstag, 06.03.2027 - 15:30 Uhr",
+     "wettbewerb": "Futsal-Niederrheinliga",
+     "heim": "FC Mattheck Moers",
+     "gast": "Croatia Geistenbeck",
+     "url": "https://www.fussball.de/spiel/fc-mattheck-moers-croatia-geistenbeck/-/spiel/031OPNR42G000000VS5489BTVV1LNS7C",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
     }
    ],
    "letzte": [
+    {
+     "datum": "Samstag, 19.12.2026 - 17:30 Uhr",
+     "wettbewerb": "Futsal-Niederrheinliga",
+     "heim": "GSV Duisburg",
+     "gast": "FC Mattheck Moers",
+     "url": "https://www.fussball.de/spiel/gsv-duisburg-fc-mattheck-moers/-/spiel/032BLCKJCS000000VS5489BUVV5V31CI",
+     "ergebnisVerschleiert": false,
+     "hinweis": "Nichtantritt HEIM"
+    },
     {
      "datum": "Samstag, 12.12.2026 - 19:00 Uhr",
      "wettbewerb": "Futsal-Niederrheinliga",
@@ -2618,15 +2664,6 @@
      "url": "https://www.fussball.de/spiel/wuppertaler-sv-2-fc-mattheck-moers/-/spiel/031OPNR3DS000000VS5489BTVV1LNS7C",
      "ergebnisVerschleiert": false,
      "hinweis": "w"
-    },
-    {
-     "datum": "Samstag, 07.11.2026 - 14:30 Uhr",
-     "wettbewerb": "Futsal-Niederrheinliga",
-     "heim": "Croatia Geistenbeck",
-     "gast": "FC Mattheck Moers",
-     "url": "https://www.fussball.de/spiel/croatia-geistenbeck-fc-mattheck-moers/-/spiel/031OPNR39G000000VS5489BTVV1LNS7C",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
     }
    ]
   },
@@ -3954,47 +3991,47 @@
    "staffelId": "0311F9JM0S00000CVS5489BUVVARDA0V-G",
    "naechste": [
     {
+     "datum": "Sonntag, 10.01.2027 - 13:00 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Budberg",
+     "gast": "SV Orsoy",
+     "url": "https://www.fussball.de/spiel/sv-budberg-sv-orsoy/-/spiel/0332AD7KO4000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 13:40 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Budberg",
+     "gast": "Concordia Rheinberg",
+     "url": "https://www.fussball.de/spiel/sv-budberg-concordia-rheinberg/-/spiel/0332AD7KQ8000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 14:40 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "TuS Borth",
+     "gast": "SV Budberg",
+     "url": "https://www.fussball.de/spiel/tus-borth-sv-budberg/-/spiel/0332AD7KP8000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 15:20 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Millingen",
+     "gast": "SV Budberg",
+     "url": "https://www.fussball.de/spiel/sv-millingen-sv-budberg/-/spiel/0332AD7KQS000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 31.01.2027 - 15:00 Uhr",
      "wettbewerb": "Landesfreundschaftsspiele",
      "heim": "DJK Adler Union Frintrop",
      "gast": "SV Budberg",
      "url": "https://www.fussball.de/spiel/djk-adler-union-frintrop-sv-budberg/-/spiel/032IFKLCI0000000VS5489BUVSGKI48U",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.02.2027 - 15:30 Uhr",
-     "wettbewerb": "Landesliga",
-     "heim": "VfB Speldorf",
-     "gast": "SV Budberg",
-     "url": "https://www.fussball.de/spiel/vfb-speldorf-sv-budberg/-/spiel/031EKQ1DIC000000VS5489BTVUS470OH",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 21.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Landesliga",
-     "heim": "SV Budberg",
-     "gast": "SC Union Nettetal",
-     "url": "https://www.fussball.de/spiel/sv-budberg-sc-union-nettetal/-/spiel/031EKQ1CBS000000VS5489BTVUS470OH",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 28.02.2027 - 15:30 Uhr",
-     "wettbewerb": "Landesliga",
-     "heim": "Duisburger FV 08",
-     "gast": "SV Budberg",
-     "url": "https://www.fussball.de/spiel/duisburger-fv-08-sv-budberg/-/spiel/031EKQ1BT8000000VS5489BTVUS470OH",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 07.03.2027 - 15:00 Uhr",
-     "wettbewerb": "Landesliga",
-     "heim": "SV Budberg",
-     "gast": "ASV Süchteln",
-     "url": "https://www.fussball.de/spiel/sv-budberg-asv-suechteln/-/spiel/031EKQ1BBK000000VS5489BTVUS470OH",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4281,47 +4318,47 @@
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
     {
+     "datum": "Sonntag, 10.01.2027 - 13:20 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Millingen",
+     "gast": "TuS Borth",
+     "url": "https://www.fussball.de/spiel/sv-millingen-tus-borth/-/spiel/0332AD7KPS000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 14:20 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "Concordia Rheinberg",
+     "gast": "SV Millingen",
+     "url": "https://www.fussball.de/spiel/concordia-rheinberg-sv-millingen/-/spiel/0332AD7KOO000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 15:20 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Millingen",
+     "gast": "SV Budberg",
+     "url": "https://www.fussball.de/spiel/sv-millingen-sv-budberg/-/spiel/0332AD7KQS000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 16:00 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Orsoy",
+     "gast": "SV Millingen",
+     "url": "https://www.fussball.de/spiel/sv-orsoy-sv-millingen/-/spiel/0332AD7KS0000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 24.01.2027 - 13:15 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "Osterather SV Meerbusch 2",
      "gast": "SV Millingen",
      "url": "https://www.fussball.de/spiel/osterather-sv-meerbusch-2-sv-millingen/-/spiel/032JCVVQVS000000VS5489BTVU989P58",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 21.02.2027 - 17:00 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "SV Budberg III",
-     "gast": "SV Millingen",
-     "url": "https://www.fussball.de/spiel/sv-budberg-iii-sv-millingen/-/spiel/032DR6GC0G000000VS5489BUVSGKI48U",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 28.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "FC Viktoria Alpen",
-     "url": "https://www.fussball.de/spiel/sv-millingen-fc-viktoria-alpen/-/spiel/031H9RCONG000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 07.03.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Millingen",
-     "gast": "FC Neukirchen-Vluyn II",
-     "url": "https://www.fussball.de/spiel/sv-millingen-fc-neukirchen-vluyn-ii/-/spiel/031H9RCO60000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Freitag, 12.03.2027 - 19:30 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "GSV Moers II",
-     "gast": "SV Millingen",
-     "url": "https://www.fussball.de/spiel/gsv-moers-ii-sv-millingen/-/spiel/031H9RCN2C000000VS5489BUVSJ4CRAP",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4390,47 +4427,47 @@
    "staffelId": "031HJBFEMO000004VS5489BTVVG7L386-G",
    "naechste": [
     {
+     "datum": "Sonntag, 10.01.2027 - 13:00 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Budberg",
+     "gast": "SV Orsoy",
+     "url": "https://www.fussball.de/spiel/sv-budberg-sv-orsoy/-/spiel/0332AD7KO4000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 14:00 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "TuS Borth",
+     "gast": "SV Orsoy",
+     "url": "https://www.fussball.de/spiel/tus-borth-sv-orsoy/-/spiel/0332AD7KQK000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 15:00 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Orsoy",
+     "gast": "Concordia Rheinberg",
+     "url": "https://www.fussball.de/spiel/sv-orsoy-concordia-rheinberg/-/spiel/0332AD7KPK000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 16:00 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Orsoy",
+     "gast": "SV Millingen",
+     "url": "https://www.fussball.de/spiel/sv-orsoy-sv-millingen/-/spiel/0332AD7KS0000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Dienstag, 26.01.2027 - 19:30 Uhr",
      "wettbewerb": "Kreisliga C",
      "heim": "SV Orsoy",
      "gast": "Concordia Rheinberg II",
      "url": "https://www.fussball.de/spiel/sv-orsoy-concordia-rheinberg-ii/-/spiel/031I6NEJ3S000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Freitag, 12.02.2027 - 18:30 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SV Budberg IV",
-     "gast": "SV Orsoy",
-     "url": "https://www.fussball.de/spiel/sv-budberg-iv-sv-orsoy/-/spiel/031I6NF0BC000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 21.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "Concordia Rheinberg II",
-     "gast": "SV Orsoy",
-     "url": "https://www.fussball.de/spiel/concordia-rheinberg-ii-sv-orsoy/-/spiel/031I6NEV58000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Freitag, 26.02.2027 - 19:30 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SV Orsoy",
-     "gast": "SpVgg. Rheurdt-Schaephuysen II",
-     "url": "https://www.fussball.de/spiel/sv-orsoy-spvgg-rheurdt-schaephuysen-ii/-/spiel/031I6NEUD8000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 07.03.2027 - 11:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SC Rheinkamp II",
-     "gast": "SV Orsoy",
-     "url": "https://www.fussball.de/spiel/sc-rheinkamp-ii-sv-orsoy/-/spiel/031I6NETGC000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4935,47 +4972,47 @@
    "staffelId": "031HBBJSK4000004VS5489BTVVG7L386-G",
    "naechste": [
     {
+     "datum": "Sonntag, 10.01.2027 - 13:20 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Millingen",
+     "gast": "TuS Borth",
+     "url": "https://www.fussball.de/spiel/sv-millingen-tus-borth/-/spiel/0332AD7KPS000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 14:00 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "TuS Borth",
+     "gast": "SV Orsoy",
+     "url": "https://www.fussball.de/spiel/tus-borth-sv-orsoy/-/spiel/0332AD7KQK000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 14:40 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "TuS Borth",
+     "gast": "SV Budberg",
+     "url": "https://www.fussball.de/spiel/tus-borth-sv-budberg/-/spiel/0332AD7KP8000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Sonntag, 10.01.2027 - 15:40 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "Concordia Rheinberg",
+     "gast": "TuS Borth",
+     "url": "https://www.fussball.de/spiel/concordia-rheinberg-tus-borth/-/spiel/0332AD7KRK000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 24.01.2027 - 13:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SV 19 Sevelen II",
      "gast": "TuS Borth",
      "url": "https://www.fussball.de/spiel/sv-19-sevelen-ii-tus-borth/-/spiel/032OSD3KJK000000VS5489BUVT7T9F23",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 31.01.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "FC Viktoria Alpen",
-     "gast": "TuS Borth",
-     "url": "https://www.fussball.de/spiel/fc-viktoria-alpen-tus-borth/-/spiel/0328P9SCQO000000VS5489BUVV5V31CI",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Donnerstag, 11.02.2027 - 20:00 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "FC Neukirchen-Vluyn II",
-     "gast": "TuS Borth",
-     "url": "https://www.fussball.de/spiel/fc-neukirchen-vluyn-ii-tus-borth/-/spiel/032EJ7PF4K000000VS5489BUVSGKI48U",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga B",
-     "heim": "TuS Borth",
-     "gast": "TV Kaldenhausen",
-     "url": "https://www.fussball.de/spiel/tus-borth-tv-kaldenhausen/-/spiel/031HBDTKOC000000VS5489BTVVG7L386",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 21.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga B",
-     "heim": "SV Viktoria Birten",
-     "gast": "TuS Borth",
-     "url": "https://www.fussball.de/spiel/sv-viktoria-birten-tus-borth/-/spiel/031HBDTKC4000000VS5489BTVVG7L386",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
