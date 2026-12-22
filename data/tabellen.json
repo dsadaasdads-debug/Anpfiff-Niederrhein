@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T10:50:10.595Z",
+ "aktualisiert": "2026-12-22T19:40:24.757Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -2428,6 +2428,15 @@
    "staffelId": "031PMKJ4BK000004VS5489BTVT8K11BC-G",
    "naechste": [
     {
+     "datum": "Samstag, 30.01.2027 - 15:00 Uhr",
+     "wettbewerb": "Landesfreundschaftsspiele",
+     "heim": "1.FC Lintfort",
+     "gast": "Mülheimer FC 97",
+     "url": "https://www.fussball.de/spiel/1fc-lintfort-muelheimer-fc-97/-/spiel/03338U1VE0000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 21.02.2027 - 11:00 Uhr",
      "wettbewerb": "Landesliga",
      "heim": "1.FC Lintfort",
@@ -2460,15 +2469,6 @@
      "heim": "SuS 09 Dinslaken",
      "gast": "1.FC Lintfort",
      "url": "https://www.fussball.de/spiel/sus-09-dinslaken-1fc-lintfort/-/spiel/031SUR0RKK000000VS5489BTVT7QHFUC",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 11.04.2027 - 11:00 Uhr",
-     "wettbewerb": "Landesliga",
-     "heim": "1.FC Lintfort",
-     "gast": "SV Budberg",
-     "url": "https://www.fussball.de/spiel/1fc-lintfort-sv-budberg-i/-/spiel/031SUR0RF8000000VS5489BTVT7QHFUC",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
