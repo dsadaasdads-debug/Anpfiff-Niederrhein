@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T10:57:54.787Z",
+ "aktualisiert": "2026-12-24T19:16:55.134Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -2901,6 +2901,15 @@
    "staffelId": "031HBBJSK4000004VS5489BTVVG7L386-G",
    "naechste": [
     {
+     "datum": "Sonntag, 17.01.2027 - 13:30 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "VFL Tönisberg 3",
+     "gast": "FC Rot-Weiß Moers",
+     "url": "https://www.fussball.de/spiel/vfl-toenisberg-3-fc-rot-weiss-moers/-/spiel/0333RSTN74000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisliga B",
      "heim": "FC Rot-Weiß Moers",
@@ -2933,15 +2942,6 @@
      "heim": "SV Viktoria Birten",
      "gast": "FC Rot-Weiß Moers",
      "url": "https://www.fussball.de/spiel/sv-viktoria-birten-fc-rot-weiss-moers/-/spiel/031HBDTIFS000000VS5489BTVVG7L386",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.03.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga B",
-     "heim": "FC Rot-Weiß Moers",
-     "gast": "TuS Asterlagen II",
-     "url": "https://www.fussball.de/spiel/fc-rot-weiss-moers-tus-asterlagen-ii/-/spiel/031HBDTHU8000000VS5489BTVVG7L386",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
