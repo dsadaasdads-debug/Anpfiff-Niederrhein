@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T12:31:04.211Z",
+ "aktualisiert": "2026-12-28T23:01:15.844Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -1688,6 +1688,18 @@
    "zeilen": [
     {
      "platz": 1,
+     "verein": "SV Arminia Kapellen-Hamb",
+     "teamId": "011MIBAN7K000000VTVG0001VTR8C1K7",
+     "spiele": 16,
+     "siege": 13,
+     "unentschieden": 2,
+     "niederlagen": 1,
+     "tore": "56:18",
+     "differenz": 38,
+     "punkte": 41
+    },
+    {
+     "platz": 2,
      "verein": "SV Issum",
      "teamId": "011MIB5RB8000000VTVG0001VTR8C1K7",
      "spiele": 16,
@@ -1695,18 +1707,6 @@
      "unentschieden": 2,
      "niederlagen": 2,
      "tore": "60:24",
-     "differenz": 36,
-     "punkte": 38
-    },
-    {
-     "platz": 2,
-     "verein": "SV Arminia Kapellen-Hamb",
-     "teamId": "011MIBAN7K000000VTVG0001VTR8C1K7",
-     "spiele": 15,
-     "siege": 12,
-     "unentschieden": 2,
-     "niederlagen": 1,
-     "tore": "54:18",
      "differenz": 36,
      "punkte": 38
     },
@@ -1774,12 +1774,12 @@
      "platz": 8,
      "verein": "SC Blau-Weiß Auwel-Holt",
      "teamId": "011MIBSV1S000000VTVG0001VTR8C1K7",
-     "spiele": 15,
+     "spiele": 16,
      "siege": 8,
      "unentschieden": 3,
-     "niederlagen": 4,
-     "tore": "43:31",
-     "differenz": 12,
+     "niederlagen": 5,
+     "tore": "43:33",
+     "differenz": 10,
      "punkte": 27
     },
     {
@@ -2437,6 +2437,15 @@
      "hinweis": null
     },
     {
+     "datum": "Samstag, 13.02.2027 - 15:30 Uhr",
+     "wettbewerb": "Landesfreundschaftsspiele",
+     "heim": "1.FC Lintfort",
+     "gast": "SC Union Nettetal A1",
+     "url": "https://www.fussball.de/spiel/1fc-lintfort-sc-union-nettetal-a1/-/spiel/03357HGRR4000000VS5489BUVVI69V28",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 21.02.2027 - 11:00 Uhr",
      "wettbewerb": "Landesliga",
      "heim": "1.FC Lintfort",
@@ -2460,15 +2469,6 @@
      "heim": "1.FC Lintfort",
      "gast": "FSV Duisburg",
      "url": "https://www.fussball.de/spiel/1fc-lintfort-fsv-duisburg/-/spiel/031SUR0RV8000000VS5489BTVT7QHFUC",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.03.2027 - 11:00 Uhr",
-     "wettbewerb": "Landesliga",
-     "heim": "SuS 09 Dinslaken",
-     "gast": "1.FC Lintfort",
-     "url": "https://www.fussball.de/spiel/sus-09-dinslaken-1fc-lintfort/-/spiel/031SUR0RKK000000VS5489BTVT7QHFUC",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -3446,6 +3446,15 @@
    "staffelId": "031H97LK70000004VS5489BUVSJ4CRAP-G",
    "naechste": [
     {
+     "datum": "Sonntag, 17.01.2027 - 15:00 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "SpVgg. Rheurdt-Schaephuysen",
+     "gast": "VFB Homberg II",
+     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-vfb-homberg-ii/-/spiel/03354O9OHC000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 31.01.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "TV Kapellen",
@@ -3455,38 +3464,29 @@
      "hinweis": "Absetzung"
     },
     {
-     "datum": "Sonntag, 28.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
+     "datum": "Dienstag, 09.02.2027 - 19:45 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SpVgg. Rheurdt-Schaephuysen",
-     "gast": "SV Schwafheim",
-     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-sv-schwafheim/-/spiel/031H9RCOFK000000VS5489BUVSJ4CRAP",
+     "gast": "SV Borussia Veen 1920",
+     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-sv-borussia-veen-1920/-/spiel/03354O36J4000000VS5489BTVUE3G84H",
      "ergebnisVerschleiert": false,
      "hinweis": null
     },
     {
-     "datum": "Sonntag, 07.03.2027 - 15:30 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "SV Menzelen",
-     "gast": "SpVgg. Rheurdt-Schaephuysen",
-     "url": "https://www.fussball.de/spiel/sv-menzelen-spvgg-rheurdt-schaephuysen/-/spiel/031H9RCNQ0000000VS5489BUVSJ4CRAP",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.03.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
+     "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SpVgg. Rheurdt-Schaephuysen",
-     "gast": "Rumelner TV",
-     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-rumelner-tv/-/spiel/031H9RCMLK000000VS5489BUVSJ4CRAP",
+     "gast": "SuS 09 Dinslaken II",
+     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-sus-09-dinslaken-ii/-/spiel/03354NFKTS000000VS5489BTVUE3G84H",
      "ergebnisVerschleiert": false,
      "hinweis": null
     },
     {
-     "datum": "Sonntag, 21.03.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga A",
-     "heim": "TV Asberg I",
-     "gast": "SpVgg. Rheurdt-Schaephuysen",
-     "url": "https://www.fussball.de/spiel/tv-asberg-i-spvgg-rheurdt-schaephuysen/-/spiel/031H9RCM6O000000VS5489BUVSJ4CRAP",
+     "datum": "Freitag, 19.02.2027 - 19:30 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "SpVgg. Rheurdt-Schaephuysen",
+     "gast": "TSV Wachtendonk-Wankum",
+     "url": "https://www.fussball.de/spiel/spvgg-rheurdt-schaephuysen-tsv-wachtendonk-wankum/-/spiel/03354NT0CS000000VS5489BTVUE3G84H",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
@@ -4094,7 +4094,7 @@
    "teamUrl": "https://www.fussball.de/mannschaft/sv-issum-sv-issum-1930-niederrhein/-/saison/2627/team-id/011MIB5RB8000000VTVG0001VTR8C1K7",
    "liga": "Kreisliga B Gruppe 2",
    "spielklasse": "Kreisliga B",
-   "platz": 1,
+   "platz": 2,
    "punkte": 38,
    "torverhaeltnis": "60:24",
    "staffelId": "031JAMD8UG000009VS5489BUVVKNMR0J-G",
@@ -4563,20 +4563,20 @@
      "hinweis": null
     },
     {
+     "datum": "Freitag, 05.02.2027 - 20:00 Uhr",
+     "wettbewerb": "Bezirksfreundschaftsspiele",
+     "heim": "FSV Duisburg",
+     "gast": "SV Scherpenberg",
+     "url": "https://www.fussball.de/spiel/fsv-duisburg-sv-scherpenberg/-/spiel/033545PBH8000000VS5489BUVVI69V28",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
      "wettbewerb": "Oberliga Niederrhein",
      "heim": "ETB SW Essen",
      "gast": "SV Scherpenberg",
      "url": "https://www.fussball.de/spiel/etb-sw-essen-sv-scherpenberg/-/spiel/031EE4OPTC000000VS5489BTVUS470OH",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 21.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Oberliga Niederrhein",
-     "heim": "SV Scherpenberg",
-     "gast": "SV Sonsbeck",
-     "url": "https://www.fussball.de/spiel/sv-scherpenberg-sv-sonsbeck/-/spiel/031EE4OOU8000000VS5489BTVUS470OH",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
