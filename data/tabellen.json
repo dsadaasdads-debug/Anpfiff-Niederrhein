@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T01:43:54.678Z",
+ "aktualisiert": "2026-12-28T12:31:04.211Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -5008,11 +5008,11 @@
      "hinweis": null
     },
     {
-     "datum": "Sonntag, 24.01.2027 - 13:00 Uhr",
+     "datum": "Sonntag, 17.01.2027 - 15:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "SV 19 Sevelen II",
-     "gast": "TuS Borth",
-     "url": "https://www.fussball.de/spiel/sv-19-sevelen-ii-tus-borth/-/spiel/032OSD3KJK000000VS5489BUVT7T9F23",
+     "heim": "TuS Borth",
+     "gast": "SV Budberg III",
+     "url": "https://www.fussball.de/spiel/tus-borth-sv-budberg-iii/-/spiel/03353IDKH4000000VS5489BUVVI69V28",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
