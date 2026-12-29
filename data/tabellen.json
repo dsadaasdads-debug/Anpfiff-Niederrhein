@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T23:01:15.844Z",
+ "aktualisiert": "2026-12-29T07:42:38.344Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -3337,6 +3337,15 @@
    "staffelId": "031HJBKB28000004VS5489BTVVG7L386-G",
    "naechste": [
     {
+     "datum": "Donnerstag, 21.01.2027 - 20:00 Uhr",
+     "wettbewerb": "Kreisfreundschaftsspiele",
+     "heim": "Post Siegfried Hamborn",
+     "gast": "SC Rheinkamp",
+     "url": "https://www.fussball.de/spiel/post-siegfried-hamborn-sc-rheinkamp/-/spiel/03355D3A2G000000VS5489BUVVI69V28",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 24.01.2027 - 13:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SC Rheinkamp",
@@ -3369,15 +3378,6 @@
      "heim": "SC Rheinkamp",
      "gast": "FC Rot-Weiß Moers II",
      "url": "https://www.fussball.de/spiel/sc-rheinkamp-fc-rot-weiss-moers-ii/-/spiel/031I6OVD6S000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 28.02.2027 - 12:45 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "FC Moers-Meerfeld II",
-     "gast": "SC Rheinkamp",
-     "url": "https://www.fussball.de/spiel/fc-moers-meerfeld-ii-sc-rheinkamp/-/spiel/031I6OVC6G000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
