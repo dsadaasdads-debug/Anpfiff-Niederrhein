@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-02T07:12:19.298Z",
+ "aktualisiert": "2027-01-02T16:38:03.810Z",
  "hinweisErgebnisse": "fussball.de gibt die Ziffern gespielter Ergebnisse nur über eine wechselnde Spezialschrift aus. Diese Sperre wird nicht umgangen – für das Ergebnis führt der Link zur Spielseite.",
  "staffeln": {
   "0311F9JM0S00000CVS5489BUVVARDA0V-G": {
@@ -4863,6 +4863,33 @@
    "staffelId": "031HJBFEMO000004VS5489BTVVG7L386-G",
    "naechste": [
     {
+     "datum": "Freitag, 08.01.2027 - 19:00 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Vynen-Marienbaum",
+     "gast": "SV Viktoria Goch IV",
+     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-viktoria-goch-iv/-/spiel/0335HR9P4G000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
+     "datum": "Freitag, 08.01.2027 - 19:48 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "SV Vynen-Marienbaum",
+     "gast": "TSV Weeze III",
+     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-tsv-weeze-iii/-/spiel/0335HR9P6G000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": "Absetzung"
+    },
+    {
+     "datum": "Freitag, 08.01.2027 - 20:48 Uhr",
+     "wettbewerb": "Vereinsturnier",
+     "heim": "Eintracht Emmerich II",
+     "gast": "SV Vynen-Marienbaum",
+     "url": "https://www.fussball.de/spiel/eintracht-emmerich-ii-sv-vynen-marienbaum/-/spiel/0335HR9P7O000000VS5489BTVUE3G84H",
+     "ergebnisVerschleiert": false,
+     "hinweis": null
+    },
+    {
      "datum": "Sonntag, 17.01.2027 - 13:00 Uhr",
      "wettbewerb": "Kreisfreundschaftsspiele",
      "heim": "SV Rees II",
@@ -4877,33 +4904,6 @@
      "heim": "SV Bislich II",
      "gast": "SV Vynen-Marienbaum",
      "url": "https://www.fussball.de/spiel/sv-bislich-ii-sv-vynen-marienbaum/-/spiel/032HRMTKDS000000VS5489BUVSGKI48U",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Dienstag, 26.01.2027 - 20:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "SV Vynen-Marienbaum",
-     "gast": "SV Millingen II",
-     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-sv-millingen-ii/-/spiel/031I6NEE30000000VS5489BTVSRD0UH9",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Donnerstag, 28.01.2027 - 20:00 Uhr",
-     "wettbewerb": "Kreisfreundschaftsspiele",
-     "heim": "SV Vynen-Marienbaum",
-     "gast": "Alemannia Pfalzdorf IV",
-     "url": "https://www.fussball.de/spiel/sv-vynen-marienbaum-alemannia-pfalzdorf-iv/-/spiel/032SMPI62C000000VS5489BUVSA3K24A",
-     "ergebnisVerschleiert": false,
-     "hinweis": null
-    },
-    {
-     "datum": "Sonntag, 14.02.2027 - 15:00 Uhr",
-     "wettbewerb": "Kreisliga C",
-     "heim": "1.FC Lintfort III",
-     "gast": "SV Vynen-Marienbaum",
-     "url": "https://www.fussball.de/spiel/1fc-lintfort-iii-sv-vynen-marienbaum/-/spiel/031I6NF0H4000000VS5489BTVSRD0UH9",
      "ergebnisVerschleiert": false,
      "hinweis": null
     }
